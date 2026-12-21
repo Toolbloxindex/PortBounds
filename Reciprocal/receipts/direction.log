@@ -1,0 +1,10 @@
+sample {'total': 15202, 'near': 0}
+25 {'ambiguous': 2847, 'ambiguous_near': 0, 'direction': 2847, 'inside_only': 0, 'robust': 2847, 'small': 2188, 'hidden': 2254} files {'ambiguous': 58, 'direction': 58, 'robust': 58, 'small': 58, 'hidden': 55}
+50 {'ambiguous': 0, 'ambiguous_near': 0} files {}
+100 {'ambiguous': 935, 'ambiguous_near': 0, 'direction': 935, 'inside_only': 0, 'robust': 934, 'small': 380, 'hidden': 572} files {'ambiguous': 20, 'direction': 20, 'robust': 20, 'small': 20, 'hidden': 20}
+total {'ambiguous': 3782, 'direction': 3782, 'robust': 3781, 'small': 2568, 'hidden': 2826} CPU 0.984375
+sample {'total': 177258, 'near': 8}
+25 {'ambiguous': 17059, 'ambiguous_near': 0, 'direction': 17059, 'inside_only': 0, 'robust': 17057, 'small': 659, 'hidden': 12443, 'unresolved_near': 0, 'other_near': 0} files {'ambiguous': 316, 'direction': 316, 'robust': 316, 'hidden': 312, 'small': 150}
+50 {'ambiguous': 8014, 'ambiguous_near': 0, 'direction': 8014, 'inside_only': 0, 'robust': 8014, 'small': 189, 'hidden': 7250, 'unresolved_near': 0, 'other_near': 0} files {'ambiguous': 352, 'direction': 352, 'robust': 352, 'hidden': 348, 'small': 104}
+100 {'ambiguous': 8072, 'ambiguous_near': 0, 'direction': 8064, 'inside_only': 8, 'robust': 8064, 'small': 282, 'hidden': 5858, 'unresolved_near': 0, 'other_near': 0} files {'ambiguous': 267, 'direction': 267, 'robust': 267, 'hidden': 266, 'small': 94, 'inside_only': 7}
+total {'ambiguous': 33145, 'direction': 33137, 'robust': 33135, 'small': 1130, 'hidden': 25551, 'inside_only': 8} CPU 10.328125

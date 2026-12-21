@@ -1,0 +1,19 @@
+open -0.3333333333333333 462
+ordinary 0
+projected 455
+longsearch 459
+propose 456
+backward 462 457
+open 0.0 453
+ordinary 0
+projected 450
+longsearch 451
+propose 451
+backward 453 451
+open 0.3333333333333333 435
+ordinary 1
+projected 433
+longsearch 434
+propose 434
+backward 435 434
+PASS

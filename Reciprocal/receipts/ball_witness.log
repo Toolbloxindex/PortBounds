@@ -1,0 +1,20 @@
+Broadband Single-Sweep/Thru_0102 25 {'n': 7614, 'simple': 61, 'target': 7511, 'total': 7511, 'gain': 7450, 'remain': 103, 'groups': 767}
+Broadband Single-Sweep/Thru_0102 50 {'groups': 0}
+Broadband Single-Sweep/Thru_0102 100 {'n': 5673, 'simple': 200, 'target': 5612, 'total': 5612, 'gain': 5412, 'remain': 61, 'groups': 615}
+Coaxial/Thru_0502 25 {'n': 190, 'simple': 0, 'target': 190, 'total': 190, 'gain': 190, 'remain': 0, 'groups': 23}
+Coaxial/Thru_0502 50 {'groups': 0}
+Coaxial/Thru_0502 100 {'groups': 0}
+D-Band/Thru_0108 25 {'n': 2306, 'simple': 0, 'target': 2058, 'total': 2058, 'gain': 2058, 'remain': 248, 'groups': 240}
+D-Band/Thru_0108 50 {'groups': 0}
+D-Band/Thru_0108 100 {'groups': 0}
+G-Band/Thru_0107 25 {'n': 3210, 'simple': 249, 'target': 1940, 'total': 1950, 'gain': 1701, 'remain': 1260, 'groups': 220}
+G-Band/Thru_0107 50 {'groups': 0}
+G-Band/Thru_0107 100 {'n': 2024, 'simple': 0, 'target': 2011, 'total': 2011, 'gain': 2011, 'remain': 13, 'groups': 276}
+W-Band/Thru_0507 25 {'n': 1410, 'simple': 14, 'target': 1409, 'total': 1409, 'gain': 1395, 'remain': 1, 'groups': 141}
+W-Band/Thru_0507 50 {'groups': 0}
+W-Band/Thru_0507 100 {'n': 1276, 'simple': 0, 'target': 1276, 'total': 1276, 'gain': 1276, 'remain': 0, 'groups': 136}
+load 25 {'n': 14730, 'simple': 324, 'target': 13108, 'total': 13118, 'gain': 12794, 'remain': 1612, 'groups': 1391}
+load 50 {'groups': 0}
+load 100 {'n': 8973, 'simple': 200, 'target': 8899, 'total': 8899, 'gain': 8699, 'remain': 74, 'groups': 1027}
+total {'n': 23703, 'simple': 524, 'target': 22007, 'total': 22017, 'gain': 21493, 'remain': 1686, 'groups': 2418} bands {'Broadband Single-Sweep/Thru_0102': 12862, 'Coaxial/Thru_0502': 190, 'D-Band/Thru_0108': 2058, 'G-Band/Thru_0107': 3712, 'W-Band/Thru_0507': 2671}
+CPU 7.0

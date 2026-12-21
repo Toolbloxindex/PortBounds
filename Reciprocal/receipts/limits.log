@@ -1,0 +1,8 @@
+directions 22528 largest error in diagonal and mixed coordinates 3.8448156327835685e-12 2.7048530051865287e-09 diameter sampling shortfall 0.004025180528706485
+gap 0.0 lens floating displacement 2.5809568279517844e-08 theoretical radius 0.0
+gap 1e-15 lens floating displacement 2.980232238769531e-08 theoretical radius 2.324104097069363e-08
+gap 1e-12 lens floating displacement 7.354594873936811e-07 theoretical radius 7.349462466065966e-07
+gap 1e-09 lens floating displacement 2.324105406643706e-05 theoretical radius 2.3241040963472357e-05
+gap 1e-05 lens floating displacement 0.002324096875830032 theoretical radius 0.002324096875731114
+decimal comparison 96 matrix 6.834187987956592e-16 distance 8.881784197001252e-16
+PASS

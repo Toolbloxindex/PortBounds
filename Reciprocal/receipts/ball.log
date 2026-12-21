@@ -1,0 +1,27 @@
+Broadband Single-Sweep/Thru_0102 coverage {'freq': 871, 'pairs': 39195, 'covered': 39177, 'every': 863}
+Broadband Single-Sweep/Thru_0102 25 {'incompatible': 0, 'near': 0, 'feasible': 8710, 'unrestricted': 1055, 'reciprocity': 1096, 'passive': 1096, 'half': 1090, 'gain': 0, 'all_clear': 0, 'all_fail': 1096, 'final': 1096, 'reversal': 0, 'unresolved': 7614, 'groups_gain': 0}
+Broadband Single-Sweep/Thru_0102 50 {'incompatible': 0, 'near': 0, 'feasible': 8710, 'unrestricted': 8710, 'reciprocity': 8710, 'passive': 8710, 'half': 8710, 'gain': 0, 'all_clear': 8710, 'all_fail': 0, 'final': 8710, 'reversal': 0, 'unresolved': 0, 'groups_gain': 0}
+Broadband Single-Sweep/Thru_0102 100 {'incompatible': 0, 'near': 0, 'feasible': 8710, 'unrestricted': 2804, 'reciprocity': 3037, 'passive': 3037, 'half': 3004, 'gain': 0, 'all_clear': 0, 'all_fail': 3037, 'final': 3037, 'reversal': 0, 'unresolved': 5673, 'groups_gain': 0}
+Coaxial/Thru_0502 coverage {'freq': 191, 'pairs': 8595, 'covered': 8408, 'every': 173}
+Coaxial/Thru_0502 25 {'incompatible': 0, 'near': 0, 'feasible': 1910, 'unrestricted': 1719, 'reciprocity': 1720, 'passive': 1720, 'half': 1719, 'gain': 0, 'all_clear': 0, 'all_fail': 1720, 'final': 1720, 'reversal': 0, 'unresolved': 190, 'groups_gain': 0}
+Coaxial/Thru_0502 50 {'incompatible': 0, 'near': 0, 'feasible': 1910, 'unrestricted': 1910, 'reciprocity': 1910, 'passive': 1910, 'half': 1910, 'gain': 0, 'all_clear': 1910, 'all_fail': 0, 'final': 1910, 'reversal': 0, 'unresolved': 0, 'groups_gain': 0}
+Coaxial/Thru_0502 100 {'incompatible': 0, 'near': 0, 'feasible': 1910, 'unrestricted': 1910, 'reciprocity': 1910, 'passive': 1910, 'half': 1910, 'gain': 0, 'all_clear': 0, 'all_fail': 1910, 'final': 1910, 'reversal': 0, 'unresolved': 0, 'groups_gain': 0}
+D-Band/Thru_0108 coverage {'freq': 241, 'pairs': 10845, 'covered': 10842, 'every': 238}
+D-Band/Thru_0108 25 {'incompatible': 51, 'near': 0, 'feasible': 2359, 'unrestricted': 0, 'reciprocity': 53, 'passive': 53, 'half': 53, 'gain': 0, 'all_clear': 53, 'all_fail': 0, 'final': 53, 'reversal': 0, 'unresolved': 2306, 'groups_gain': 0}
+D-Band/Thru_0108 50 {'incompatible': 51, 'near': 0, 'feasible': 2359, 'unrestricted': 2359, 'reciprocity': 2359, 'passive': 2359, 'half': 2359, 'gain': 0, 'all_clear': 2359, 'all_fail': 0, 'final': 2359, 'reversal': 0, 'unresolved': 0, 'groups_gain': 0}
+D-Band/Thru_0108 100 {'incompatible': 51, 'near': 0, 'feasible': 2359, 'unrestricted': 2357, 'reciprocity': 2359, 'passive': 2359, 'half': 2359, 'gain': 0, 'all_clear': 0, 'all_fail': 2359, 'final': 2359, 'reversal': 0, 'unresolved': 0, 'groups_gain': 0}
+G-Band/Thru_0107 coverage {'freq': 321, 'pairs': 14445, 'covered': 14127, 'every': 3}
+G-Band/Thru_0107 25 {'incompatible': 0, 'near': 0, 'feasible': 3210, 'unrestricted': 0, 'reciprocity': 0, 'passive': 0, 'half': 0, 'gain': 0, 'all_clear': 0, 'all_fail': 0, 'final': 0, 'reversal': 0, 'unresolved': 3210, 'groups_gain': 0}
+G-Band/Thru_0107 50 {'incompatible': 0, 'near': 0, 'feasible': 3210, 'unrestricted': 3210, 'reciprocity': 3210, 'passive': 3210, 'half': 3210, 'gain': 0, 'all_clear': 3210, 'all_fail': 0, 'final': 3210, 'reversal': 0, 'unresolved': 0, 'groups_gain': 0}
+G-Band/Thru_0107 100 {'incompatible': 0, 'near': 0, 'feasible': 3210, 'unrestricted': 856, 'reciprocity': 1186, 'passive': 1186, 'half': 1085, 'gain': 0, 'all_clear': 0, 'all_fail': 1186, 'final': 1186, 'reversal': 0, 'unresolved': 2024, 'groups_gain': 0}
+W-Band/Thru_0507 coverage {'freq': 141, 'pairs': 6345, 'covered': 6264, 'every': 103}
+W-Band/Thru_0507 25 {'incompatible': 0, 'near': 0, 'feasible': 1410, 'unrestricted': 0, 'reciprocity': 0, 'passive': 0, 'half': 0, 'gain': 0, 'all_clear': 0, 'all_fail': 0, 'final': 0, 'reversal': 0, 'unresolved': 1410, 'groups_gain': 0}
+W-Band/Thru_0507 50 {'incompatible': 0, 'near': 0, 'feasible': 1410, 'unrestricted': 1410, 'reciprocity': 1410, 'passive': 1410, 'half': 1410, 'gain': 0, 'all_clear': 1410, 'all_fail': 0, 'final': 1410, 'reversal': 0, 'unresolved': 0, 'groups_gain': 0}
+W-Band/Thru_0507 100 {'incompatible': 0, 'near': 0, 'feasible': 1410, 'unrestricted': 112, 'reciprocity': 134, 'passive': 134, 'half': 125, 'gain': 0, 'all_clear': 0, 'all_fail': 134, 'final': 134, 'reversal': 0, 'unresolved': 1276, 'groups_gain': 0}
+COVERAGE {'freq': 1765, 'pairs': 79425, 'covered': 78818, 'every': 1380}
+TOTAL 25 {'incompatible': 51, 'near': 0, 'feasible': 17599, 'unrestricted': 2774, 'reciprocity': 2869, 'passive': 2869, 'half': 2862, 'gain': 0, 'all_clear': 53, 'all_fail': 2816, 'final': 2869, 'reversal': 0, 'unresolved': 14730, 'groups_gain': 0}
+TOTAL 50 {'incompatible': 51, 'near': 0, 'feasible': 17599, 'unrestricted': 17599, 'reciprocity': 17599, 'passive': 17599, 'half': 17599, 'gain': 0, 'all_clear': 17599, 'all_fail': 0, 'final': 17599, 'reversal': 0, 'unresolved': 0, 'groups_gain': 0}
+TOTAL 100 {'incompatible': 51, 'near': 0, 'feasible': 17599, 'unrestricted': 8039, 'reciprocity': 8626, 'passive': 8626, 'half': 8483, 'gain': 0, 'all_clear': 0, 'all_fail': 8626, 'final': 8626, 'reversal': 0, 'unresolved': 8973, 'groups_gain': 0}
+BANDS {}
+TOTAL {'incompatible': 153, 'feasible': 52797, 'unrestricted': 28412, 'reciprocity': 29094, 'passive': 29094, 'half': 28944, 'all_clear': 17652, 'all_fail': 11442, 'final': 29094, 'unresolved': 23703}
+CPU 3.766

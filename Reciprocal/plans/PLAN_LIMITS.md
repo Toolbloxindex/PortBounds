@@ -1,0 +1,5 @@
+# Directional application to known inputs
+
+The discontinuity theorem is new to this analysis. The 417 symmetric files and their counts are known development data. Here calculate how many of the 33,145 earlier pointwise ambiguities remain when only limits of unique reciprocal projections are admitted. Include 50 Ω separately, with the original 10 dB threshold. Count repeated singular-value cases and near-boundary numerical uncertainty. The predicted count cannot exceed the full set, since a root of the loaded response can allow a passing interior even when its entire boundary fails the screen.
+
+Use analytic extrema on the two feasible circular arcs and a numerical safety margin. Verify the exhibited points by the pure-skew phase formula. Independently estimate the same effects on the 101 known through repeats after symmetrization. Interpret only as conditioning of one prescribed optimization. Counterfactual pure skew directions are not measured perturbations or a statement about hardware. The through devices are repeated measurements, not isolated components. No new outcome-independent efficacy study is claimed.

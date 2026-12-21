@@ -1,0 +1,3 @@
+215.75 GHz 25 ohm | opposite-model threshold in 0.029734 0.029800 | repeat diameter in 0.06757431 0.06757432 | losses dB 9.1207538 10.0000275 10.9707121 | squared determinant slack 2.925543153239243e-07
+186.75 GHz 100 ohm | opposite-model threshold in 0.023850 0.023860 | repeat diameter in 0.05737358 0.05737359 | losses dB 9.2283988 10.0000275 10.8554415 | squared determinant slack 1.218865577971521e-06
+PASS exact decisions and archived source rows

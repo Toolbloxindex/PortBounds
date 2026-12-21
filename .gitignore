@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+*.zip
+*.raw
+*.s2p
+*.S2P
+cache/
+.ruff_cache/
+.DS_Store
+*.partial

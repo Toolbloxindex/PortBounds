@@ -1,0 +1,3 @@
+# Retrieval adjustment after the on-wafer test
+
+All 24 requests exceeded the 300,000-byte response limit in choose.py. No body was saved or inspected. Retry the identical frozen URLs with a 6,000,000-byte per-file cap, keep exact source receipts, no replacements, same scorer and gates. This increases the potential download by 144 MB, within the cumulative 700 MB limit. Keep the first scoring attempt with 24 unavailable files in first_attempt. The on-wafer repeat panel is already known to meet the gate. The main panel shows no pointwise violations. Recheck both unchanged. No fixture response values have been seen.

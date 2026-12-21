@@ -1,0 +1,4 @@
+PASS 4096 synthetic 0.0 gains 0
+PASS 4096 synthetic 0.3333333333333333 gains 0
+PASS 4096 synthetic -0.3333333333333333 gains 0
+PASS 4096 synthetic (0.2+0.3j) gains 0

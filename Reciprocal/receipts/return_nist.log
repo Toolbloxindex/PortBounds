@@ -1,0 +1,5 @@
+counts {"files": 14, "duplicates": 0, "total": 177800, "violations": 12847, "borderline": 0, "symmetric": 0, "passes": 792, "fails": 37747, "ambiguous": 2, "margin": 0, "conventional": 2, "axis": 2, "corners": 2, "stable_disk": 38539, "hidden": 0, "hidden_pass": 0, "beyond_corners": 0, "stable_beyond_disk": 0, "extra": 0}
+files {"total": 14, "violations": 13, "fails": 13, "stable_disk": 13, "passes": 7, "ambiguous": 2, "conventional": 2, "axis": 2, "corners": 2}
+loads {"25": {"passes": 392, "fails": 12455, "ambiguous": 0, "margin": 0, "conventional": 0, "axis": 0, "corners": 0, "stable_disk": 12847, "hidden": 0, "hidden_pass": 0, "beyond_corners": 0, "stable_beyond_disk": 0, "extra": 0}, "50": {"passes": 380, "fails": 12467, "ambiguous": 0, "margin": 0, "conventional": 0, "axis": 0, "corners": 0, "stable_disk": 12847, "hidden": 0, "hidden_pass": 0, "beyond_corners": 0, "stable_beyond_disk": 0, "extra": 0}, "100": {"passes": 20, "fails": 12825, "ambiguous": 2, "margin": 0, "conventional": 2, "axis": 2, "corners": 2, "stable_disk": 12845, "hidden": 0, "hidden_pass": 0, "beyond_corners": 0, "stable_beyond_disk": 0, "extra": 0}}
+examples {}
+CPU 2.844

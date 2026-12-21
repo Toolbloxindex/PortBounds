@@ -1,0 +1,9 @@
+{
+  "files": {
+    "PLAN.json": "dbc463d11e0a8c2caba517a81a295be543809d96de00afa0b12d67f27d6b490c",
+    "THEOREMS.md": "ff697fd0a0e939f784390346587a0464d5e6a970ae6bb2baee2381732fc13831",
+    "classify.py": "536146339f77961a5d2c1679e04bc6b968e29b847dd3cf962ead85f559062ccc",
+    "independent.py": "654a54f30912a67a2f1d62feb370ebc2911af5158a1a20f08229fd605ebca447",
+    "trial.py": "ccb167fc0160d67c5d22fa19fe8603eb0c6b0f24d5a2efa16941bcf439dabd11"
+  }
+}

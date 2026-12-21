@@ -1,0 +1,7 @@
+25 lower_n 3064 determinant 2893 simple 171 neither 0
+25 upper_n 3037 width_1e-4 2688 width_1e-5 2338
+50 lower_n 688 determinant 685 simple 3 neither 0
+50 upper_n 675 width_1e-4 539 width_1e-5 515
+100 lower_n 3508 determinant 3290 simple 219 neither 0
+100 upper_n 3217 width_1e-4 2707 width_1e-5 2562
+PASS CPU 2.0

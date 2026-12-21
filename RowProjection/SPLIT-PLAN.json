@@ -1,0 +1,23 @@
+{
+  "utc": "2026-12-21T01:40:41+00:00",
+  "sha256": "69bd468693e4b946a8bcbf70bcf3179430da544180e960b482bdbbbafe70f353",
+  "snapshot": {
+    "run": "nuclear-split",
+    "created_utc": "2026-12-21T01:40:41+00:00",
+    "stage": "pilot",
+    "parent_run": "",
+    "question": "Can the entire vertical block projection distance and optimizer be recovered by splitting the lower Gram matrix, with an explicit one-dimensional search?",
+    "user_and_decision": "Turn a uniqueness theorem into a constructive tool. The practical target is a checkable answer using only small Hermitian matrices when the input is tall and excluded outputs are few.",
+    "closest_work_and_urls": "https://arxiv.org/abs/2205.08442 describes equality for the nuclear norm. https://epubs.siam.org/doi/abs/10.1137/0120053 gives shorting. General convex splitting already solves this projection. No speed or priority claim.",
+    "novel_difference": "For tr|A|>1 test whether the minimum equals the maximum over 0≤X≤T*T of hypot(tr√(A*A+X)−1,tr√(T*T−X)). Conjecture that the maximizing split comes from a strictly concave weighted trace-root problem and monotone budget inversion, with C=√(A*A+X)−√(T*T−X)/α positive. Look for failure of complements, rank dependence, or boundary plateau.",
+    "data_version_access_and_rights": "Self-generated matrices under a fixed rule, small rational examples, no external measurement claims.",
+    "ground_truth_and_limitations": "Theory evaluated by proof. Independent numerical checks by arbitrary-feasible primal and dual bounds and by comparing with the original unsplit objective. A zero residual between floating numbers alone cannot verify a theorem.",
+    "independent_unit_and_split": "Known two-column and 158 previous cases are development. Use >=80 fresh fixed-seed cases including n=3,5,8, complex and real, lower rank 1 to 3, at least 8 full lower blocks and independently varied spectra. Test singular A and support-deficient stacked inputs as well as very tall synthetic cases if feasible. No measurement data.",
+    "baselines_and_budget": "Compare against direct splitting by independent.py and the two elementary bounds X=0 and X=T*T. Include a counterexample to using only the endpoints and to a split commuting with T*T if one exists. Charge algorithm runtime separately and retain difficult cases.",
+    "primary_metric_and_minimum_effect": "Require a complete exact proof of formula and recovery, a total of 80 valid unseen pairs, normalized gaps <5e-5 between a feasible primal prediction and split lower bound on every declared case, overlap with an independently computed bound. Demonstrate a strict noncommuting interior improvement in at least one case as a separate objective.",
+    "stop_condition": "Stop general claim for any true counterexample. A convergence failure leaves algorithm inconclusive with receipt. Retain the proven region separately. No novelty or speed claims from numerical correctness.",
+    "negative_control": "For at least one exact case prove both endpoint failures and check the equality budget. Verify monotonicity on a grid, including a flat portion, and verify both real and complex unitary changes, Gram support, rank-deficient top blocks and the triangle face.",
+    "cost_ceiling_and_time_limit": "CPU only, <=2400 process CPU seconds plus 250 for checks. 1.2 GiB peak. No Colab, downloads or purchase needed. Pause in protected receiver timing.",
+    "command": "cd ../RowProjection && python exact_split.py && python check_split.py --check"
+  }
+}

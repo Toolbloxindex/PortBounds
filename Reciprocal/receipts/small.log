@@ -1,0 +1,16 @@
+(25, 0) {'violations': 6082, 'ambiguous': 15, 'hidden': 11} files {'violations': 414, 'ambiguous': 11, 'hidden': 9}
+(25, 1) {'violations': 40980, 'ambiguous': 644, 'hidden': 346} files {'violations': 408, 'ambiguous': 148, 'hidden': 123}
+(25, 2) {'violations': 90921, 'ambiguous': 7505, 'hidden': 5003} files {'violations': 408, 'ambiguous': 279, 'hidden': 267}
+(25, 3) {'violations': 30671, 'ambiguous': 5495, 'hidden': 4297} files {'violations': 382, 'ambiguous': 225, 'hidden': 220}
+(25, 4) {'violations': 8604, 'ambiguous': 3400, 'hidden': 2786} files {'violations': 210, 'ambiguous': 123, 'hidden': 119}
+(50, 0) {'violations': 6082, 'ambiguous': 0, 'hidden': 0} files {'violations': 414}
+(50, 1) {'violations': 40980, 'ambiguous': 189, 'hidden': 170} files {'violations': 408, 'ambiguous': 104, 'hidden': 98}
+(50, 2) {'violations': 90921, 'ambiguous': 2448, 'hidden': 2192} files {'violations': 408, 'ambiguous': 289, 'hidden': 279}
+(50, 3) {'violations': 30671, 'ambiguous': 3031, 'hidden': 2845} files {'violations': 382, 'ambiguous': 188, 'hidden': 188}
+(50, 4) {'violations': 8604, 'ambiguous': 2346, 'hidden': 2043} files {'violations': 210, 'ambiguous': 112, 'hidden': 111}
+(100, 0) {'violations': 6082, 'ambiguous': 3, 'hidden': 2} files {'violations': 414, 'ambiguous': 3, 'hidden': 2}
+(100, 1) {'violations': 40980, 'ambiguous': 279, 'hidden': 179} files {'violations': 408, 'ambiguous': 94, 'hidden': 77}
+(100, 2) {'violations': 90921, 'ambiguous': 3019, 'hidden': 1883} files {'violations': 408, 'ambiguous': 239, 'hidden': 233}
+(100, 3) {'violations': 30671, 'ambiguous': 3044, 'hidden': 2291} files {'violations': 382, 'ambiguous': 175, 'hidden': 171}
+(100, 4) {'violations': 8604, 'ambiguous': 1727, 'hidden': 1511} files {'violations': 210, 'ambiguous': 82, 'hidden': 81}
+minimum_gap 0.0 CPU 11.625

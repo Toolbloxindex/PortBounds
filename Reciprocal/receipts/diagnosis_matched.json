@@ -1,0 +1,36 @@
+{
+  "reference_ohms": 50.0,
+  "load_ohms": 50.0,
+  "budget": 0.06757431,
+  "target_db": 10.0,
+  "minimum_distance": 0.011305487533679716,
+  "nearest": [
+    [
+      [
+        0.03310247790863971,
+        -0.01228927184380336
+      ],
+      [
+        0.1044976865442472,
+        -0.9783852289599212
+      ]
+    ],
+    [
+      [
+        0.1044976865442472,
+        -0.9783852289599212
+      ],
+      [
+        0.03114968955622996,
+        0.048968674983693866
+      ]
+    ]
+  ],
+  "scope": "one frequency only, no calibration or broadband realizability assertion",
+  "outer_center": [
+    0.02670426164267858,
+    -0.00965384794442963
+  ],
+  "outer_radius": 0.0675532952457415,
+  "decision": "all eligible models clear"
+}
