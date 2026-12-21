@@ -1,0 +1,26 @@
+{
+  "run": "reciprocal-disks",
+  "verdict": "PROMISING",
+  "observed_metrics": "All 213 previously unresolved cases were resolved. Exact proof of 125 clear, 17 short and 71 conflicting pairs. 142 stable results across 18 files, of which 84 across 17 files survive as additional decisions beyond both stronger scalar controls. All matched independently converted and original binary64 values as well as a wider 1e-11 roundoff envelope. 24.890625 CPU s, 25.875 wall, peak 112152576 B for selection, pilot and controls, zero CU.",
+  "independent_sample_count": "All 213 earlier open cases in 22 of 49 reused files. No fresh object or claim of 213 independent samples. 264 additional controls in 48 of the same files.",
+  "control_result": "Regenerated all 99582 earlier decisions. 264 controls agreed exactly. Direct SLSQP found 68 of the 71 pairs. Previous scalar passivity/supporting planes resolved 58 stable. Both integer arc and fractional half-plane replays agreed with every claim. Both rejected 16 tamper cases. Post hoc Clarabel on the same transform also matched all 213, including 214 AlmostSolved queries, and was faster on this implementation (2.34 process s versus 3.28 in the custom proposal step). No speed claim.",
+  "uncertainty_and_failure_modes": "Roundoff-deterministic numerical inputs and conditional fit tolerances. No measured probability, field coverage, device safety, or optimal low-order rational fit. Transfer study needed. The SDP alternative rules out an argument for a unique optimization advantage. No outside review or novelty claim.",
+  "evidence_paths": [
+    "../PortBounds/disks/PROTOCOL.md",
+    "../PortBounds/disks/receipts/protocol.json",
+    "../PortBounds/disks/receipts/pilot.json",
+    "../PortBounds/disks/receipts/pilot-cost.json",
+    "../PortBounds/disks/receipts/examples.json",
+    "../PortBounds/disks/receipts/sdp.json",
+    "../PortBounds/disks/replay.py",
+    "../PortBounds/disks/second.py",
+    "../PortBounds/disks/solver.py",
+    "../PortBounds/disks/receipts/margins.json",
+    "../PortBounds/disks/near.py"
+  ],
+  "replay_command": "cd ../PortBounds && python -B -S disks/replay.py && python -B -S disks/near.py && python -B disks/pilot.py --cache ../IndependentReview/dec21/cache --check && python -B -S disks/replay.py --require-private",
+  "actual_cu": 0,
+  "elapsed_minutes": 54.5,
+  "decision_reason": "Passed the predeclared technical gate, including 84 additional stable decisions beyond the stricter older analysis and zero contradictions. The exact proofs are useful independent of numerical solver choice.",
+  "next_step": "Freeze code, test new sources without opening any response beforehand, build an offline viewer with exact verification and evaluate engineering impact rather than counting frequencies alone."
+}

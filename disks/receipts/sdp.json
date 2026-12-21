@@ -1,0 +1,2368 @@
+{
+  "counts": {
+    "both": 71,
+    "clear": 125,
+    "short": 17
+  },
+  "cpu": 2.34375,
+  "diffs": [],
+  "rows": [
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          10
+        ]
+      ],
+      "id": "1-35d76fb4a4b47f31-8-Z25-D1",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          11
+        ]
+      ],
+      "id": "1-b9da8df0c01abbaf-16-Z25-D1",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          10
+        ]
+      ],
+      "id": "1-b9da8df0c01abbaf-17-Z25-D1",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          12
+        ]
+      ],
+      "id": "1-b1104de9c75fda1a-1-Z25-D1",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          12
+        ]
+      ],
+      "id": "1-fc8ee3a6dccda320-11-Z25-D1",
+      "label": "short",
+      "prior": "short"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          13
+        ]
+      ],
+      "id": "1-fc8ee3a6dccda320-12-Z25-D1",
+      "label": "both",
+      "prior": "both"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          10
+        ]
+      ],
+      "id": "1-fc8ee3a6dccda320-22-Z25-D1",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          11
+        ]
+      ],
+      "id": "1-fc8ee3a6dccda320-23-Z25-D1",
+      "label": "both",
+      "prior": "both"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          15
+        ]
+      ],
+      "id": "4-ee84215c90b6e59c-103-Z25-D1",
+      "label": "short",
+      "prior": "short"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          10
+        ]
+      ],
+      "id": "1-35d76fb4a4b47f31-17-Z25-D5",
+      "label": "both",
+      "prior": "both"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          11
+        ]
+      ],
+      "id": "1-35d76fb4a4b47f31-18-Z25-D5",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          11
+        ]
+      ],
+      "id": "1-35d76fb4a4b47f31-20-Z25-D5",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          13
+        ]
+      ],
+      "id": "1-b9da8df0c01abbaf-49-Z25-D5",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          12
+        ]
+      ],
+      "id": "1-8bcad07a0b0dd427-42-Z25-D5",
+      "label": "both",
+      "prior": "both"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          11
+        ]
+      ],
+      "id": "1-d501da5f8863f860-105-Z25-D5",
+      "label": "both",
+      "prior": "both"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          11
+        ]
+      ],
+      "id": "1-336df0750f42d0cd-52-Z25-D5",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          12
+        ]
+      ],
+      "id": "2-61a461df5f3163e5-1044-Z25-D5",
+      "label": "both",
+      "prior": "both"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          11
+        ]
+      ],
+      "id": "2-3a0f49390257ed5b-748-Z25-D5",
+      "label": "short",
+      "prior": "short"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          10
+        ]
+      ],
+      "id": "2-3a0f49390257ed5b-796-Z25-D5",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          12
+        ]
+      ],
+      "id": "2-3a0f49390257ed5b-992-Z25-D5",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "Solved",
+          12
+        ]
+      ],
+      "id": "2-3a0f49390257ed5b-996-Z25-D5",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          11
+        ]
+      ],
+      "id": "2-3a0f49390257ed5b-1000-Z25-D5",
+      "label": "both",
+      "prior": "both"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          9
+        ]
+      ],
+      "id": "2-8589bb28588973dc-1420-Z25-D5",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          11
+        ]
+      ],
+      "id": "2-bba95fa8210d7142-356-Z25-D5",
+      "label": "short",
+      "prior": "short"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          10
+        ]
+      ],
+      "id": "2-bba95fa8210d7142-732-Z25-D5",
+      "label": "both",
+      "prior": "both"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          9
+        ]
+      ],
+      "id": "2-bba95fa8210d7142-888-Z25-D5",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          9
+        ]
+      ],
+      "id": "2-bba95fa8210d7142-892-Z25-D5",
+      "label": "both",
+      "prior": "both"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          11
+        ]
+      ],
+      "id": "2-bba95fa8210d7142-968-Z25-D5",
+      "label": "short",
+      "prior": "short"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          10
+        ]
+      ],
+      "id": "2-e4ee4a409bff905f-604-Z25-D5",
+      "label": "short",
+      "prior": "short"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          10
+        ]
+      ],
+      "id": "2-e4ee4a409bff905f-820-Z25-D5",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          11
+        ]
+      ],
+      "id": "2-e4ee4a409bff905f-824-Z25-D5",
+      "label": "both",
+      "prior": "both"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          11
+        ]
+      ],
+      "id": "2-e4ee4a409bff905f-876-Z25-D5",
+      "label": "short",
+      "prior": "short"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          12
+        ]
+      ],
+      "id": "2-951bfaafb2ceba0b-1028-Z25-D5",
+      "label": "short",
+      "prior": "short"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          11
+        ]
+      ],
+      "id": "2-951bfaafb2ceba0b-1300-Z25-D5",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          9
+        ]
+      ],
+      "id": "2-951bfaafb2ceba0b-1416-Z25-D5",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          13
+        ]
+      ],
+      "id": "4-54dd998b8c577310-267-Z50-D1",
+      "label": "both",
+      "prior": "both"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          13
+        ]
+      ],
+      "id": "4-54dd998b8c577310-268-Z50-D1",
+      "label": "both",
+      "prior": "both"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          16
+        ]
+      ],
+      "id": "4-c74504dcec7b75c6-67-Z50-D1",
+      "label": "both",
+      "prior": "both"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          13
+        ]
+      ],
+      "id": "1-8bcad07a0b0dd427-59-Z50-D5",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          11
+        ]
+      ],
+      "id": "2-3a0f49390257ed5b-876-Z50-D5",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          10
+        ]
+      ],
+      "id": "2-bba95fa8210d7142-420-Z50-D5",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          11
+        ]
+      ],
+      "id": "2-bba95fa8210d7142-464-Z50-D5",
+      "label": "short",
+      "prior": "short"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          11
+        ]
+      ],
+      "id": "2-bba95fa8210d7142-780-Z50-D5",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          10
+        ]
+      ],
+      "id": "2-c1e3fd8738f38b45-888-Z50-D5",
+      "label": "short",
+      "prior": "short"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          12
+        ]
+      ],
+      "id": "2-e4ee4a409bff905f-740-Z50-D5",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          9
+        ]
+      ],
+      "id": "4-278a8b1f5e96c841-32-Z50-D5",
+      "label": "both",
+      "prior": "both"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          12
+        ]
+      ],
+      "id": "4-54dd998b8c577310-267-Z50-D5",
+      "label": "both",
+      "prior": "both"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          11
+        ]
+      ],
+      "id": "4-54dd998b8c577310-268-Z50-D5",
+      "label": "both",
+      "prior": "both"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          11
+        ]
+      ],
+      "id": "4-ee84215c90b6e59c-13-Z50-D5",
+      "label": "both",
+      "prior": "both"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          11
+        ]
+      ],
+      "id": "4-c74504dcec7b75c6-67-Z50-D5",
+      "label": "both",
+      "prior": "both"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          13
+        ]
+      ],
+      "id": "1-8bcad07a0b0dd427-21-Z100-D1",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          18
+        ]
+      ],
+      "id": "4-a1376cba259ac710-259-Z100-D1",
+      "label": "both",
+      "prior": "both"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          11
+        ],
+        [
+          "AlmostSolved",
+          11
+        ],
+        [
+          "AlmostSolved",
+          12
+        ]
+      ],
+      "id": "4-278a8b1f5e96c841-167-Z100-D1",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          11
+        ]
+      ],
+      "id": "4-278a8b1f5e96c841-168-Z100-D1",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          12
+        ]
+      ],
+      "id": "4-278a8b1f5e96c841-169-Z100-D1",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          11
+        ]
+      ],
+      "id": "4-278a8b1f5e96c841-170-Z100-D1",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          11
+        ]
+      ],
+      "id": "4-278a8b1f5e96c841-171-Z100-D1",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          11
+        ]
+      ],
+      "id": "4-278a8b1f5e96c841-172-Z100-D1",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          11
+        ]
+      ],
+      "id": "4-278a8b1f5e96c841-173-Z100-D1",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          13
+        ]
+      ],
+      "id": "4-278a8b1f5e96c841-174-Z100-D1",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          11
+        ]
+      ],
+      "id": "4-487affb40e76a05d-247-Z100-D1",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          13
+        ]
+      ],
+      "id": "4-487affb40e76a05d-248-Z100-D1",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          12
+        ]
+      ],
+      "id": "4-487affb40e76a05d-249-Z100-D1",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          12
+        ]
+      ],
+      "id": "4-487affb40e76a05d-250-Z100-D1",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          12
+        ]
+      ],
+      "id": "4-487affb40e76a05d-251-Z100-D1",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          12
+        ]
+      ],
+      "id": "4-487affb40e76a05d-252-Z100-D1",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          13
+        ]
+      ],
+      "id": "4-ee84215c90b6e59c-240-Z100-D1",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          15
+        ]
+      ],
+      "id": "4-ee84215c90b6e59c-241-Z100-D1",
+      "label": "both",
+      "prior": "both"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          11
+        ]
+      ],
+      "id": "4-ee84215c90b6e59c-242-Z100-D1",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          10
+        ]
+      ],
+      "id": "4-ee84215c90b6e59c-243-Z100-D1",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          11
+        ]
+      ],
+      "id": "4-ee84215c90b6e59c-244-Z100-D1",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          12
+        ]
+      ],
+      "id": "4-ee84215c90b6e59c-245-Z100-D1",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          11
+        ]
+      ],
+      "id": "4-ee84215c90b6e59c-246-Z100-D1",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          14
+        ]
+      ],
+      "id": "4-ee84215c90b6e59c-247-Z100-D1",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          12
+        ]
+      ],
+      "id": "4-ee84215c90b6e59c-248-Z100-D1",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          15
+        ]
+      ],
+      "id": "4-ee84215c90b6e59c-249-Z100-D1",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          15
+        ]
+      ],
+      "id": "4-ee84215c90b6e59c-250-Z100-D1",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          12
+        ]
+      ],
+      "id": "4-ee84215c90b6e59c-251-Z100-D1",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          14
+        ]
+      ],
+      "id": "4-ee84215c90b6e59c-252-Z100-D1",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          13
+        ]
+      ],
+      "id": "4-ee84215c90b6e59c-253-Z100-D1",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          13
+        ]
+      ],
+      "id": "4-ee84215c90b6e59c-254-Z100-D1",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          11
+        ]
+      ],
+      "id": "4-ee84215c90b6e59c-255-Z100-D1",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          10
+        ]
+      ],
+      "id": "4-ee84215c90b6e59c-256-Z100-D1",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          17
+        ]
+      ],
+      "id": "4-ee84215c90b6e59c-257-Z100-D1",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          15
+        ]
+      ],
+      "id": "4-ee84215c90b6e59c-258-Z100-D1",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          12
+        ]
+      ],
+      "id": "4-ee84215c90b6e59c-259-Z100-D1",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          11
+        ]
+      ],
+      "id": "4-ee84215c90b6e59c-260-Z100-D1",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          12
+        ]
+      ],
+      "id": "4-ee84215c90b6e59c-261-Z100-D1",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          11
+        ]
+      ],
+      "id": "4-ee84215c90b6e59c-262-Z100-D1",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          11
+        ]
+      ],
+      "id": "4-ee84215c90b6e59c-263-Z100-D1",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          12
+        ]
+      ],
+      "id": "4-ee84215c90b6e59c-264-Z100-D1",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          11
+        ]
+      ],
+      "id": "4-ee84215c90b6e59c-265-Z100-D1",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          14
+        ]
+      ],
+      "id": "4-ee84215c90b6e59c-266-Z100-D1",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          15
+        ]
+      ],
+      "id": "4-ee84215c90b6e59c-267-Z100-D1",
+      "label": "both",
+      "prior": "both"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          19
+        ]
+      ],
+      "id": "1-ba9a1fcd5d147284-44-Z100-D5",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          17
+        ]
+      ],
+      "id": "1-b1104de9c75fda1a-25-Z100-D5",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          14
+        ]
+      ],
+      "id": "1-b1104de9c75fda1a-26-Z100-D5",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          11
+        ]
+      ],
+      "id": "1-b1104de9c75fda1a-27-Z100-D5",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          14
+        ]
+      ],
+      "id": "1-b1104de9c75fda1a-28-Z100-D5",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          13
+        ]
+      ],
+      "id": "1-47792c274f444c44-12-Z100-D5",
+      "label": "short",
+      "prior": "short"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          12
+        ]
+      ],
+      "id": "2-3a0f49390257ed5b-1000-Z100-D5",
+      "label": "short",
+      "prior": "short"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          9
+        ]
+      ],
+      "id": "2-3a0f49390257ed5b-1116-Z100-D5",
+      "label": "both",
+      "prior": "both"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          9
+        ]
+      ],
+      "id": "2-3a0f49390257ed5b-1120-Z100-D5",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          11
+        ]
+      ],
+      "id": "2-3a0f49390257ed5b-1124-Z100-D5",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          12
+        ]
+      ],
+      "id": "2-3a0f49390257ed5b-1128-Z100-D5",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          11
+        ]
+      ],
+      "id": "2-3a0f49390257ed5b-1132-Z100-D5",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          11
+        ]
+      ],
+      "id": "2-3a0f49390257ed5b-1152-Z100-D5",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          11
+        ]
+      ],
+      "id": "2-3a0f49390257ed5b-1156-Z100-D5",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          9
+        ]
+      ],
+      "id": "2-3a0f49390257ed5b-1160-Z100-D5",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          13
+        ]
+      ],
+      "id": "2-3a0f49390257ed5b-1164-Z100-D5",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          11
+        ]
+      ],
+      "id": "2-3a0f49390257ed5b-1168-Z100-D5",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          10
+        ]
+      ],
+      "id": "2-3a0f49390257ed5b-1172-Z100-D5",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          12
+        ]
+      ],
+      "id": "2-3a0f49390257ed5b-1176-Z100-D5",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          10
+        ]
+      ],
+      "id": "2-3a0f49390257ed5b-1180-Z100-D5",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          11
+        ]
+      ],
+      "id": "2-3a0f49390257ed5b-1184-Z100-D5",
+      "label": "both",
+      "prior": "both"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          11
+        ]
+      ],
+      "id": "2-3a0f49390257ed5b-1188-Z100-D5",
+      "label": "both",
+      "prior": "both"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          11
+        ]
+      ],
+      "id": "2-3a0f49390257ed5b-1192-Z100-D5",
+      "label": "both",
+      "prior": "both"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          11
+        ]
+      ],
+      "id": "2-bba95fa8210d7142-324-Z100-D5",
+      "label": "short",
+      "prior": "short"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          12
+        ]
+      ],
+      "id": "2-bba95fa8210d7142-900-Z100-D5",
+      "label": "short",
+      "prior": "short"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          13
+        ]
+      ],
+      "id": "2-bba95fa8210d7142-1452-Z100-D5",
+      "label": "short",
+      "prior": "short"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          11
+        ]
+      ],
+      "id": "2-e4ee4a409bff905f-168-Z100-D5",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          12
+        ]
+      ],
+      "id": "2-e4ee4a409bff905f-828-Z100-D5",
+      "label": "short",
+      "prior": "short"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          9
+        ]
+      ],
+      "id": "2-e4ee4a409bff905f-876-Z100-D5",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          12
+        ]
+      ],
+      "id": "2-951bfaafb2ceba0b-1092-Z100-D5",
+      "label": "short",
+      "prior": "short"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          10
+        ]
+      ],
+      "id": "2-951bfaafb2ceba0b-1472-Z100-D5",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          12
+        ]
+      ],
+      "id": "4-278a8b1f5e96c841-217-Z100-D5",
+      "label": "both",
+      "prior": "both"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          11
+        ]
+      ],
+      "id": "4-278a8b1f5e96c841-218-Z100-D5",
+      "label": "both",
+      "prior": "both"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          10
+        ]
+      ],
+      "id": "4-278a8b1f5e96c841-219-Z100-D5",
+      "label": "both",
+      "prior": "both"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          12
+        ]
+      ],
+      "id": "4-278a8b1f5e96c841-220-Z100-D5",
+      "label": "both",
+      "prior": "both"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          12
+        ]
+      ],
+      "id": "4-278a8b1f5e96c841-221-Z100-D5",
+      "label": "both",
+      "prior": "both"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          11
+        ]
+      ],
+      "id": "4-278a8b1f5e96c841-222-Z100-D5",
+      "label": "both",
+      "prior": "both"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          10
+        ]
+      ],
+      "id": "4-278a8b1f5e96c841-223-Z100-D5",
+      "label": "both",
+      "prior": "both"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          10
+        ]
+      ],
+      "id": "4-278a8b1f5e96c841-224-Z100-D5",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          11
+        ]
+      ],
+      "id": "4-278a8b1f5e96c841-225-Z100-D5",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          13
+        ]
+      ],
+      "id": "4-278a8b1f5e96c841-226-Z100-D5",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          11
+        ]
+      ],
+      "id": "4-278a8b1f5e96c841-227-Z100-D5",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          12
+        ]
+      ],
+      "id": "4-278a8b1f5e96c841-228-Z100-D5",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          11
+        ]
+      ],
+      "id": "4-278a8b1f5e96c841-229-Z100-D5",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          11
+        ]
+      ],
+      "id": "4-278a8b1f5e96c841-230-Z100-D5",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          11
+        ]
+      ],
+      "id": "4-54dd998b8c577310-179-Z100-D5",
+      "label": "both",
+      "prior": "both"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          11
+        ]
+      ],
+      "id": "4-54dd998b8c577310-180-Z100-D5",
+      "label": "both",
+      "prior": "both"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          12
+        ]
+      ],
+      "id": "4-54dd998b8c577310-181-Z100-D5",
+      "label": "both",
+      "prior": "both"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          11
+        ]
+      ],
+      "id": "4-54dd998b8c577310-182-Z100-D5",
+      "label": "both",
+      "prior": "both"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          10
+        ]
+      ],
+      "id": "4-54dd998b8c577310-183-Z100-D5",
+      "label": "both",
+      "prior": "both"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          11
+        ]
+      ],
+      "id": "4-54dd998b8c577310-184-Z100-D5",
+      "label": "both",
+      "prior": "both"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          11
+        ]
+      ],
+      "id": "4-54dd998b8c577310-185-Z100-D5",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          10
+        ]
+      ],
+      "id": "4-54dd998b8c577310-186-Z100-D5",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          17
+        ]
+      ],
+      "id": "4-54dd998b8c577310-187-Z100-D5",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          10
+        ]
+      ],
+      "id": "4-54dd998b8c577310-194-Z100-D5",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          11
+        ]
+      ],
+      "id": "4-54dd998b8c577310-195-Z100-D5",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          10
+        ]
+      ],
+      "id": "4-54dd998b8c577310-196-Z100-D5",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          12
+        ]
+      ],
+      "id": "4-54dd998b8c577310-197-Z100-D5",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          12
+        ]
+      ],
+      "id": "4-54dd998b8c577310-198-Z100-D5",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          14
+        ]
+      ],
+      "id": "4-54dd998b8c577310-199-Z100-D5",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          13
+        ]
+      ],
+      "id": "4-54dd998b8c577310-200-Z100-D5",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          11
+        ]
+      ],
+      "id": "4-54dd998b8c577310-201-Z100-D5",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          12
+        ]
+      ],
+      "id": "4-54dd998b8c577310-202-Z100-D5",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          11
+        ]
+      ],
+      "id": "4-54dd998b8c577310-203-Z100-D5",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          11
+        ]
+      ],
+      "id": "4-54dd998b8c577310-204-Z100-D5",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          11
+        ]
+      ],
+      "id": "4-54dd998b8c577310-205-Z100-D5",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          10
+        ]
+      ],
+      "id": "4-54dd998b8c577310-206-Z100-D5",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          10
+        ]
+      ],
+      "id": "4-54dd998b8c577310-207-Z100-D5",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          10
+        ]
+      ],
+      "id": "4-487affb40e76a05d-299-Z100-D5",
+      "label": "both",
+      "prior": "both"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          10
+        ]
+      ],
+      "id": "4-487affb40e76a05d-300-Z100-D5",
+      "label": "both",
+      "prior": "both"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          10
+        ]
+      ],
+      "id": "4-487affb40e76a05d-301-Z100-D5",
+      "label": "both",
+      "prior": "both"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          10
+        ]
+      ],
+      "id": "4-487affb40e76a05d-302-Z100-D5",
+      "label": "both",
+      "prior": "both"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          10
+        ]
+      ],
+      "id": "4-487affb40e76a05d-303-Z100-D5",
+      "label": "both",
+      "prior": "both"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          10
+        ]
+      ],
+      "id": "4-487affb40e76a05d-304-Z100-D5",
+      "label": "both",
+      "prior": "both"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          12
+        ]
+      ],
+      "id": "4-487affb40e76a05d-305-Z100-D5",
+      "label": "both",
+      "prior": "both"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          11
+        ]
+      ],
+      "id": "4-487affb40e76a05d-306-Z100-D5",
+      "label": "both",
+      "prior": "both"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          15
+        ]
+      ],
+      "id": "4-487affb40e76a05d-307-Z100-D5",
+      "label": "both",
+      "prior": "both"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          14
+        ]
+      ],
+      "id": "4-487affb40e76a05d-308-Z100-D5",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          14
+        ]
+      ],
+      "id": "4-487affb40e76a05d-309-Z100-D5",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          20
+        ]
+      ],
+      "id": "4-487affb40e76a05d-310-Z100-D5",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          11
+        ]
+      ],
+      "id": "4-487affb40e76a05d-311-Z100-D5",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          11
+        ]
+      ],
+      "id": "4-487affb40e76a05d-312-Z100-D5",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          11
+        ]
+      ],
+      "id": "4-487affb40e76a05d-313-Z100-D5",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          10
+        ]
+      ],
+      "id": "4-487affb40e76a05d-314-Z100-D5",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          10
+        ]
+      ],
+      "id": "4-487affb40e76a05d-315-Z100-D5",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          11
+        ]
+      ],
+      "id": "4-487affb40e76a05d-316-Z100-D5",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          11
+        ]
+      ],
+      "id": "4-487affb40e76a05d-317-Z100-D5",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          10
+        ]
+      ],
+      "id": "4-487affb40e76a05d-318-Z100-D5",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          11
+        ]
+      ],
+      "id": "4-487affb40e76a05d-319-Z100-D5",
+      "label": "both",
+      "prior": "both"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          10
+        ]
+      ],
+      "id": "4-487affb40e76a05d-320-Z100-D5",
+      "label": "both",
+      "prior": "both"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          13
+        ]
+      ],
+      "id": "4-487affb40e76a05d-321-Z100-D5",
+      "label": "both",
+      "prior": "both"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          10
+        ]
+      ],
+      "id": "4-487affb40e76a05d-344-Z100-D5",
+      "label": "both",
+      "prior": "both"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          12
+        ]
+      ],
+      "id": "4-487affb40e76a05d-345-Z100-D5",
+      "label": "both",
+      "prior": "both"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          11
+        ]
+      ],
+      "id": "4-487affb40e76a05d-346-Z100-D5",
+      "label": "both",
+      "prior": "both"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          11
+        ]
+      ],
+      "id": "4-487affb40e76a05d-347-Z100-D5",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          10
+        ]
+      ],
+      "id": "4-487affb40e76a05d-348-Z100-D5",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          10
+        ]
+      ],
+      "id": "4-ee84215c90b6e59c-352-Z100-D5",
+      "label": "both",
+      "prior": "both"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          9
+        ]
+      ],
+      "id": "4-ee84215c90b6e59c-353-Z100-D5",
+      "label": "both",
+      "prior": "both"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          9
+        ]
+      ],
+      "id": "4-ee84215c90b6e59c-354-Z100-D5",
+      "label": "both",
+      "prior": "both"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          9
+        ]
+      ],
+      "id": "4-ee84215c90b6e59c-355-Z100-D5",
+      "label": "both",
+      "prior": "both"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          9
+        ]
+      ],
+      "id": "4-ee84215c90b6e59c-356-Z100-D5",
+      "label": "both",
+      "prior": "both"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          9
+        ]
+      ],
+      "id": "4-ee84215c90b6e59c-357-Z100-D5",
+      "label": "both",
+      "prior": "both"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          9
+        ]
+      ],
+      "id": "4-ee84215c90b6e59c-358-Z100-D5",
+      "label": "both",
+      "prior": "both"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          10
+        ]
+      ],
+      "id": "4-ee84215c90b6e59c-359-Z100-D5",
+      "label": "both",
+      "prior": "both"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          10
+        ]
+      ],
+      "id": "4-ee84215c90b6e59c-360-Z100-D5",
+      "label": "both",
+      "prior": "both"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          9
+        ]
+      ],
+      "id": "4-ee84215c90b6e59c-361-Z100-D5",
+      "label": "both",
+      "prior": "both"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          10
+        ]
+      ],
+      "id": "4-ee84215c90b6e59c-362-Z100-D5",
+      "label": "both",
+      "prior": "both"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          9
+        ]
+      ],
+      "id": "4-ee84215c90b6e59c-363-Z100-D5",
+      "label": "both",
+      "prior": "both"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          10
+        ]
+      ],
+      "id": "4-ee84215c90b6e59c-364-Z100-D5",
+      "label": "both",
+      "prior": "both"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          11
+        ]
+      ],
+      "id": "4-ee84215c90b6e59c-365-Z100-D5",
+      "label": "both",
+      "prior": "both"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          10
+        ]
+      ],
+      "id": "4-ee84215c90b6e59c-366-Z100-D5",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          10
+        ]
+      ],
+      "id": "4-ee84215c90b6e59c-367-Z100-D5",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          13
+        ]
+      ],
+      "id": "4-ee84215c90b6e59c-385-Z100-D5",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          14
+        ]
+      ],
+      "id": "4-ee84215c90b6e59c-386-Z100-D5",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          10
+        ]
+      ],
+      "id": "4-ee84215c90b6e59c-387-Z100-D5",
+      "label": "clear",
+      "prior": "clear"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          11
+        ]
+      ],
+      "id": "4-ee84215c90b6e59c-388-Z100-D5",
+      "label": "both",
+      "prior": "both"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          12
+        ]
+      ],
+      "id": "4-ee84215c90b6e59c-389-Z100-D5",
+      "label": "both",
+      "prior": "both"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          11
+        ]
+      ],
+      "id": "4-ee84215c90b6e59c-390-Z100-D5",
+      "label": "both",
+      "prior": "both"
+    },
+    {
+      "effort": [
+        [
+          "AlmostSolved",
+          12
+        ]
+      ],
+      "id": "4-ee84215c90b6e59c-391-Z100-D5",
+      "label": "both",
+      "prior": "both"
+    }
+  ],
+  "statuses": {
+    "AlmostSolved": 214,
+    "Solved": 1
+  },
+  "version": "0.11.1",
+  "wall": 2.390000000130385
+}
