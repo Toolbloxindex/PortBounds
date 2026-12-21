@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1030" height="302" viewBox="0 0 1030 302" role="img" aria-labelledby="name detail">
+  <title id="name">Two answers from one 215.75 GHz measurement</title>
+  <desc id="detail">At a 25 ohm load, one admissible fit reflects 8 percent of incident power. Another reflects 12.24 percent. The limit is 10 percent. Both use a spectral budget of 0.06757432. Disagreement first becomes possible near 0.02980.</desc>
+  <rect x="0" y="0" width="1030" height="302" rx="16" fill="#10383f"/>
+  <g font-family="DejaVu Sans,Arial,sans-serif" fill="#fbfcf5">
+   <text x="40" y="43" font-size="16" letter-spacing="2" fill="#a2edd6">REFLECTED POWER</text>
+   <text x="990" y="43" font-size="16" text-anchor="end" fill="#c8dfe0">215.75 GHz   /   25 Ω   /   Spectral budget 0.06757432</text>
+   <rect x="49" y="123" height="32" width="466" fill="#275953"/>
+   <rect x="515" y="123" height="32" width="466" fill="#60463a"/>
+   <path d="M515 84V181" stroke="#fdfcf4" stroke-width="2"/>
+   <g text-anchor="middle" font-size="17">
+    <text x="515" y="204">10% limit</text>
+    <text x="49" y="181" fill="#c5dadb">6%</text><text x="981" y="181" fill="#c5dadb">14%</text>
+    <circle cx="281.65" cy="139" r="10" fill="#9ef3ce"/><circle cx="776.4" cy="139" r="10" fill="#ffc599"/>
+    <text x="281.65" y="106" font-size="30" fill="#9ef3ce" font-weight="bold">8.00%</text>
+    <text x="776.4" y="106" font-size="30" fill="#ffc599" font-weight="bold">12.24%</text>
+    <text x="281.65" y="187" fill="#bffbdf">10.971 dB   /   Pass</text>
+    <text x="776.4" y="187" fill="#ffd7b7">9.121 dB   /   Fail</text>
+   </g>
+   <path d="M40 232H990" stroke="#426369"/>
+   <text x="40" y="270" font-size="17">Both outcomes first become possible near a spectral distance of <tspan fill="#a2edd6" font-weight="bold">0.02980</tspan>.</text>
+   <text x="990" y="270" font-size="14" text-anchor="end" fill="#c8dfe0">Ausden et al. · CC BY 4.0</text>
+  </g>
+</svg>

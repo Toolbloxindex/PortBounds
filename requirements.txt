@@ -1,0 +1,6 @@
+# CPU experiments and the optional measurement download on Python 3.12
+numpy==2.5.5
+scipy==1.18.1
+psutil==7.2.2
+clarabel==0.11.1
+requests==2.34.2

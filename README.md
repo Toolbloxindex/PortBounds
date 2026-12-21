@@ -1,56 +1,88 @@
 # PortBounds
 
-**How much measurement error would change a pass into a fail?**
+**Could a passive, reciprocal model change a measured pass into a fail?**
 
-A two-port scattering matrix describes how incident waves generate outgoing waves at a single frequency. At a fixed real load, a common decision compares the reflection at the input with a specified limit. A repair can make a measured matrix reciprocal and passive, yet another equally plausible matrix can give the opposite answer.
+At **215.75 GHz**, two admissible models of the same through measurement reflect **8.00%** and **12.24%** of incident power. A 10 dB return-loss specification allows 10%. Which answer you get depends on how you fit the measurement.
 
-This private working package asks for evidence on both sides. A lower bound rules out a reversal below a stated radius. Two explicit matrices bound the radius from above. Read [the measurement problem](Reciprocal/BALL.md) and [the reproducible data notes](Reciprocal/README.md).
+PortBounds asks how much error would first permit that disagreement. At any given frequency it can supply a mathematical exclusion, two concrete counterexamples, or an explicit unresolved result. You can check the evidence without the optimizer that found it.
 
-| Measured frequency | Load | Radius where both outcomes first become possible | Two admissible return losses |
-| --- | ---: | ---: | ---: |
-| 215.75 GHz | 25 Ω | 0.029734 to 0.029800 | 9.121 and 10.971 dB |
-| 186.75 GHz | 100 Ω | 0.023850 to 0.023860 | 9.228 and 10.855 dB |
+[Read the six-page research note](note/PortBounds.pdf) · [Download the offline explorer](https://raw.githubusercontent.com/Toolbloxindex/PortBounds/main/PortBounds.html) · [Read the measurement study](disks/RESULTS.md)
 
-The examples use a 10 dB threshold, individual [through measurements by Ausden and colleagues](https://doi.org/10.5281/zenodo.22658069) and the spectral norm of an error in dimensionless scattering coefficients. Both matched 50 Ω controls clear. These two examples were selected for contrast. The repeatability scale has no stated coverage probability. A single-frequency contraction has no guarantee of realizability across a frequency band.
+![Two admissible fits on either side of the power threshold, with the budget at which they first disagree](note/example.svg)
 
-## Reproduce the two examples
+## Try it in a minute
 
-From this directory use Python 3.12 with assertions enabled. These commands need only the standard library.
+Save [PortBounds.html](PortBounds.html) and open it locally in a modern browser. It contains all its data and code.
 
-~~~sh
-python -B Reciprocal/check_certificates.py
-python -B Reciprocal/exact_check.py
-python -B Reciprocal/decimal_projection.py
-~~~
+1. Choose **215.75 GHz** and **25 Ω**. Set the spectral budget to **0.02**. Every admissible model falls short of 10 dB.
+2. Raise the budget to **0.03**. Inspect two model matrices that give opposite answers. Switch to **50 Ω** at that same budget. All candidates now pass.
+3. Choose **Nearest-fit discontinuity** to watch two measurement paths approach the same input while their closest fits stay 0.2 apart. In **Measurement study**, filter the independent results by source, load and budget.
 
-For your own measured point or another load, the [diagnostic](Reciprocal/README.md) also uses NumPy. Its answer is numerical. The two example certificates are checked separately using rational inequalities. A failed search leaves the question open.
+These examples use selected [through measurements by Ausden and colleagues](https://doi.org/10.5281/zenodo.22658069), with equal real 50 Ω references. The example budget comes from ten repeat measurements at one port and is applied to a separate reading at the other port. It has no assigned coverage probability.
 
-## Why include a general matrix theorem?
+## Check the result locally
 
-For a two-port at one frequency, the closest symmetric contraction in operator norm can jump under an arbitrarily small change in the skew component. [The proof](Reciprocal/LIMITS.md) gives the whole set of limits and an explicit pair of paths. A different objective such as Frobenius distance can be continuous. The operation has an exact [two-column representation](Reciprocal/TWO_COLUMNS.md) over the reals. This suggests a separate question with any number of columns.
-
-* [Uniqueness, fixed-rank limits and directional selection](RowProjection/THEOREMS.md) include a test using a Schur complement and an example where *no* unique optimum approaches along rank-one perturbations.
-* [A distance formula from a split Gram matrix](RowProjection/SPLIT.md) gives two proofs, a reconstruction and an explicit noncommuting example.
-* [An independent numerical comparison](RowProjection/results/sweep.json) checks 158 real and complex cases, with primal and dual bounds computed without the classification test. Run it with Python and NumPy.
+With Python 3.12, run the standard-library checks offline from the project root.
 
 ~~~sh
-python -B -S RowProjection/exact.py
-python -B -S RowProjection/exact_split.py
-python -B -S RowProjection/interior.py
-python -B RowProjection/trial.py --check
-python -B RowProjection/check_split.py --check
+python -B -S verify.py
 ~~~
 
-The first three checks use only the standard library. The numerical tests also require NumPy, SciPy and psutil. The [fresh challenge](RowProjection/results/split.json) used 96 additional cases, including 54 with a rank-deficient top and six with a shared nullspace. Each bound intersected the independent interval to within tolerance. The largest relative spread across the bounds and transformed inputs was 1.91 × 10⁻⁹ or less. The [initial development attempt](RowProjection/results/development.json) missed by as much as 0.2515. The final implementation was slower than the direct method on the fresh batch.
+For a new analysis install the numerical packages into a virtual environment. The commands below generate a single-frequency proof and a bracket on the smallest error that permits both answers. The last two commands need only the standard library.
 
-The [internal review](RowProjection/review/ROW_REVIEW.md) contains a separate proof of the split and covers singular directions and continuous selections. An [exact rational example](RowProjection/INTERIOR.md) forces a noncommuting split in the interior on its support. The second application under study is [a family of disks that can exclude an entire decision threshold](disks/RF_FEEDBACK.md). Run `python -B -S disks/rf_feedback.py` for two rational controls. The application experiment in [the locked plan](plans/reciprocal-disks/plan.json) is separate from the mathematics.
+~~~sh
+python -m pip install -r requirements.txt
+python -B disks/probe.py --demo 1 --load 25 --radius 0.05 --out point.json
+python -B disks/probe.py --demo 2 --load 100 --margins --out switch.json
+python -B -S disks/replay.py --file point.json
+python -B -S disks/near.py switch.json 0.05
+~~~
 
-The larger theorem has no direct multiport interpretation from the two-dimensional mapping. Classical ingredients include [shorted operators](https://epubs.siam.org/doi/abs/10.1137/0120053) and [nuclear norm equality and common polar factors](https://arxiv.org/abs/2205.08442). The work is a private research draft. Priority, external mathematical review and field usefulness remain open.
+### Bring a measurement
 
-## What failed
+~~~sh
+python -B disks/probe.py --file trace.s2p --hz 215750000000 --load 25 --radius 0.03
+~~~
 
-A prospective comparison across 49 manufacturer files gave fewer ambiguity witnesses for the constructive search than for projected gradient. Longer search found still more. We retain the adverse evidence and the limits of the sensitivity study in [the evidence notes](Reciprocal/EVIDENCE.md). Neither a large number of related frequencies nor a simulated error budget is a count of independent real failures.
+Choose an exact positive frequency present in your file. The [reader](disks/touchstone.py) expects a single two-port Touchstone 1.x sweep in increasing order. Include one explicit option line, for example `# GHz S RI R 50`, and nine values per row in frequency, S11, S21, S12, S22 order. RI, MA and DB are supported with equal 50 Ω references and a 24 MiB file limit. MA and DB conversion rounds each component to 14 decimal places. The proof applies to the converted numbers. No interpolation or renormalization is performed. Output files include the selected coefficients and should be handled like the input data.
 
-## Reuse
+| Answer | What the proof establishes |
+|---|---|
+| **Clear** | At least one admissible model exists. All admissible models pass. |
+| **Short** | Models exist, and all fall short. |
+| **Both** | Two explicit models meet the same constraints and disagree. |
+| **Empty** | The budget cannot accommodate a passive reciprocal matrix. |
+| **Open** | The evidence does not settle the question. |
 
-Licensed numerical excerpts retain their own attribution in [the certificates](Reciprocal/certificates.json). No raw manufacturer library is included. This private project includes no grant to publish or redistribute other materials.
+The default permitted power fraction is 0.1. Use `--power 1/100` for 20 dB. The rational verifier checks general thresholds. The separate integer-arc verifier is specialized to 10 dB. Equality and exceptionally narrow gaps can remain open. The program refuses to overwrite an existing output.
+
+## What changed on new files?
+
+The [locked test](disks/TRANSFER.md) examined 121 usable traces from component libraries, clay measurements, two memristive switches and through references. Across 246,816 dependent decisions, the first numerical checks left 723 hard cases. The full method resolved all 723 with exact proofs.
+
+| Outcome on those cases | Count |
+|---|---:|
+| Every model passed | 389 |
+| Every model fell short | 26 |
+| Two admissible models disagreed | 308 |
+
+The stronger comparison methods already settled many of these. **200 stable answers** went beyond the stronger scalar bounds, or **0.081% of all decisions**. A general-purpose solver on the same transformed problem matched all 723 results, with a faster proposal step. The clay data produced no hard cases. The [full breakdown](disks/RESULTS.md) includes controls, file exclusions, negative results, timing and replay instructions.
+
+## Three different mathematical questions
+
+| Question | Result and supporting work |
+|---|---|
+| Can an admissible model cross the power limit? | A [feedback transformation](disks/RF_FEEDBACK.md) turns loaded reflection into a matrix entry. Positive semidefinite weights produce scalar disks. Exact arithmetic checks whether their intersection excludes the threshold circle. |
+| Can a nearest fit jump discontinuously? | The [two-port result](Reciprocal/LIMITS.md) gives all limiting directions. The [higher-dimensional problem](RowProjection/THEOREMS.md) has a classification of uniqueness and a [Gram matrix distance formula](RowProjection/SPLIT.md). |
+| Can one rational passive fit satisfy continuous limits? | [Two explicit fits through the same data](FieldFit/viewer.html) disagree between samples. A [construction for one terminated port](ManyLoads/README.md) and a [counterexample for two](ManyLoads/review/OBSTRUCTION.md) show when pointwise tests suffice for existence. |
+
+One pointwise certificate cannot qualify a device or guarantee its behavior between samples. A broadband existence proof may allow high order and slow decay. Every claim is conditional on its stated mathematical model.
+
+## Reproduction and scope
+
+* `python -B verify.py --numeric --viewer` adds numerical experiments and interface tests using the requirements above and Node.js. The tests exercise JavaScript, numerical outputs and simulated controls, without a browser rendering check.
+* [Measurement replay](disks/RESULTS.md) and [input manifest](disks/transfer/inputs.csv) cover the independent study. [Earlier sweep notes](Reciprocal/REPLAY.md) cover the development work.
+* To rebuild the note, also install [its separate requirements](note/requirements.txt) and run `python -B note/build.py`. The [standalone view builder](viewer/build.py) needs only Python.
+* [Research context](Reciprocal/RELATED.md) and the [engineering limits](FieldFit/ENGINEERING.md) distinguish established mathematical tools from the specific questions investigated here. Internal independent implementations are computational checks. There has been no external peer review.
+
+The [22 excerpted numeric rows](Reciprocal/certificates.json) are credited to Liam Ausden, Nick Ridler, Andrej Rumiantsev, Jon Martens and Xiaobang Shang under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The analysis selects rows, computes distances and constructs alternative models. Other original measurement files remain with their providers. Historical plans and reviews keep their original wording and file hashes.
