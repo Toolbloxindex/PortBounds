@@ -1,0 +1,23 @@
+{
+  "utc": "2026-12-21T06:27:01+00:00",
+  "sha256": "80e2dc35696c9948b50f6db1514bc1f7e8aaa1cad4ab2845d1c11d39232c6392",
+  "snapshot": {
+    "run": "port-transfer",
+    "created_utc": "2026-12-21T06:27:01+00:00",
+    "stage": "confirmation",
+    "parent_run": "reciprocal-disks",
+    "question": "Can the feedback proof method settle difficult loaded-reflection decisions in fresh measurement files after ordinary screens and competing witness searches have failed?",
+    "user_and_decision": "An engineer deciding whether pointwise passive reciprocal fits to measured two-port data agree on 10 dB return loss for a stated spectral error. No uncertainty coverage, interpolation or physical safety assertion.",
+    "closest_work_and_urls": "The exact feedback derivation in disks/RF_FEEDBACK.md and the earlier internal 213-case pilot. https://www.ms.uky.edu/~larry/paper.dir/frac.pdf and https://www.mathnet.ru/eng/sm4060 concern operator balls and linear fractional maps. A generic SDP method on the same transform matched all earlier labels.",
+    "novel_difference": "Transfer the same proof mechanism to different files and two laboratory sources. Separate numerical proposals from two exact verifiers, and report stable answers beyond stronger older scalar screens and clusters of rows in each file.",
+    "data_version_access_and_rights": "Five pinned KYOCERA AVX archives, 104 untouched members. Fifteen new files in https://doi.org/10.5281/zenodo.15473270 and twelve from https://doi.org/10.5281/zenodo.20186567. Digests in disks/transfer/inputs.csv. Redistribute no new measurement or individual vendor proof.",
+    "ground_truth_and_limitations": "Exact evidence on fixed numeric inputs. Rational replay of half-planes, independent integer interval audit, native conversion and plus or minus 1e-11 spectral envelope. The lower-cost initial census is numerical. One file can contain many dependent samples.",
+    "independent_unit_and_split": "131 files with only headers, checksums and metadata available at lock. Exclude numerical duplicates at full resolution, select at most 401 positive rows per file, six scenarios as in the pilot. Vendor transfer shares part families. Laboratory material and switching repetitions cannot be treated as independent lots.",
+    "baselines_and_budget": "Rebuild original feasibility, outer disk, four searches. On remaining hard cases add stronger scalar and support-plane screens, two-contraction bound, local SLSQP, separate Clarabel on the same transform, exact validation. Controls chosen by low hash per collection and scenario.",
+    "primary_metric_and_minimum_effect": "At least 90% of challenge decisions resolved, at least 20 additional stable beyond prior stronger scalar screens and two-contraction bound on five files and two families. Require full accounting, at least 95% of eligible files scored, no errors or conflicts, and all controls verified (at least 100). External extension only with additional stable decisions from each laboratory and three laboratory files in all. Details in disks/TRANSFER.md.",
+    "stop_condition": "Inconclusive below 60 challenge decisions, 12 files or two families. Otherwise stop technical adoption on a missed gate or incorrect proof. Preserve unresolved, failed and unsupported cases. Report absolute impact across all decisions and stop any unwarranted practical or speed claim.",
+    "negative_control": "Previous clear/short/paired control cases per source, independent exact verification, malformed Touchstone inputs, port order and tamper checks. No independent-frequency confidence intervals.",
+    "cost_ceiling_and_time_limit": "No CU or online reads in scoring. 1770 process seconds, two hours elapsed and 1.35 GiB per process. Additional 300 CPU seconds for audit. All inputs already cached.",
+    "command": "cd ../PortBounds && python -B disks/transfer.py check --cache ../IndependentReview/dec21/cache && python -B -S disks/transfer_audit.py --proofs  # SHA-256 793cd2f4cbeb9f1b4d009d485391c091c7ccb9bbbf89b4d38b9560dee9a90860"
+  }
+}

@@ -12,7 +12,7 @@
 <header>
   <div class="mast wrap">
     <div class="word"><svg viewBox="0 0 42 38" width="38" height="36" aria-hidden="true"><circle cx="15" cy="19" r="13" fill="none" stroke="#90eed3" stroke-width="2.4"/><circle cx="27" cy="19" r="13" fill="none" stroke="#fff" stroke-width="2.4"/><path d="M3 19H39" stroke="#fff" stroke-dasharray="2 2"/><circle cx="21" cy="19" r="3" fill="#90eed3"/></svg>PortBounds</div>
-    <div class="edition">Research edition <span> / </span> 01</div>
+    <div class="edition">Research edition <span> / </span> 02</div>
     <div class="verify" id="verification" role="status">Checking proofs…</div>
   </div>
 </header>
@@ -22,6 +22,7 @@
   <nav aria-label="Investigation">
     <button id="realTab" aria-pressed="true" aria-controls="real">01&nbsp; Measured decisions</button>
     <button id="jumpTab" aria-pressed="false" aria-controls="jump">02&nbsp; Nearest-fit discontinuity</button>
+    <button id="fieldTab" aria-pressed="false" aria-controls="field">03&nbsp; Measurement study</button>
   </nav>
 
   <section id="real" aria-labelledby="measuredTitle">
@@ -141,6 +142,44 @@
       </div>
     </details>
     <div class="source">Synthetic control · See <code>Reciprocal/LIMITS.md</code> in the source package for the general directional result.</div>
+  </section>
+  <section id="field" aria-labelledby="fieldTitle" hidden>
+    <div class="titleLine">
+      <div>
+        <p class="kicker">Independent files &nbsp; / &nbsp; Pointwise tests &nbsp; / &nbsp; 10 dB</p>
+        <h1 id="fieldTitle">Where does the extra proof matter?</h1>
+        <p class="lead">Most decisions never reach the full solver. Explore which measurements still needed a proof, and how often two acceptable models disagreed.</p>
+      </div>
+      <button id="allCases" class="ghost">All scenarios</button>
+    </div>
+    <section class="display study" aria-label="Study results">
+      <div class="filter">
+        <label>Source
+          <select id="portSource">
+            <option value="all">All 121 files</option><option value="avx">All vendor files</option><option value="avx0">Attenuator</option><option value="avx1">Low-pass filters</option><option value="avx3">Band-pass filters</option><option value="avx4">Capacitors</option><option value="clay">Saturated clays</option><option value="lab">Switches and references</option><option value="device1">Switch 1</option><option value="device2">Switch 2</option><option value="reference">Through references</option>
+          </select>
+        </label>
+        <label>Load
+          <select id="portLoad"><option value="0">All loads</option><option value="25">25 Ω</option><option value="50">50 Ω</option><option value="100">100 Ω</option></select>
+        </label>
+        <label>Spectral budget
+          <select id="portBudget"><option value="0">Both budgets</option><option value="1">0.01</option><option value="5">0.05</option></select>
+        </label>
+        <button id="fieldExport" class="ghost">Save counts as CSV ↓</button>
+      </div>
+      <div id="caseReadout" role="status" aria-live="polite"></div>
+      <div id="portNumbers"></div>
+      <p class="small">Each count refers to a sampled frequency, load and budget. A single measured trace contributes many related decisions. A missing hard case means the earlier screens already settled everything in that selection.</p>
+    </section>
+    <details class="sheet" open><summary>What the comparison can establish</summary>
+      <div class="inside text">
+        <p>We set aside 104 vendor files and 27 laboratory sweeps. Eight sweeps duplicated existing data. The frozen vendor reader expected decibels and skipped two files that used linear magnitudes. A later check of both files yielded no extra stable cases beyond the stronger bounds. The table keeps the original results.</p>
+        <p>The numerical first pass checks feasibility, a disk of possible reflections and four searches for models on opposite sides. The remaining cases go to stronger scalar bounds, local constrained optimization and a matrix method. Reported hard cases passed two exact proof checkers and a rounding test. The browser verifies the six examples on the first tab. Check the study using <code>disks/transfer_audit.py</code> in the source package.</p>
+        <p>A general semidefinite solver on the same transformed problem matched all 723 hard decisions. Its proposal step took 9.41 CPU seconds versus 11.66 for the custom search. The proof can be checked independently of either solver. Neither speed nor better physical modeling follows from this comparison.</p>
+        <p>The switch measurements cover only two devices. The clay sweeps had no hard cases. The results support an exact check for borderline decisions. They cannot establish a typical field benefit, calibration uncertainty or agreement between sampled frequencies.</p>
+      </div>
+    </details>
+    <div class="source">Sources · KYOCERA AVX design archives · <a href="https://doi.org/10.5281/zenodo.15473270" target="_blank" rel="noopener noreferrer">Schmidt et al.</a> · <a href="https://doi.org/10.5281/zenodo.20186567" target="_blank" rel="noopener noreferrer">Lucci and Pessoa</a></div>
   </section>
 </main>
 <footer class="wrap">PortBounds <span>Independent research · Offline edition · 21 December 2026</span></footer>

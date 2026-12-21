@@ -237,7 +237,41 @@ const PortUI=(()=>{
    const reason=lower?"A model fits at the first upper endpoint. The lower crossing certificate uses "+counts+" weighted "+(counts===1?"disk":"disks")+".":"The separation proof rules out every candidate up to the lower endpoint of the first bracket.";
    return {explanation,note:"Matrices above are rounded to seven places. "+reason+" The labels and exact input numbers travel with the saved brackets."};
  }
- return Object.freeze({checked,choose,valid,decimal,plane,strip,jump,matrices,witnessCards,describe,decision,reflection,power,signed,reading,percent,logPower,maximum});
+ const fields=["source","family","group","load_ohm","budget_hundredths","files","incompatible","early_clear","early_short","early_pairs","hard","both","clear","short","new_stable","extension","local_pairs","conic_matched"];
+ const FMT=n=>n.toLocaleString("en-US");
+ const groups=["avx0","avx1","avx3","avx4","clay","reference","device1","device2"];
+ function census(records,group="all",load=0,d=0){
+    const labels=new Set(),a=Array(13).fill(0);
+    if(!Array.isArray(records)||records.length!==48)throw Error("Study matrix incomplete");
+    const keys=new Set();
+    const lines=[fields.join(",")];
+    for(const row of records){
+       if(!Array.isArray(row)||row.length!==fields.length||!row.slice(3).every(n=>Number.isSafeInteger(n)&&n>=0&&n<=250000))throw Error("Study count invalid");
+       const [src,fam,id,z,r,n,bad,low,high,pair,hard,both,clear,short,additional,extended,local,conic]=row;
+       const team=id.startsWith("avx")?"avx":id==="clay"?"clay":"lab";
+       if(!groups.includes(id)||src!==team||fam!==(team==="lab"?"switch":id)||![25,50,100].includes(z)||![1,5].includes(r)||!n)throw Error("Study index invalid");
+       const key=[id,z,r].join("-");
+       if(keys.has(key)||hard!==both+clear+short||additional>clear+short||extended>additional||conic!==hard||local>both)throw Error("Contradictory study cells");
+       keys.add(key);
+       if((group!=="all"&&id!==group&&src!==group)||(load&&load!==z)||(d&&d!==r))continue;
+       lines.push(row.join(","));
+       for(let i=0;i<a.length;i++) if(i||!labels.has(id))a[i]+=row[i+5];
+       labels.add(id);
+    }
+    const [files,bad,low,high,pair,hard,both,clear,short,additional,extended,local,conic]=a;
+    const total=bad+low+high+pair+hard;
+    if(!total || (group==="all"&&!load&&!d&&[files,total,hard,both,clear,short,additional,extended].join()!=[121,246816,723,308,389,26,200,51].join()))throw Error("Study totals differ");
+    return {files,bad,low,high,pair,hard,both,clear,short,additional,extended,local,conic,total,csv:lines.join("\r\n")+"\r\n"};
+ }
+ function comparisons(c){
+   const series=(title,rows,n,tail)=>{
+     const width=x=>n?(100*x/n).toFixed(6):"0";
+     return '<section><h2>'+title+'</h2><div class="segment" aria-hidden="true">'+rows.map(([x,_,color])=>'<i style="width:'+width(x)+'%;background:'+color+'"></i>').join("")+'</div>'+rows.map(([x,label,color])=>'<div class="studyline"><i style="background:'+color+'"></i><span>'+label+'</span><b>'+FMT(x)+'</b></div>').join("")+'<p>'+tail+'</p></section>';
+   };
+   const news=c.hard?FMT(c.additional)+" stable decisions go beyond the stronger scalar bounds. Of those, "+FMT(c.extended)+" extend a sampled run with the same verdict.":"No decisions needed the full solver.";
+   return '<div class="studyBlock">'+series("All sampled decisions",[[c.low+c.high,"Already stable","#1e6764"],[c.pair,"Two models already found","#779cba"],[c.bad,"No fit in the numerical screen","#d6ae6e"],[c.hard,"Unresolved after first pass","#b04924"]],c.total,"The first pass settles "+(100*(1-c.hard/c.total)).toFixed(2)+"% of this selection. A numerical incompatibility flags the budget for review.")+series("Cases left open",[[c.clear,"Every model clears 10 dB","#137861"],[c.short,"Every model falls short","#bc512b"],[c.both,"Two models disagree","#44769d"]],c.hard,news)+'</div>';
+ }
+ return Object.freeze({census,comparisons,checked,choose,valid,decimal,plane,strip,jump,matrices,witnessCards,describe,decision,reflection,power,signed,reading,percent,logPower,maximum});
 })();
 if(typeof module!=="undefined"&&module.exports)module.exports=PortUI;
 
@@ -352,11 +386,31 @@ if(typeof document!=="undefined"){
    $("power").oninput=$("angle").oninput=fire(jump);
    $("pathA").onclick=fire(()=>{$("angle").value=0;jump();});
    $("pathB").onclick=fire(()=>{$("angle").value=1000;jump();});
-   function tab(real){
-    $("real").hidden=!real;$("jump").hidden=real;
-    press($("realTab"),real);press($("jumpTab"),!real);
+   function tab(name){
+     for(const id of ["real","jump","field"]){
+       $(id).hidden=id!==name;
+       press($(id+"Tab"),id===name);
+     }
    }
-   $("realTab").onclick=()=>tab(true);$("jumpTab").onclick=()=>tab(false);
+   for(const id of ["real","jump","field"])$(id+"Tab").onclick=()=>tab(id);
+   let stats;
+   function field(){
+     stats=A.census(source.field,$("portSource").value||"all",Number($("portLoad").value),Number($("portBudget").value));
+     const f=x=>x.toLocaleString("en-US");
+     $("caseReadout").innerHTML="<b>"+f(stats.additional)+"</b> extra stable decisions across "+f(stats.total)+" tests in "+f(stats.files)+(stats.files===1?" file":" files")+" ("+(100*stats.additional/stats.total).toFixed(3)+"% of all selected tests).";
+     $("portNumbers").innerHTML=A.comparisons(stats);
+   }
+   for(const id of ["portSource","portLoad","portBudget"])$(id).onchange=fire(field);
+   $("allCases").onclick=fire(()=>{
+      $("portSource").value="all";$("portLoad").value="0";$("portBudget").value="0";field();
+   });
+   $("fieldExport").onclick=fire(()=>{
+      const a=document.createElement("a");
+      const url=URL.createObjectURL(new Blob([stats.csv],{type:"text/csv;charset=utf-8"}));
+      a.href=url;a.download="PortBounds-counts.csv";
+      document.body.append(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),1200);
+   });
+   field();
    fit.addEventListener("change",fire(()=>{svg("plane",A.plane(view,fit.matches));svg("strip",A.strip(view,fit.matches));jump();}));
    pick(0);jump();
    write("verification",audit.checks+" cases verified");

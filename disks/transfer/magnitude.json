@@ -1,0 +1,381 @@
+{
+  "files": [
+    {
+      "data": [
+        {
+          "challenges": [],
+          "counts": {
+            "bad": 0,
+            "hard": 0,
+            "high": 182,
+            "longsearch": 5,
+            "low": 14,
+            "near": 0,
+            "ordinary": 0,
+            "pair": 5,
+            "projected": 5,
+            "propose": 5,
+            "unknown": 5
+          },
+          "load": 25,
+          "radius": 1
+        },
+        {
+          "challenges": [
+            {
+              "adjacent": [],
+              "conflict": false,
+              "conic": "clear",
+              "dyadic_intervals": 2,
+              "error": [],
+              "expect": null,
+              "family": "avx1",
+              "file": 28,
+              "group": "avx",
+              "id": "extra-28-10-25-5",
+              "index": 10,
+              "input_sha256": "798e71734f026d64871c5a2a7ed81f2f7999203a5469cae63da74a1cb68dfd26",
+              "iterations": 202,
+              "label": "clear",
+              "lip": "open",
+              "load": 25,
+              "local": false,
+              "member": "6f5bc02bac336f6ef7b845f98eeeb0aa32b5c7bdaa894237759c1280d919350b",
+              "native": true,
+              "new_stable": false,
+              "positive_row": 10,
+              "prior": {
+                "all_clear": true,
+                "all_fail": false,
+                "final": true,
+                "half": false,
+                "passive": true,
+                "reciprocity": false
+              },
+              "proof": "6dfad73fbc679aedad8c98cfca61bd8da0761d9ce67047a113d41d19dee7821c",
+              "radius": 5,
+              "roundoff": true,
+              "stats": {
+                "cuts": 1,
+                "rational_disks": 2,
+                "rejected": 0,
+                "route": "dual",
+                "steps": 30,
+                "support": 1,
+                "trials": 47
+              },
+              "status": [
+                "AlmostSolved"
+              ],
+              "subgroup": "avx1",
+              "valid": true
+            }
+          ],
+          "counts": {
+            "bad": 0,
+            "hard": 1,
+            "high": 179,
+            "longsearch": 13,
+            "low": 8,
+            "near": 0,
+            "ordinary": 0,
+            "pair": 13,
+            "projected": 11,
+            "propose": 9,
+            "unknown": 14
+          },
+          "load": 25,
+          "radius": 5
+        },
+        {
+          "challenges": [],
+          "counts": {
+            "bad": 0,
+            "hard": 0,
+            "high": 175,
+            "longsearch": 0,
+            "low": 26,
+            "near": 0,
+            "ordinary": 0,
+            "pair": 0,
+            "projected": 0,
+            "propose": 0,
+            "unknown": 0
+          },
+          "load": 50,
+          "radius": 1
+        },
+        {
+          "challenges": [],
+          "counts": {
+            "bad": 0,
+            "hard": 0,
+            "high": 175,
+            "longsearch": 1,
+            "low": 25,
+            "near": 0,
+            "ordinary": 0,
+            "pair": 1,
+            "projected": 1,
+            "propose": 1,
+            "unknown": 1
+          },
+          "load": 50,
+          "radius": 5
+        },
+        {
+          "challenges": [],
+          "counts": {
+            "bad": 0,
+            "hard": 0,
+            "high": 194,
+            "longsearch": 1,
+            "low": 6,
+            "near": 0,
+            "ordinary": 0,
+            "pair": 1,
+            "projected": 1,
+            "propose": 1,
+            "unknown": 1
+          },
+          "load": 100,
+          "radius": 1
+        },
+        {
+          "challenges": [],
+          "counts": {
+            "bad": 0,
+            "hard": 0,
+            "high": 187,
+            "longsearch": 10,
+            "low": 4,
+            "near": 0,
+            "ordinary": 0,
+            "pair": 10,
+            "projected": 10,
+            "propose": 10,
+            "unknown": 10
+          },
+          "load": 100,
+          "radius": 5
+        }
+      ],
+      "file": 28,
+      "format": "ma",
+      "sampled": 201
+    },
+    {
+      "data": [
+        {
+          "challenges": [],
+          "counts": {
+            "bad": 0,
+            "hard": 0,
+            "high": 232,
+            "longsearch": 45,
+            "low": 124,
+            "near": 0,
+            "ordinary": 0,
+            "pair": 45,
+            "projected": 45,
+            "propose": 45,
+            "unknown": 45
+          },
+          "load": 25,
+          "radius": 1
+        },
+        {
+          "challenges": [
+            {
+              "adjacent": [],
+              "conflict": false,
+              "conic": "both",
+              "dyadic_intervals": 0,
+              "error": [],
+              "expect": null,
+              "family": "avx1",
+              "file": 53,
+              "group": "avx",
+              "id": "extra-53-41-25-5",
+              "index": 38,
+              "input_sha256": "b160f39ddbae623df9fe863e604b1e891df3ddc34f25f2894959b125aa685100",
+              "iterations": 47,
+              "label": "both",
+              "lip": "open",
+              "load": 25,
+              "local": true,
+              "member": "1ce49f8a023c11783c40c8c8bee81b02ee2ef203c9fbbcbe23bf21f9d9caa57b",
+              "native": true,
+              "new_stable": false,
+              "positive_row": 41,
+              "prior": {
+                "all_clear": false,
+                "all_fail": false,
+                "final": false,
+                "half": false,
+                "passive": false,
+                "reciprocity": false
+              },
+              "proof": "47098f9d45bd746b12697cb3bf4d88829d08935026319aeb5999d14108144460",
+              "radius": 5,
+              "roundoff": true,
+              "stats": {
+                "cuts": 0,
+                "rational_disks": 1,
+                "rejected": 0,
+                "route": "barrier",
+                "steps": 16,
+                "support": 1,
+                "trials": 23
+              },
+              "status": [
+                "AlmostSolved"
+              ],
+              "subgroup": "avx1",
+              "valid": true
+            },
+            {
+              "adjacent": [],
+              "conflict": false,
+              "conic": "clear",
+              "dyadic_intervals": 2,
+              "error": [],
+              "expect": null,
+              "family": "avx1",
+              "file": 53,
+              "group": "avx",
+              "id": "extra-53-42-25-5",
+              "index": 39,
+              "input_sha256": "7ef92285fe2ff790071dc9b0a8596e410a154535ec47e2c9ada491795e271484",
+              "iterations": 183,
+              "label": "clear",
+              "lip": "open",
+              "load": 25,
+              "local": false,
+              "member": "1ce49f8a023c11783c40c8c8bee81b02ee2ef203c9fbbcbe23bf21f9d9caa57b",
+              "native": true,
+              "new_stable": false,
+              "positive_row": 42,
+              "prior": {
+                "all_clear": true,
+                "all_fail": false,
+                "final": true,
+                "half": false,
+                "passive": true,
+                "reciprocity": false
+              },
+              "proof": "c3a53c9d71e33de19be9db54712d2ac6653cc556246c43389a52c54157a5fb11",
+              "radius": 5,
+              "roundoff": true,
+              "stats": {
+                "cuts": 1,
+                "rational_disks": 2,
+                "rejected": 0,
+                "route": "dual",
+                "steps": 31,
+                "support": 1,
+                "trials": 48
+              },
+              "status": [
+                "AlmostSolved"
+              ],
+              "subgroup": "avx1",
+              "valid": true
+            }
+          ],
+          "counts": {
+            "bad": 0,
+            "hard": 2,
+            "high": 230,
+            "longsearch": 117,
+            "low": 52,
+            "near": 0,
+            "ordinary": 0,
+            "pair": 117,
+            "projected": 114,
+            "propose": 108,
+            "unknown": 119
+          },
+          "load": 25,
+          "radius": 5
+        },
+        {
+          "challenges": [],
+          "counts": {
+            "bad": 0,
+            "hard": 0,
+            "high": 247,
+            "longsearch": 15,
+            "low": 139,
+            "near": 0,
+            "ordinary": 0,
+            "pair": 15,
+            "projected": 15,
+            "propose": 15,
+            "unknown": 15
+          },
+          "load": 50,
+          "radius": 1
+        },
+        {
+          "challenges": [],
+          "counts": {
+            "bad": 0,
+            "hard": 0,
+            "high": 241,
+            "longsearch": 44,
+            "low": 115,
+            "near": 0,
+            "ordinary": 0,
+            "pair": 45,
+            "projected": 42,
+            "propose": 45,
+            "unknown": 45
+          },
+          "load": 50,
+          "radius": 5
+        },
+        {
+          "challenges": [],
+          "counts": {
+            "bad": 0,
+            "hard": 0,
+            "high": 351,
+            "longsearch": 5,
+            "low": 45,
+            "near": 0,
+            "ordinary": 0,
+            "pair": 5,
+            "projected": 5,
+            "propose": 5,
+            "unknown": 5
+          },
+          "load": 100,
+          "radius": 1
+        },
+        {
+          "challenges": [],
+          "counts": {
+            "bad": 0,
+            "hard": 0,
+            "high": 335,
+            "longsearch": 36,
+            "low": 30,
+            "near": 0,
+            "ordinary": 0,
+            "pair": 36,
+            "projected": 36,
+            "propose": 36,
+            "unknown": 36
+          },
+          "load": 100,
+          "radius": 5
+        }
+      ],
+      "file": 53,
+      "format": "ma",
+      "sampled": 401
+    }
+  ],
+  "note": "Separate exploratory check. No change to transfer results."
+}

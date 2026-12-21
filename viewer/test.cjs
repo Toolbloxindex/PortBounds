@@ -157,3 +157,35 @@ broken.cases[1].targets["100"].entry.first.side="unknown";
 const blocked=mount(broken).d;
 assert(blocked.app.hidden&&!blocked.error.hidden);
 console.log("PASS six JSON exports, round-trip controls, interrupted verification and narrow layouts");
+{
+ const roots=["all","avx","avx0","avx1","avx3","avx4","clay","lab","reference","device1","device2"];
+ let tried=0;
+ click(d.fieldTab);
+ assert(d.jump.hidden&&d.real.hidden&&!d.field.hidden);
+ const datafile=JSON.parse(fs.readFileSync(path.resolve(__dirname,"..","disks","transfer","results.json"),"utf8"));
+ for(const tag of roots)for(const z of [0,25,50,100])for(const n of [0,1,5]){
+   const rows=UI.census(data.field,tag,z,n);
+   const pick=u=>(tag==="all"||u.group===tag||u.subgroup===tag);
+   const hard=datafile.hard.filter(r=>pick(r)&&(!z||r.load===z)&&(!n||r.radius===n));
+   const files=datafile.design.files.filter(r=>r.status==="used"&&pick(r));
+   assert.equal(hard.length,rows.hard);
+   assert.equal(files.length,rows.files);
+   assert.equal(files.reduce((a,b)=>a+b.sampled,0)*(z?1:3)*(n?1:2),rows.total);
+   assert.equal(hard.filter(r=>r.new_stable).length,rows.additional);
+   assert.equal(hard.filter(r=>r.local).length,rows.local);
+   for(const side of ["clear","short","both"])assert.equal(hard.filter(r=>r.label===side).length,rows[side]);
+   d.portSource.value=tag;d.portLoad.value=String(z);d.portBudget.value=String(n);
+   d.portLoad.onchange();
+   assert(!d.error.textContent);
+   assert(!/NaN|Infinity|undefined/.test(d.portNumbers.innerHTML));
+   click(d.fieldExport);
+   assert.equal(generated.at(-1),rows.csv);assert.equal(events.last,"PortBounds-counts.csv");
+   tried++;
+ }
+ click(d.allCases);
+ assert(d.caseReadout.innerHTML.includes("246,816"));
+ click(d.realTab);assert(d.field.hidden);
+ const wrong=structuredClone(data);wrong.field[0][12]++;
+ assert(mount(wrong).d.app.hidden);
+ console.log("PASS",tried,"study filters, totals, CSV exports and tampered aggregates");
+}
