@@ -10,3 +10,4 @@ cache/
 .ruff_cache/
 .DS_Store
 *.partial
+PAUSE

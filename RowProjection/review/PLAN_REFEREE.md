@@ -1,0 +1,7 @@
+# Independent reviewer checks
+
+Private review of ../../RowProjection/THEOREMS.md with digest ff697fd0a0e939f784390346587a0464d5e6a970ae6bb2baee2381732fc13831. No consultation of implementation or other evidence. First logical pass found no direct contradiction. Test the most fragile noncommuting two-dimensional residual spaces independently.
+
+Use three-column real and complex full-rank top matrices with rank-two fixed bottom direction. Take singular values of |A|=(0.8,0.64,0.22) so all one-dimensional shorts have trace below one. Focus on directions for which the unconstrained proportional solution does not fit below |A|. Compute a rank-two candidate for the second variation by an independent one-dimensional convex search over a 2×2 positive semidefinite top cap. Then solve the original finite-radius problem using primal-dual splitting with exact spectral and nuclear proximal maps, without solving for the theoretical active space. Compare convergence of the distance and top matrix as the radius halves from 0.2 to 0.05. Check the feasibility of the proposed minimizers, and the sharpness of the lower and upper bounds. Keep nonconvergence and any discrepancies.
+
+Check additional random singular top blocks in the original coordinates and monitor objective gaps. The supplemental monotonicity claim must agree at sampled positive radii and in the limiting compressed formulas. The numerical checks are falsification attempts only. Keep the written proof review separate.

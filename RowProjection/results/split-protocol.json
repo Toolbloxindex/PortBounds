@@ -1,0 +1,13 @@
+{
+  "seed": 202612210140,
+  "sources": {
+    "SPLIT-PLAN.json": "783848acc63cbea65f18727d13907cee41ef793a76c086dfac89e56f0c39a3a7",
+    "SPLIT.md": "68df04178e77c9ebd0425b47034f222777ab0c2425eee581a15b721788f49601",
+    "check_split.py": "d8e461ecbc0125c39f0f4afb9901ad358b28b6ab9c6b37ba720e9919182528bd",
+    "exact_split.py": "e245a0c5d18ba104c8c32c0b4678ca9002df1ac463b702362dd77e12802dadd8",
+    "independent.py": "654a54f30912a67a2f1d62feb370ebc2911af5158a1a20f08229fd605ebca447",
+    "rational.py": "1ea70e3079e525881796e4bf90ff0b139eaa2eec62f464b66b2973e35541153d",
+    "split.py": "c3ab54e2609706eaa3a94e746594eaaba9af1569b742fd765afc7576fc63e939",
+    "trial.py": "ccb167fc0160d67c5d22fa19fe8603eb0c6b0f24d5a2efa16941bcf439dabd11"
+  }
+}

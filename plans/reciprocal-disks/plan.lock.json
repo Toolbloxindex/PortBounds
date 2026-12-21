@@ -1,0 +1,23 @@
+{
+  "utc": "2026-12-21T01:51:20+00:00",
+  "sha256": "58a348554891b03341a976e8befe121d7ae26426c51fe98747a4d2b06f59acba",
+  "snapshot": {
+    "run": "reciprocal-disks",
+    "created_utc": "2026-12-21T01:51:20+00:00",
+    "stage": "pilot",
+    "parent_run": "",
+    "question": "Can exact disks from a load feedback transformation close the remaining decisions on real two-port data after four pointwise searches fail?",
+    "user_and_decision": "Tell an engineer when every passive reciprocal model in a prescribed pointwise error budget clears a 10 dB threshold, every model falls short, or two explicit solutions disagree. No safety, metrology uncertainty coverage or bandwise claim.",
+    "closest_work_and_urls": "https://www.ms.uky.edu/~larry/paper.dir/frac.pdf treats linear fractional transformations and operator balls. https://doi.org/10.1137/0719029 concerns matrix completion. The previous internal return-loss pilot stopped its own superiority claim against projected gradients. The exact unconstrained disk ignored passivity.",
+    "novel_difference": "Set input u=a−G b, b=Y u. This maps loaded reflection to Y11 with two convex Hermitian quadratic matrix inequalities. PSD-weighting either creates rigorous scalar disks. Test if a finite rational cover of the threshold circle certifies stable cases missed by the simple disk and supply direct rational witnesses for ambiguity.",
+    "data_version_access_and_rights": "Reused public AVX Touchstone deterministic cohort from Reciprocal/avx_inventory.py and the verification scripts in a private repo. Do not redistribute proprietary input matrices. Only public-domain or CC BY excerpts may be shown. For manufactured cases, certificates refer to the complex numbers converted by a pinned parser. Specify rounding. Exactness concerns the numerical inputs, not measurement uncertainty.",
+    "ground_truth_and_limitations": "Replay the exact earlier 213 unresolved of 99,582 dependent decisions on 49 original files at 25/50/100 ohms, 50-ohm references and 0.01 and 0.05 spectral budgets. No new sample in this pilot. Also controls on two licensed examples and adversarial synthetic matrices. Pass/fail ambiguity and stability are mathematical predicates.",
+    "independent_unit_and_split": "All 213 remaining after the 8190 associated with existing witness pairs from 8403 unresolved on the elementary disk. No sampling exclusions. Score any missing input or unresolved decision as a loss. Resolve with strictly interior primal representatives and exact rational outer disks or return inconclusive. Use a fresh cohort only under a new lock.",
+    "baselines_and_budget": "Previous four methods and the exact reciprocal outer disk. Include a plain re-run of a stronger local search to distinguish witness gain from certified stability. Allow adaptive disk cuts at the same fixed budget. Count exact rational replays, timing and effort separately.",
+    "primary_metric_and_minimum_effect": "At least 80% of 213 fully resolved, at least 20 additional stable labels certified, zero conflicts on recomputed prior decided controls. At least one exact rational stable certificate strictly beyond the simple disk, with all Gram and decision inequalities checked without NumPy or SciPy.",
+    "stop_condition": "Any incorrect proof or replay, unaccounted drop, or under 80% resolved blocks adoption. Fewer than twenty new stable resolutions is a STOP on the application gate, however useful the formulation. Preserve all unsuccessful attempts. Keep manufacturer matrices out of deliverables.",
+    "negative_control": "Analytic passivity and loading identities on real/complex random tests. At least 100 ordinary/known opposite witness controls. Reject damaged witness and coverage certificates. A disk crossing the threshold alone may never be counted as ambiguity. Compare with exact real-data brackets where applicable.",
+    "cost_ceiling_and_time_limit": "At most 1800 process CPU seconds and 240 for additional verification. One CPU thread, <=1.4 GiB, <=150 MB scratch space. No new download, purchases or CU. Pause at protected pipeline timings.",
+    "command": "cd ../PortBounds && python -B disks/pilot.py --cache ../IndependentReview/dec21/cache --check && python -B -S disks/replay.py"
+  }
+}

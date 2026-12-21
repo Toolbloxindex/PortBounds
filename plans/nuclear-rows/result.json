@@ -1,0 +1,26 @@
+{
+  "run": "nuclear-rows",
+  "verdict": "PROMISING",
+  "observed_metrics": "A Schur complement of the polar modulus gives a necessary and sufficient uniqueness test. For T tending to zero through rank p, all-optimizer and unique-optimizer limits differ exactly as in Theorem 2, also with A fixed. Theorem 3 gives full-rank ray selection. The blind internal review identified no blocking error and supplied singular-domain and selector extensions. Numerical gaps at most 1.991e-9 on all 158 cases, 2.859375 process seconds, peak 39657472 B.",
+  "independent_sample_count": "128 generic and 30 structured generated problems covering both fields and rank deficiencies. 21 small rational checks separately. No statistical population or engineering inference.",
+  "control_result": "45 cases above both elementary bounds. Nonunique I3 examples and empty unique-only limits checked exactly. A second solver by the review lead reproduced finite-radius behavior in both fields and singular-domain cases.",
+  "uncertainty_and_failure_modes": "The proof is the evidence. Floating-point comparisons test implementations. Directed internal review has no external peer-review status and no priority follows from the search. Rank detection is sensitive near singularity. There is no physical n-port equivalence established beyond two columns.",
+  "evidence_paths": [
+    "../RowProjection/THEOREMS.md",
+    "../RowProjection/exact.py",
+    "../RowProjection/results/protocol.json",
+    "../RowProjection/results/sweep.json",
+    "../RowProjection/results/cost.json",
+    "../RowProjection/review/ROW_REVIEW.md",
+    "../RowProjection/review/MONOTONICITY.md",
+    "../RowProjection/review/SINGULAR_RAYS.md",
+    "../RowProjection/review/SELECTORS.md",
+    "../RowProjection/review/referee.log",
+    "../RowProjection/review/singular.log"
+  ],
+  "replay_command": "cd ../RowProjection && python -B -S exact.py && python -B trial.py --check && python -B review/referee.py && python -B review/referee_extra.py && python -B review/singular_test.py",
+  "actual_cu": 0,
+  "elapsed_minutes": 48.6,
+  "decision_reason": "Proof survived an independent internal examination and the locked numerical challenges. The distinction between limits of ties and limits of unique optima is substantive.",
+  "next_step": "Retain as a separate mathematics research note. Give the reader an explicit distance algorithm, check prior work in related formulations and test the original physical decision problem."
+}

@@ -1,3 +1,4 @@
 * -text
 Reciprocal/** whitespace=cr-at-eol
 RowProjection/** whitespace=cr-at-eol
+RowProjection/review/SPLIT_REVIEW.md whitespace=cr-at-eol,-blank-at-eof

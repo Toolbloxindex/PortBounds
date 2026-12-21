@@ -34,8 +34,16 @@ For a two-port at one frequency, the closest symmetric contraction in operator n
 * [An independent numerical comparison](RowProjection/results/sweep.json) checks 158 real and complex cases, with primal and dual bounds computed without the classification test. Run it with Python and NumPy.
 
 ~~~sh
+python -B -S RowProjection/exact.py
+python -B -S RowProjection/exact_split.py
+python -B -S RowProjection/interior.py
 python -B RowProjection/trial.py --check
+python -B RowProjection/check_split.py --check
 ~~~
+
+The first three checks use only the standard library. The numerical tests also require NumPy, SciPy and psutil. The [fresh challenge](RowProjection/results/split.json) used 96 additional cases, including 54 with a rank-deficient top and six with a shared nullspace. Each bound intersected the independent interval to within tolerance. The largest relative spread across the bounds and transformed inputs was 1.91 × 10⁻⁹ or less. The [initial development attempt](RowProjection/results/development.json) missed by as much as 0.2515. The final implementation was slower than the direct method on the fresh batch.
+
+The [internal review](RowProjection/review/ROW_REVIEW.md) contains a separate proof of the split and covers singular directions and continuous selections. An [exact rational example](RowProjection/INTERIOR.md) forces a noncommuting split in the interior on its support. The second application under study is [a family of disks that can exclude an entire decision threshold](disks/RF_FEEDBACK.md). Run `python -B -S disks/rf_feedback.py` for two rational controls. The application experiment in [the locked plan](plans/reciprocal-disks/plan.json) is separate from the mathematics.
 
 The larger theorem has no direct multiport interpretation from the two-dimensional mapping. Classical ingredients include [shorted operators](https://epubs.siam.org/doi/abs/10.1137/0120053) and [nuclear norm equality and common polar factors](https://arxiv.org/abs/2205.08442). The work is a private research draft. Priority, external mathematical review and field usefulness remain open.
 

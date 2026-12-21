@@ -1,0 +1,31 @@
+SINGULAR 1 1 0 coefficient_twice 0.13333333333333336
+   radius 0.1 iterations 101 gap -5.551115123125783e-17 coefficient diff -0.002221018659277235
+   radius 0.05 iterations 151 gap 2.7755575615628914e-17 coefficient diff -0.0011109587241134589
+   radius 0.025 iterations 251 gap -3.885780586188048e-16 coefficient diff -0.0005555363870294039
+   radius 0.0125 iterations 451 gap -3.0531133177191805e-16 coefficient diff -0.00027777537371739824
+   radius 0.00625 iterations 851 gap 3.0531133177191805e-16 coefficient diff -0.00013888857616581318
+SINGULAR 3 2 2 coefficient_twice 8.733214356449606
+   radius 0.1 iterations 1551 gap 6.998079893349995e-11 coefficient diff 0.10382280347383599
+   radius 0.05 iterations 2751 gap 8.552747399193095e-11 coefficient diff 0.1377186276172857
+   radius 0.025 iterations 4751 gap 9.691236702025208e-11 coefficient diff 0.08728237307866316
+   radius 0.0125 iterations 8401 gap 9.474265816322713e-11 coefficient diff 0.047820817034800456
+   radius 0.00625 iterations 14901 gap 9.84826664662819e-11 coefficient diff 0.024905731156117383
+SINGULAR 3 2 0 coefficient_twice 0.34819886363636365
+   radius 0.1 iterations 201 gap 6.459566215255563e-11 coefficient diff -0.017948569534011527
+   radius 0.05 iterations 351 gap 5.770606215094176e-11 coefficient diff -0.00923328926269068
+   radius 0.025 iterations 551 gap 9.865908090489484e-11 coefficient diff -0.004685166346387104
+   radius 0.0125 iterations 901 gap 7.13996639589709e-11 coefficient diff -0.0023602340304313407
+   radius 0.00625 iterations 1401 gap 4.631217631612117e-11 coefficient diff -0.0011845911699465694
+SINGULAR 3 2 2 coefficient_twice 10.865099047977195
+   radius 0.1 iterations 1351 gap 7.922362765810931e-11 coefficient diff -0.5400773559456749
+   radius 0.05 iterations 2501 gap 7.468203833127518e-11 coefficient diff -0.15576623619362984
+   radius 0.025 iterations 4701 gap 9.124556665796035e-11 coefficient diff -0.04363080968326649
+   radius 0.0125 iterations 8551 gap 9.612288742744113e-11 coefficient diff -0.01274704867589449
+   radius 0.00625 iterations 15751 gap 9.730605210478416e-11 coefficient diff -0.004059871004365334
+SINGULAR 3 2 0 coefficient_twice 1.2045568181818183
+   radius 0.1 iterations 301 gap 8.725797862041418e-12 coefficient diff -0.14701935221212503
+   radius 0.05 iterations 451 gap 5.1038284709647996e-11 coefficient diff -0.07869657012545339
+   radius 0.025 iterations 701 gap 8.411105145711417e-11 coefficient diff -0.04076029356490718
+   radius 0.0125 iterations 1051 gap 9.702938452704757e-11 coefficient diff -0.020747837245999712
+   radius 0.00625 iterations 1451 gap 9.808243106590453e-11 coefficient diff -0.010467639522599548
+PASS CPU 8.90625

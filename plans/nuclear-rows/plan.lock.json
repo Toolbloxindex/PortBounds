@@ -1,0 +1,23 @@
+{
+  "utc": "2026-12-21T01:17:27+00:00",
+  "sha256": "f9ed44db743cf76a13216176368abe1202124dcdd91ca1e98c9651a83d2647fb",
+  "snapshot": {
+    "run": "nuclear-rows",
+    "created_utc": "2026-12-21T01:17:27+00:00",
+    "stage": "pilot",
+    "parent_run": "",
+    "question": "When some rows are constrained to zero and the remaining matrix has a nuclear norm budget, which nearest points are unique and which can be limits as the omitted rows shrink?",
+    "user_and_decision": "Translate an analog measurement ambiguity into exact finite-dimensional linear algebra. Seek a useful diagnostic and a rigorous theorem with a documented prior-art boundary. No claim to priority or a hardware application for the higher-dimensional problem.",
+    "closest_work_and_urls": "https://www.math.mcgill.ca/hoheisel/rectangular.pdf describes common polar factors. Shorted positive operators and best approximants are classical. The independent lead established a two-column real case after mapping complex two-port contractions. This follow-up looks for counterexamples to a higher-dimensional extension.",
+    "novel_difference": "Conjecture over real or complex matrices with top A, bottom T and rank(T)=p. A general uniqueness criterion using the short of the positive polar factor to the kernel of the lower polar block. At T=0, reachable minimizers B exactly have rank(A-B)≤p or rank(B)≤n−p. Test also the much stronger unique-solution-only and fixed-A versions.",
+    "data_version_access_and_rights": "Only new mathematical examples, proofs and in-house deterministic generators. Compare published literature for overlapping results. Frozen p is a rank, not a population.",
+    "ground_truth_and_limitations": "An algebraic proof or counterexample decides the theorem. Check constructed feasible primal and dual witnesses, including singular matrices. Numerical optimizations can refute implementations but cannot prove a theorem.",
+    "independent_unit_and_split": "Start with existing n=2 as development. Separate 3, 4 and 5 or more columns. Test real and complex, rank-deficient top and full column, at least 50 generic cases and 10 exact examples. Do not select only attainable bounds.",
+    "baselines_and_budget": "Compare analytic lower bounds from polar triangle inequality and vertically stacked norms. Independently solve at least 30 modest generic cases via an optimizer or a convergent algorithm with primal and dual error control. Include specific wrong generalizations and check degeneracy.",
+    "primary_metric_and_minimum_effect": "A derivation of the general criterion AND a complete cluster set proof with no outstanding counterexample to the main claim. All independent numerical checks within 0.00005 normalized primal-dual gap. Otherwise inconclusive or stop. Unique-only variant separately scored.",
+    "stop_condition": "An unresolved logical gap blocks the affected conclusion. No broad novelty claims after inconclusive searches. A duplicate in the literature stalls the discovery claim, even with correct derivation.",
+    "negative_control": "Exhibit a nonzero T whose closest point is not unique, distinguish all-optima cluster from unique-only, rank-one and rank-two limits in n>=3, and cases where both elementary lower bounds are strict.",
+    "cost_ceiling_and_time_limit": "Local CPU. Up to 1500 process seconds plus 200 for evidence, 1 GiB memory, 75 MB additional storage. No network compute or paid usage.",
+    "command": "cd ../RowProjection && python exact.py && python trial.py --check"
+  }
+}

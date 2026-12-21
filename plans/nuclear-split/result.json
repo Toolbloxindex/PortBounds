@@ -1,0 +1,25 @@
+{
+  "run": "nuclear-split",
+  "verdict": "PROMISING",
+  "observed_metrics": "Exact Gram splitting formula via optimality and via constrained support. All 96 fresh cases passed with maximum normalized spread 1.9011e-9. 35 improved strictly over both endpoints by >1e-6. 50 short, 36 interior solver, 10 stack cases. Whole challenge took 6.65625 process seconds, 5.563 wall, peak 80707584 bytes. 2.0 process seconds in direct split and 0.765625 in its direct competitor. No speed claim.",
+  "independent_sample_count": "96 generated pairs and 96 paired unitary transforms, including 54 top-deficient, 32 full lower, six shared-null and six tall. Real and complex dimensions 3, 5 and 8. Separate from 158 development cases.",
+  "control_result": "18 rational examples have both endpoint bounds strict and noncommuting splits. The first true distance 2.5 exceeds 2.454495 and 2.400368. A supplementary optimal split is interior on its rank-two support and has exact distance 45/16. Monotone grid including a plateau and independent unsplit primal-dual intervals passed.",
+  "uncertainty_and_failure_modes": "The first development method had normalized gaps as high as .25149. Four development tests on earlier cases consumed 195.921875 CPU seconds, including the failed attempt. Frozen code passed the first fresh run. The optimizer need not be positive definite on a full-rank Gram domain. Positive lower and upper slacks are checked in floating point with tolerances. No novelty or speed guarantee.",
+  "evidence_paths": [
+    "../RowProjection/SPLIT.md",
+    "../RowProjection/SPLIT-PLAN.json",
+    "../RowProjection/results/split-protocol.json",
+    "../RowProjection/results/split.json",
+    "../RowProjection/results/split-cost.json",
+    "../RowProjection/exact_split.py",
+    "../RowProjection/INTERIOR.md",
+    "../RowProjection/interior.py",
+    "../RowProjection/review/SPLIT_REVIEW.md",
+    "../RowProjection/results/development.json"
+  ],
+  "replay_command": "cd ../RowProjection && python -B -S exact_split.py && python -B -S interior.py && python -B check_split.py --check",
+  "actual_cu": 0,
+  "elapsed_minutes": 25.5,
+  "decision_reason": "Closed the distance and reconstruction question with two derivations, a separate internal assessment, exact examples and held computational tests. Full-rank strictly positive optimal splits are impossible at an intermediate positive budget. The correct interior statement is on the support.",
+  "next_step": "Deliver the proof with explicit domain restrictions and unfavourable timing, run a new adversarial solver test if recommending general-purpose use."
+}
