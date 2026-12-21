@@ -1,0 +1,24 @@
+{
+  "run": "port-many",
+  "verdict": "PROMISING",
+  "observed_metrics": "A fixed observation side with one terminated port admits a joint constructive passive interpolant of degree <=5N in common denominator whenever every distinct sample satisfies all its loads together. Developed a finite first-derivative criterion for an arbitrary number of internal ports, including exactly lossless channels, with the same bound. All 128 exact profiles passed on 12,395 polynomial patches. Independent construction attained the exact d^2=102 threshold for its fixed core. Explicit six-load obstruction exists for just two internal ports.",
+  "independent_sample_count": "Symbolic result. 128 generated rational test profiles, one independently constructed two-cap stress example, two independent obstruction calculations. Tests support the proof and do not estimate field performance.",
+  "control_result": "All 128 undamped cores violated at least one test. 64 had an internal lossless contact. A particularly close adverse model d=10 passed both loads everywhere yet failed passivity near DC. Both counterexamples and the cusp test exclude overgeneralization. Independent arithmetic, review and transfer checks replayed.",
+  "uncertainty_and_failure_modes": "Finite masks on closed bands with positive caps, constant strict loads and common observed port block. Existence may require high order or nearly marginal poles. Arbitrary measured data may be inconsistent locally. No claim of priority or unnecessary restriction on all prior interpolation methods. No empirical confirmation of hardware behavior.",
+  "evidence_paths": [
+    "../PortBounds/ManyLoads/THEOREM.md",
+    "../PortBounds/ManyLoads/construction.py",
+    "../PortBounds/ManyLoads/check.py",
+    "../PortBounds/ManyLoads/results.json",
+    "../PortBounds/ManyLoads/review/TANGENCY.md",
+    "../PortBounds/ManyLoads/review/OBSTRUCTION.md",
+    "../PortBounds/ManyLoads/review/sharp.log",
+    "../PortBounds/ManyLoads/review/obstructions.log",
+    "../PortBounds/FieldFit/FIT.md"
+  ],
+  "replay_command": "cd ../PortBounds && python -B -S ManyLoads/check.py --check && python -B -S ManyLoads/review/verify.py && python -B -S ManyLoads/review/sharp.py && python -B -S ManyLoads/review/obstructions.py",
+  "actual_cu": 0,
+  "elapsed_minutes": 14.75,
+  "decision_reason": "Proof survives independent challenge including a sharp boundary obstruction. Targeted practical tests and priority check remain separate.",
+  "next_step": "Include a reproducible interactive illustration and a precise technical note, keeping the data application separate from the construction."
+}

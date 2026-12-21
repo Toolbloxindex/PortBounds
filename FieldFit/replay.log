@@ -1,0 +1,47 @@
+Python 3.12.14
+v22.17.1
+>>> interpolate.py
+Fixed real load g=1/3. Pass if squared input reflection <= 0.1.
+Normalized angular frequency    passing fit    alternate fit
+                           0    0.000000000      0.000000000
+                           1    0.081632653      0.081632653
+               1.73205080757    0.000251953      0.250000000
+                           3    0.062500000      0.062500000
+                         inf    0.000000000      0.000000000
+Exit 0
+>>> check_interpolation.py
+squared reflection at sqrt(3) 1/3969 1/4
+node -3 squared loaded reflection 1/16
+node -1 squared loaded reflection 4/49
+node 0 squared loaded reflection 0
+node 1 squared loaded reflection 4/49
+node 3 squared loaded reflection 1/16
+node None squared loaded reflection 0
+exact cardinal, norm, conjugation and mask checks passed
+exact comparisons 22 maximum absolute entry difference 5.661048867003676e-16
+floating grid size 8209
+max two-form discrepancy and each conjugation discrepancy 2.284066337337019e-15 0.0 5.578801654593729e-15
+max squared norms and first squared reflection 1.0 1.0 0.08163265306122461
+Exit 0
+>>> check_localization.py
+eta 0.25 exact comparisons 55 max complex reflection discrepancy 2.224778366848883e-16 normalized modal time 1/eta 4.0
+eta 0.00390625 exact comparisons 57 max complex reflection discrepancy 1.1527124100692639e-16 normalized modal time 1/eta 256.0
+eta 5.960464477539063e-08 exact comparisons 53 max complex reflection discrepancy 1.1454512571573779e-16 normalized modal time 1/eta 16777216.0
+sampled passband points 8194 maximum magnitude 0.2857142857142857 proved upper bound 0.3125
+sampled passband points 4098 maximum magnitude 0.25 proved upper bound 0.25
+Exit 0
+>>> obstruction.py
+raw passes, fit impossible ('-120171335551/194449000000', '412649607/486122500', '120171335551/194449000000')
+squared reflection of source and feasible contraction 0.09954361548689074 0.10083724414355268
+fit must have magnitude above 3163/10000
+joint counterexample t 254827/250000
+source matrix S11 S12=S21 S22 ('1770518021674939750043686691305789/153246948694195589726141057534736300', '209333320587488662930847/201707816430887286708675', '-77710408662/15929599991125')
+lambda k m cut 876187423934641021288223561336445911/51400597737633714610111524225000000000 3/1000 1/20000 316229/1000000
+separate-control and eligible magnitudes 0.3162272929387677 0.33613493178286197
+weighted objective at support 3.4581000632910567e-07 slope -0.07618734293286519
+joint exclusion PASS
+Exit 0
+>>> check_viewer.py
+viewer control events and finite SVG values passed
+independent scalar-to-matrix comparisons 1638 maximum absolute error 9.71445146547012e-16
+Exit 0

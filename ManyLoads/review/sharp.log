@@ -1,0 +1,56 @@
+delta 64
+   passivity11 pass roots 0^0 1^0, residual degree 20, leaves 2, depth 1
+   passivity22 pass roots 0^0 1^2, residual degree 18, leaves 2, depth 1
+  determinant linear term -6569136
+   passivity_det fail negative at omega^2=1/127
+   load+1/2 fail negative at omega^2=1/255
+   load-1/2 pass roots 0^1 1^2, residual degree 29, leaves 3, depth 2
+  all False
+delta 100
+   passivity11 pass roots 0^0 1^0, residual degree 20, leaves 2, depth 1
+   passivity22 pass roots 0^0 1^2, residual degree 18, leaves 2, depth 1
+  determinant linear term -345744
+   passivity_det fail negative at omega^2=1/2047
+   load+1/2 pass roots 0^1 1^0, residual degree 31, leaves 2, depth 1
+   load-1/2 pass roots 0^1 1^2, residual degree 29, leaves 2, depth 1
+  all False
+delta 101
+   passivity11 pass roots 0^0 1^0, residual degree 20, leaves 2, depth 1
+   passivity22 pass roots 0^0 1^2, residual degree 18, leaves 2, depth 1
+  determinant linear term -172872
+   passivity_det fail negative at omega^2=1/4095
+   load+1/2 pass roots 0^1 1^0, residual degree 31, leaves 2, depth 1
+   load-1/2 pass roots 0^1 1^2, residual degree 29, leaves 2, depth 1
+  all False
+delta 102
+   passivity11 pass roots 0^0 1^0, residual degree 20, leaves 2, depth 1
+   passivity22 pass roots 0^0 1^2, residual degree 18, leaves 2, depth 1
+  determinant linear term 0
+   passivity_det pass roots 0^2 1^2, residual degree 28, leaves 2, depth 1
+   load+1/2 pass roots 0^1 1^0, residual degree 31, leaves 2, depth 1
+   load-1/2 pass roots 0^1 1^2, residual degree 29, leaves 2, depth 1
+  all True
+delta 103
+   passivity11 pass roots 0^0 1^0, residual degree 20, leaves 2, depth 1
+   passivity22 pass roots 0^0 1^2, residual degree 18, leaves 2, depth 1
+  determinant linear term 172872
+   passivity_det pass roots 0^1 1^2, residual degree 29, leaves 2, depth 1
+   load+1/2 pass roots 0^1 1^0, residual degree 31, leaves 2, depth 1
+   load-1/2 pass roots 0^1 1^2, residual degree 29, leaves 2, depth 1
+  all True
+delta 121
+   passivity11 pass roots 0^0 1^0, residual degree 20, leaves 2, depth 1
+   passivity22 pass roots 0^0 1^2, residual degree 18, leaves 2, depth 1
+  determinant linear term 3284568
+   passivity_det pass roots 0^1 1^2, residual degree 29, leaves 2, depth 1
+   load+1/2 pass roots 0^1 1^0, residual degree 31, leaves 2, depth 1
+   load-1/2 pass roots 0^1 1^2, residual degree 29, leaves 2, depth 1
+  all True
+delta 256
+   passivity11 pass roots 0^0 1^0, residual degree 20, leaves 2, depth 1
+   passivity22 pass roots 0^0 1^2, residual degree 18, leaves 2, depth 1
+  determinant linear term 26622288
+   passivity_det pass roots 0^1 1^2, residual degree 29, leaves 2, depth 1
+   load+1/2 pass roots 0^1 1^0, residual degree 31, leaves 2, depth 1
+   load-1/2 pass roots 0^1 1^2, residual degree 29, leaves 2, depth 1
+  all True

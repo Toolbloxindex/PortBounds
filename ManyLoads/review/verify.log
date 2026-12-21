@@ -1,0 +1,37 @@
+d=0 common degree=12
+   passivity11 fail negative at omega^2=1/15
+   passivity22 fail negative at omega^2=1/15
+   passivity_det fail negative at omega^2=1/7
+   load+1/2 fail negative at omega^2=1/15
+   load-1/2 fail negative at omega^2=5/3
+d=1 common degree=20
+   passivity11 fail negative at omega^2=1/15
+   passivity22 fail negative at omega^2=1/15
+   passivity_det fail negative at omega^2=1/7
+   load+1/2 fail negative at omega^2=1/15
+   load-1/2 fail negative at omega^2=5/3
+d=2 common degree=20
+   passivity11 fail negative at omega^2=1/31
+   passivity22 fail negative at omega^2=1/31
+   passivity_det fail negative at omega^2=1/15
+   load+1/2 fail negative at omega^2=1/31
+   load-1/2 fail negative at omega^2=5/3
+d=4 common degree=20
+   passivity11 pass roots 0^0 1^0, residual degree 20, leaves 3, depth 2
+   passivity22 pass roots 0^0 1^2, residual degree 18, leaves 4, depth 3
+   passivity_det fail negative at omega^2=1/31
+   load+1/2 fail negative at omega^2=1/63
+   load-1/2 fail negative at omega^2=9/7
+d=8 common degree=20
+   passivity11 pass roots 0^0 1^0, residual degree 20, leaves 2, depth 1
+   passivity22 pass roots 0^0 1^2, residual degree 18, leaves 2, depth 1
+   passivity_det fail negative at omega^2=1/127
+   load+1/2 fail negative at omega^2=1/255
+   load-1/2 pass roots 0^1 1^2, residual degree 37, leaves 2, depth 1
+d=16 common degree=20
+   passivity11 pass roots 0^0 1^0, residual degree 20, leaves 2, depth 1
+   passivity22 pass roots 0^0 1^2, residual degree 18, leaves 2, depth 1
+   passivity_det pass roots 0^1 1^2, residual degree 37, leaves 2, depth 1
+   load+1/2 pass roots 0^1 1^0, residual degree 39, leaves 2, depth 1
+   load-1/2 pass roots 0^1 1^2, residual degree 37, leaves 2, depth 1
+Simultaneous all-axis certificate, d = 16

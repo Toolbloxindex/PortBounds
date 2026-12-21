@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="color-scheme" content="light">
+<title>PortBounds · How robust is a 10 dB decision?</title>
+<style>@@STYLE@@</style>
+</head>
+<body>
+<header>
+  <div class="mast wrap">
+    <div class="word"><svg viewBox="0 0 42 38" width="38" height="36" aria-hidden="true"><circle cx="15" cy="19" r="13" fill="none" stroke="#90eed3" stroke-width="2.4"/><circle cx="27" cy="19" r="13" fill="none" stroke="#fff" stroke-width="2.4"/><path d="M3 19H39" stroke="#fff" stroke-dasharray="2 2"/><circle cx="21" cy="19" r="3" fill="#90eed3"/></svg>PortBounds</div>
+    <div class="edition">Research edition <span> / </span> 01</div>
+    <div class="verify" id="verification" role="status">Checking proofs…</div>
+  </div>
+</header>
+<div id="error" class="wrap error" hidden role="alert"></div>
+<noscript><div class="wrap error">Enable JavaScript to check the embedded evidence. The page makes no network requests.</div></noscript>
+<main class="wrap" id="app" hidden>
+  <nav aria-label="Investigation">
+    <button id="realTab" aria-pressed="true" aria-controls="real">01&nbsp; Measured decisions</button>
+    <button id="jumpTab" aria-pressed="false" aria-controls="jump">02&nbsp; Nearest-fit discontinuity</button>
+  </nav>
+
+  <section id="real" aria-labelledby="measuredTitle">
+    <div class="titleLine">
+      <div>
+        <p class="kicker">Input reflection &nbsp; / &nbsp; 50 Ω reference &nbsp; / &nbsp; Passive, reciprocal models</p>
+        <h1 id="measuredTitle">How robust is a 10 dB decision?</h1>
+        <p class="lead">Two measured through connections, three loads and one question. Can a nearby model put the reflected power on the other side of 10%?</p>
+      </div>
+      <button id="reset" class="ghost">Reset example</button>
+    </div>
+    <div class="lab">
+      <div class="controls">
+        <fieldset><legend>Measured frequency</legend>
+          <div class="choices" id="frequencies"></div>
+        </fieldset>
+        <fieldset><legend>Resistance on port 2</legend>
+          <div class="choices" id="loads">
+            <button data-load="25">25 Ω</button><button data-load="50">50 Ω</button><button data-load="100">100 Ω</button>
+          </div>
+        </fieldset>
+        <div class="row"><label for="delta">Error budget δ</label><input id="delta" type="text" inputmode="decimal" maxlength="24" autocomplete="off"></div>
+        <input aria-label="Spectral error budget" id="budget" type="range" min="0" max="0.5" step="0.000001">
+        <div class="axisLabels"><span>0</span><span id="maxLabel"></span></div>
+        <p class="small">Largest allowed change in the scattering matrix, measured in spectral norm. Dimensionless.</p>
+        <div id="presets" class="presets">
+          <button data-amount="0.01">0.01</button><button data-amount="0.05">0.05</button>
+          <button data-amount="repeat" id="repeatBtn">Repeat scale</button>
+        </div>
+        <p class="sub" id="repeatText"></p>
+        <p id="numberError" role="alert" class="bad" hidden></p>
+        <div class="result" id="result" aria-live="polite">
+          <div class="eyebrow"><span id="resultDot"></span><span id="resultTag"></span></div>
+          <h2 id="verdict"></h2>
+          <p id="explain"></p>
+        </div>
+      </div>
+      <div class="display">
+        <div class="plotTitle"><h2>Input reflection Γ</h2><span id="loadLabel"></span></div>
+        <svg id="plane" role="img" aria-label="Complex reflection plane with the passing circle and certified witnesses" viewBox="0 0 570 337"></svg>
+        <div class="legend">
+          <span><i class="ring"></i>10 dB boundary</span>
+          <span><i class="diamond"></i>Measured</span>
+          <span><i class="pass"></i>Clears</span>
+          <span><i class="fail"></i>Falls short</span>
+        </div>
+        <div id="witnessCards" class="readings"></div>
+        <p class="sub" id="plotNote"></p>
+      </div>
+    </div>
+    <div class="ruler sheet">
+      <div class="sectionLine">
+        <h2>Where the answer changes</h2>
+        <span class="unit">Absolute spectral distance</span>
+      </div>
+      <div id="strip" aria-hidden="true"></div>
+      <div class="breaks">
+        <div><h3>First admissible model</h3><div id="floorRange" class="range"></div><p>A separating matrix excludes smaller errors. An explicit passive reciprocal matrix certifies the upper endpoint.</p><button class="link" id="toFirst">Use the first supported budget ↗</button></div>
+        <div><h3>First disagreement</h3><div id="switchRange" class="range"></div><p>A finite family of disks rules out crossing the mask below this interval. A verified pair establishes disagreement at the upper end.</p><button class="link" id="toSwitch">Show the pair at the upper bound ↗</button></div>
+      </div>
+    </div>
+    <details class="sheet"><summary>Inspect the numerical evidence</summary>
+      <div class="inside">
+        <p id="equation" class="eq"></p>
+        <div id="matrixCards"></div>
+        <p class="sub" id="certNote"></p>
+        <button id="export" class="action">Save checked bounds as JSON</button>
+        <p class="sub">Check the saved file with <code>python -B -S disks/near.py saved.json</code> from the repository root. The JSON includes the measured point, load and endpoint proofs. It excludes the slider setting.</p>
+      </div>
+    </details>
+    <details class="sheet"><summary>What the display can establish</summary>
+      <div class="inside text">
+        <p>The measured matrix S is fixed. A candidate X must equal its ordinary transpose, have largest singular value at most 1, and satisfy ‖X − S‖₂ ≤ δ. At a real load Z on the second port, g = (Z − 50)/(Z + 50). A 10 dB return loss means |Γ|² ≤ 1/10. Equality passes. The strict proofs can leave an interval undecided.</p>
+        <p>Admissible models form a convex set in X. Their reflection varies continuously. If two decisions differ along a segment, the reflection must touch the threshold circle somewhere. The checker uses feedback coordinates, positive matrix weights, elimination and rational half-planes to rule out the entire circle for a stable label. A point on one side then fixes every admissible decision. Two explicit models prove disagreement directly.</p>
+        <p>These are selected examples from a repeatability study. The repeat scale is a rounded upper bound on the maximum pairwise distance among ten readings on the other specimen at the same frequency. It has no coverage probability. Treat it as an illustrative budget. Neither specimen is ground truth. These checks do not assign a physical pass or fail to a manufactured part.</p>
+        <p>Numbers in the plots are rounded. Browser decisions use exact integers and fractions. The local verification covers the mathematical certificates. Source authenticity and experimental calibration are separate questions.</p>
+      </div>
+    </details>
+    <div class="source" id="credit"></div>
+  </section>
+
+  <section id="jump" hidden aria-labelledby="jumpTitle">
+    <div class="titleLine">
+      <div>
+        <p class="kicker">Exact construction &nbsp; / &nbsp; Matched load &nbsp; / &nbsp; Synthetic</p>
+        <h1 id="jumpTitle">An arbitrarily small change can flip the answer.</h1>
+        <p class="lead">The closest reciprocal contraction in spectral norm is unique whenever the skew perturbation is nonzero. Its direction selects the answer even as its size shrinks.</p>
+      </div>
+    </div>
+    <div class="lab">
+      <div class="controls">
+        <div class="row"><label for="power">Perturbation size ε</label><output id="epsText"></output></div>
+        <input type="range" min="1" max="14" step="1" value="8" id="power">
+        <div class="axisLabels"><span>10⁻¹</span><span>10⁻¹⁴</span></div>
+        <div class="row gap"><label for="angle">Direction</label><output id="angleText"></output></div>
+        <input type="range" min="0" max="1000" step="1" value="0" id="angle">
+        <div class="axisLabels"><span>Real</span><span>−i</span></div>
+        <div class="choices gap"><button id="pathA">Real path</button><button id="pathB">−i path</button></div>
+        <p class="small">Move the size slider toward zero. It changes how close the inputs are, while the two extreme fits remain 0.2 apart.</p>
+        <div class="result" id="jumpResult" aria-live="polite">
+          <div class="eyebrow">Nearest fit at 50 Ω</div><h2 id="jumpVerdict"></h2><p id="jumpText"></p>
+        </div>
+      </div>
+      <div class="display">
+        <div class="plotTitle"><h2>Reflection of the nearest fit</h2><span>Magnified</span></div>
+        <svg id="jumpPlane" viewBox="0 0 570 310" role="img" aria-label="Nearest reflection moves along a semicircle between the passing and failing regions"></svg>
+        <div class="readings" id="separations"></div>
+        <p class="sub">The two input matrices differ only in the phase of a skew-symmetric term. The shaded region clears the mask.</p>
+      </div>
+    </div>
+    <details class="sheet" open><summary>Why a single nearest model can be misleading</summary>
+      <div class="inside text">
+        <p>Start in diagonal coordinates with the matrix diag(1.1, 0.45). Add εζ to its upper off-diagonal entry and −εζ to the lower one, with |ζ| = 1. The unique nearest symmetric contraction for ε &gt; 0 is diag(1, 0.45 − 0.1ζ²).</p>
+        <p>For a symmetric competitor, the larger squared length of the first residual row and column is at least 0.1² + ε². Equality forces the first fitted diagonal entry to be 1 and the off-diagonal entries to vanish. The two residual columns must then be orthogonal. Their inner product fixes the second fitted entry when ε &gt; 0. Substitution attains the bound.</p>
+        <p>Apply the same unitary congruence with U = [[1, i], [i, 1]]/√2 to the data and the fit. This preserves distances, reciprocity and passivity. The fitted input reflection at the matched load is then Γ = 0.275 + 0.05ζ². For ζ = 1 and −i the squared magnitudes are exactly 169/1600 and 81/1600. They lie on opposite sides of 1/10.</p>
+        <p>At ε = 0 a whole disk of minimizers appears. No choice from that disk can be continuous along both paths. This conclusion concerns the spectral-norm objective. Other ways of fitting can behave differently.</p>
+      </div>
+    </details>
+    <div class="source">Synthetic control · See <code>Reciprocal/LIMITS.md</code> in the source package for the general directional result.</div>
+  </section>
+</main>
+<footer class="wrap">PortBounds <span>Independent research · Offline edition · 21 December 2026</span></footer>
+<script id="data" type="application/json">@@CERTIFICATES@@</script>
+<script>@@PROOF@@</script>
+<script>@@APP@@</script>
+</body>
+</html>

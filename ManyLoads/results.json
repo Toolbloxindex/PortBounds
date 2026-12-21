@@ -1,0 +1,4833 @@
+{
+  "rows": [
+    {
+      "K": 24,
+      "M": 3,
+      "coefficients_sha256": "c373a12a3868c27c40dcb889509c29baca00d44e898c5e1e1064ecf809436b6b",
+      "d": 24,
+      "degree": 20,
+      "id": 0,
+      "lossless_internal": true,
+      "max_depth": 5,
+      "nodes": [
+        "0",
+        "5/3"
+      ],
+      "patches": 31,
+      "squared_caps": {
+        "-1/2": "10313/29097",
+        "0": "23173/73125",
+        "1/3": "114341/403749"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          24,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 40,
+      "M": 10,
+      "coefficients_sha256": "c26029469669ab5f578df26fd3214c0dc55350a8be80b9b1a75dd3a4e0908dfc",
+      "d": 80,
+      "degree": 25,
+      "id": 1,
+      "lossless_internal": true,
+      "max_depth": 10,
+      "nodes": [
+        "1/3",
+        "5"
+      ],
+      "patches": 90,
+      "squared_caps": {
+        "-1/2": "49873/71812",
+        "0": "90833/162500",
+        "1/3": "197693/402452"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "external",
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          80,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 26,
+      "M": 13,
+      "coefficients_sha256": "66ae65b7abd644142bdcccf5ed8f8eba9463a8b9badb20671c8cb2b759845e41",
+      "d": 104,
+      "degree": 40,
+      "id": 2,
+      "lossless_internal": false,
+      "max_depth": 11,
+      "nodes": [
+        "0",
+        "5/3",
+        "7/3",
+        "13/2"
+      ],
+      "patches": 115,
+      "squared_caps": {
+        "-1/2": "749213/1835072",
+        "0": "186397/520000",
+        "1/3": "52889/161096"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "external",
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          104,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 30,
+      "M": 15,
+      "coefficients_sha256": "bb11dffca5e667afb157aa2171a5e57c7c5af5156d52ca139b21ffbd0c49741b",
+      "d": 120,
+      "degree": 15,
+      "id": 3,
+      "lossless_internal": false,
+      "max_depth": 12,
+      "nodes": [
+        "7"
+      ],
+      "patches": 78,
+      "squared_caps": {
+        "-1/2": "3721/449424",
+        "0": "289/90000",
+        "1/3": "89/4896"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          120,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 28,
+      "M": 7,
+      "coefficients_sha256": "f6fea7e26dd5c2e9f21fe0b461664b072bc700f2a732097c4500038e5bfa5a98",
+      "d": 56,
+      "degree": 30,
+      "id": 4,
+      "lossless_internal": true,
+      "max_depth": 6,
+      "nodes": [
+        "0",
+        "1/2",
+        "5/2"
+      ],
+      "patches": 57,
+      "squared_caps": {
+        "-1/2": "89333/210752",
+        "0": "14161/40000",
+        "1/3": "49241/158024"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          56,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 68,
+      "M": 17,
+      "coefficients_sha256": "a106bc102d76b9fddce0c82534698676f06fa7189d4588341e478cebcc93adc0",
+      "d": 136,
+      "degree": 35,
+      "id": 5,
+      "lossless_internal": true,
+      "max_depth": 12,
+      "nodes": [
+        "7/2",
+        "5",
+        "13/2"
+      ],
+      "patches": 134,
+      "squared_caps": {
+        "-1/2": "12013/43597",
+        "0": "5261/50000",
+        "1/3": "388229/4373456"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "internal",
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          136,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 88,
+      "M": 22,
+      "coefficients_sha256": "54678c06a57130a2a39838db4692d444905a181f37a9cf242da4c06a916aa9cf",
+      "d": 176,
+      "degree": 20,
+      "id": 6,
+      "lossless_internal": false,
+      "max_depth": 15,
+      "nodes": [
+        "0",
+        "11"
+      ],
+      "patches": 91,
+      "squared_caps": {
+        "-1/2": "25921/71824",
+        "0": "3481/10000",
+        "1/3": "20449/59536"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "internal",
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          176,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 80,
+      "M": 10,
+      "coefficients_sha256": "8da197aefd268833d0b2cbc57b8855facf39a55bca98aae5a6aa2b96dc475b68",
+      "d": 80,
+      "degree": 25,
+      "id": 7,
+      "lossless_internal": false,
+      "max_depth": 12,
+      "nodes": [
+        "1/3",
+        "5"
+      ],
+      "patches": 92,
+      "squared_caps": {
+        "-1/2": "170389/913141",
+        "0": "569/3125",
+        "1/3": "298469/1859141"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          80,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 368,
+      "M": 23,
+      "coefficients_sha256": "8d457e530c909ebc18ce179d4f8a52822e3294dee3c1e2c624e8fb180964ec8d",
+      "d": 736,
+      "degree": 40,
+      "id": 8,
+      "lossless_internal": true,
+      "max_depth": 16,
+      "nodes": [
+        "0",
+        "1/3",
+        "5/3",
+        "11"
+      ],
+      "patches": 177,
+      "squared_caps": {
+        "-1/2": "7409781/25564624",
+        "0": "131769/456976",
+        "1/3": "31629141/110362064"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "internal",
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          184,
+          [
+            "determinant"
+          ]
+        ],
+        [
+          736,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 6,
+      "M": 3,
+      "coefficients_sha256": "b9819e085b4d166f5e669768097b1905864bfef039db348ced95615716570cd5",
+      "d": 24,
+      "degree": 15,
+      "id": 9,
+      "lossless_internal": true,
+      "max_depth": 2,
+      "nodes": [
+        "1"
+      ],
+      "patches": 13,
+      "squared_caps": {
+        "-1/2": "1/64",
+        "0": "1/64",
+        "1/3": "1/64"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          24,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 224,
+      "M": 14,
+      "coefficients_sha256": "87fbe9ca96f6d66b3acb15e4b85f97f6dcf07bec1155c5f2f1130c9289aaf866",
+      "d": 448,
+      "degree": 30,
+      "id": 10,
+      "lossless_internal": false,
+      "max_depth": 13,
+      "nodes": [
+        "0",
+        "1/2",
+        "13/2"
+      ],
+      "patches": 119,
+      "squared_caps": {
+        "-1/2": "16243749/56844496",
+        "0": "131769/456976",
+        "1/3": "18378189/63442256"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "internal",
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          112,
+          [
+            "determinant"
+          ]
+        ],
+        [
+          448,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 56,
+      "M": 7,
+      "coefficients_sha256": "30dcccd6d2c706289fb603315b1ff9b7424ae7be458a44d11939339b81d77cad",
+      "d": 56,
+      "degree": 35,
+      "id": 11,
+      "lossless_internal": false,
+      "max_depth": 8,
+      "nodes": [
+        "1",
+        "5/3",
+        "7/2"
+      ],
+      "patches": 72,
+      "squared_caps": {
+        "-1/2": "33073/72337",
+        "0": "14177/40625",
+        "1/3": "505697/1688033"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          56,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 12,
+      "M": 6,
+      "coefficients_sha256": "0a49a20d03e9f04856cf9247a32312c20e3ace5121a85c1aaf72c870ca062765",
+      "d": 48,
+      "degree": 20,
+      "id": 12,
+      "lossless_internal": true,
+      "max_depth": 4,
+      "nodes": [
+        "0",
+        "1/2"
+      ],
+      "patches": 30,
+      "squared_caps": {
+        "-1/2": "109/181",
+        "0": "53/125",
+        "1/3": "293/797"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "external",
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          48,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 112,
+      "M": 7,
+      "coefficients_sha256": "79aba457345929230dec7c7f9c7e20a1127543480a5fae03b87685623e475fda",
+      "d": 224,
+      "degree": 25,
+      "id": 13,
+      "lossless_internal": true,
+      "max_depth": 10,
+      "nodes": [
+        "1/2",
+        "11/3"
+      ],
+      "patches": 96,
+      "squared_caps": {
+        "-1/2": "9521/238769",
+        "0": "529/28561",
+        "1/3": "7141/247909"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "internal",
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          56,
+          [
+            "determinant"
+          ]
+        ],
+        [
+          224,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 76,
+      "M": 19,
+      "coefficients_sha256": "dc8b8fc2a683eadb5906866c16c9342508f81a2d61400f15a76be7776402a960",
+      "d": 152,
+      "degree": 40,
+      "id": 14,
+      "lossless_internal": false,
+      "max_depth": 12,
+      "nodes": [
+        "0",
+        "1/3",
+        "11/2",
+        "7"
+      ],
+      "patches": 134,
+      "squared_caps": {
+        "-1/2": "758213/2411072",
+        "0": "186397/520000",
+        "1/3": "419737/1072768"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "external",
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          152,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 44,
+      "M": 11,
+      "coefficients_sha256": "b830e5564bc8def1d807b82ace6608d39f08038fe6ee580a59f3bbdd90ffb181",
+      "d": 88,
+      "degree": 15,
+      "id": 15,
+      "lossless_internal": false,
+      "max_depth": 10,
+      "nodes": [
+        "5"
+      ],
+      "patches": 66,
+      "squared_caps": {
+        "-1/2": "4646321/30833424",
+        "0": "1034849/5850000",
+        "1/3": "262981/1275984"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          88,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 20,
+      "M": 10,
+      "coefficients_sha256": "7f9bf1f970a89240d4643d80758af100725d765bc07a5b5311d891991cfd7c28",
+      "d": 80,
+      "degree": 30,
+      "id": 16,
+      "lossless_internal": true,
+      "max_depth": 10,
+      "nodes": [
+        "0",
+        "7/3",
+        "5"
+      ],
+      "patches": 85,
+      "squared_caps": {
+        "-1/2": "39205/80704",
+        "0": "8101/20800",
+        "1/3": "1985/6152"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "external",
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          80,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 136,
+      "M": 17,
+      "coefficients_sha256": "847f56ac421fe1266a516597bc083346d326655c350e28d361e50eefefe58894",
+      "d": 136,
+      "degree": 35,
+      "id": 17,
+      "lossless_internal": true,
+      "max_depth": 12,
+      "nodes": [
+        "1/3",
+        "11/2",
+        "7"
+      ],
+      "patches": 133,
+      "squared_caps": {
+        "-1/2": "75037/111028",
+        "0": "1681/2500",
+        "1/3": "7361/11204"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          136,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 12,
+      "M": 3,
+      "coefficients_sha256": "c01cae87b5b52ed728813797af2e3050ed44ca4771bfdfbde807f66d14376a40",
+      "d": 24,
+      "degree": 20,
+      "id": 18,
+      "lossless_internal": false,
+      "max_depth": 4,
+      "nodes": [
+        "0",
+        "5/3"
+      ],
+      "patches": 29,
+      "squared_caps": {
+        "-1/2": "30637/112960",
+        "0": "8101/20800",
+        "1/3": "19093/37120"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "external",
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          24,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 30,
+      "M": 15,
+      "coefficients_sha256": "27673533d9f50480e83058e409b7667a1e716c69818f7ac779cafc2608dd4c52",
+      "d": 120,
+      "degree": 25,
+      "id": 19,
+      "lossless_internal": false,
+      "max_depth": 12,
+      "nodes": [
+        "5/2",
+        "7"
+      ],
+      "patches": 102,
+      "squared_caps": {
+        "-1/2": "756621/3106624",
+        "0": "129501/520000",
+        "1/3": "21048669/84855616"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "internal",
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          120,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 480,
+      "M": 30,
+      "coefficients_sha256": "e403c4a36774e02052846b8f8c92e22fed6e347e4989f850e0c683754fa6c446",
+      "d": 960,
+      "degree": 40,
+      "id": 20,
+      "lossless_internal": true,
+      "max_depth": 17,
+      "nodes": [
+        "0",
+        "1/3",
+        "7",
+        "13"
+      ],
+      "patches": 200,
+      "squared_caps": {
+        "-1/2": "8237/19853",
+        "0": "1157/3125",
+        "1/3": "64877/175853"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "internal",
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          240,
+          [
+            "determinant"
+          ]
+        ],
+        [
+          960,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 12,
+      "M": 6,
+      "coefficients_sha256": "225bf47aac6565e7a903f770c13dceb0e1178496751d29b6b3ddf868f0c10258",
+      "d": 48,
+      "degree": 15,
+      "id": 21,
+      "lossless_internal": true,
+      "max_depth": 7,
+      "nodes": [
+        "5/2"
+      ],
+      "patches": 48,
+      "squared_caps": {
+        "-1/2": "1/64",
+        "0": "1/64",
+        "1/3": "1/64"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          48,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 44,
+      "M": 11,
+      "coefficients_sha256": "a22c22316cd5b6e7e772af44a8cf3ab026b88174039974c691bb3edd6cc50353",
+      "d": 88,
+      "degree": 30,
+      "id": 22,
+      "lossless_internal": false,
+      "max_depth": 10,
+      "nodes": [
+        "0",
+        "1/2",
+        "5"
+      ],
+      "patches": 85,
+      "squared_caps": {
+        "-1/2": "756621/3106624",
+        "0": "441/1600",
+        "1/3": "56169/179776"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          88,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 112,
+      "M": 28,
+      "coefficients_sha256": "af4765016f532eaf9b734587c9a5a80d416fae43e765522f800ff04b4763e952",
+      "d": 224,
+      "degree": 35,
+      "id": 23,
+      "lossless_internal": false,
+      "max_depth": 15,
+      "nodes": [
+        "1/2",
+        "5",
+        "13"
+      ],
+      "patches": 162,
+      "squared_caps": {
+        "-1/2": "51561/117284",
+        "0": "1089/2500",
+        "1/3": "198081/458884"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          224,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 52,
+      "M": 13,
+      "coefficients_sha256": "7dadca2006c7d1c802c9dca77249b2eecc283cc231e68c9f55d5f3142bbbb7fe",
+      "d": 104,
+      "degree": 20,
+      "id": 24,
+      "lossless_internal": true,
+      "max_depth": 12,
+      "nodes": [
+        "0",
+        "13/2"
+      ],
+      "patches": 73,
+      "squared_caps": {
+        "-1/2": "9881/15524",
+        "0": "3449/6500",
+        "1/3": "2561/4964"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "external",
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          104,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 112,
+      "M": 28,
+      "coefficients_sha256": "1dd097bc8155b985629a6b77a81904d36677ae0318d62b3d9842ae53906d87ea",
+      "d": 224,
+      "degree": 25,
+      "id": 25,
+      "lossless_internal": true,
+      "max_depth": 16,
+      "nodes": [
+        "11/2",
+        "13"
+      ],
+      "patches": 139,
+      "squared_caps": {
+        "-1/2": "2209/12321",
+        "0": "121/5625",
+        "1/3": "1/64"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          224,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 272,
+      "M": 17,
+      "coefficients_sha256": "f6cb15c629b9bd105395bdc82144b0afddb37bc8758aeb00d2ecc5ca9978aa8d",
+      "d": 544,
+      "degree": 40,
+      "id": 26,
+      "lossless_internal": false,
+      "max_depth": 13,
+      "nodes": [
+        "0",
+        "7/2",
+        "11/2",
+        "13/2"
+      ],
+      "patches": 164,
+      "squared_caps": {
+        "-1/2": "46237/82228",
+        "0": "7253/12500",
+        "1/3": "11813/18932"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "internal",
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          136,
+          [
+            "determinant"
+          ]
+        ],
+        [
+          544,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 8,
+      "M": 4,
+      "coefficients_sha256": "851bb0ea49969ab1a7f01648fdd90be85a7fc6ed828f4d06070bf46df6b3c3da",
+      "d": 32,
+      "degree": 15,
+      "id": 27,
+      "lossless_internal": false,
+      "max_depth": 5,
+      "nodes": [
+        "5/3"
+      ],
+      "patches": 33,
+      "squared_caps": {
+        "-1/2": "1186389/3087316",
+        "0": "10701/32500",
+        "1/3": "971469/3483316"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          32,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 112,
+      "M": 14,
+      "coefficients_sha256": "55f6dac359b285eb7412bdcafb7a40cd98de49c0c72904f6872415330f8a8bc0",
+      "d": 112,
+      "degree": 30,
+      "id": 28,
+      "lossless_internal": true,
+      "max_depth": 12,
+      "nodes": [
+        "0",
+        "11/3",
+        "13/2"
+      ],
+      "patches": 104,
+      "squared_caps": {
+        "-1/2": "801909/2586196",
+        "0": "521/1625",
+        "1/3": "29801/78569"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          112,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 112,
+      "M": 28,
+      "coefficients_sha256": "e011e7663d711548ce29d0a1bc84f855c7f79549fb3f8658011a1c7cc3814687",
+      "d": 224,
+      "degree": 35,
+      "id": 29,
+      "lossless_internal": true,
+      "max_depth": 15,
+      "nodes": [
+        "1",
+        "5",
+        "13"
+      ],
+      "patches": 132,
+      "squared_caps": {
+        "-1/2": "34301/89669",
+        "0": "941/3125",
+        "1/3": "20849/72761"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          224,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 20,
+      "M": 10,
+      "coefficients_sha256": "9214e4adf6233527aa0f56326e0bdd8d095acd55c064b7db7900d926ff0279da",
+      "d": 80,
+      "degree": 20,
+      "id": 30,
+      "lossless_internal": false,
+      "max_depth": 10,
+      "nodes": [
+        "0",
+        "5"
+      ],
+      "patches": 66,
+      "squared_caps": {
+        "-1/2": "83921/209984",
+        "0": "18769/40000",
+        "1/3": "4913/9512"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          80,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 144,
+      "M": 9,
+      "coefficients_sha256": "e3d0d3df9b9d07524c96fdf539750cc59cc3a59daa3a80717e4d7ce1c56d9793",
+      "d": 288,
+      "degree": 25,
+      "id": 31,
+      "lossless_internal": false,
+      "max_depth": 13,
+      "nodes": [
+        "1/2",
+        "13/3"
+      ],
+      "patches": 108,
+      "squared_caps": {
+        "-1/2": "20637/204368",
+        "0": "935397/5940688",
+        "1/3": "4086613/21720277"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "internal",
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          72,
+          [
+            "determinant"
+          ]
+        ],
+        [
+          288,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 304,
+      "M": 19,
+      "coefficients_sha256": "0614beb8191f1e2ea4c2f4a9acb02f198293f49904236cf4018cac1af1e8d5ab",
+      "d": 608,
+      "degree": 40,
+      "id": 32,
+      "lossless_internal": true,
+      "max_depth": 15,
+      "nodes": [
+        "0",
+        "5/2",
+        "13/2",
+        "7"
+      ],
+      "patches": 156,
+      "squared_caps": {
+        "-1/2": "1393297/15567793",
+        "0": "4337/40625",
+        "1/3": "127449/929296"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "internal",
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          152,
+          [
+            "determinant"
+          ]
+        ],
+        [
+          608,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 6,
+      "M": 3,
+      "coefficients_sha256": "e663ee9649fd2c082ad0471e8cb3f7f0a7bf931d3a55dc739841801a1285d6d7",
+      "d": 24,
+      "degree": 15,
+      "id": 33,
+      "lossless_internal": true,
+      "max_depth": 3,
+      "nodes": [
+        "1/2"
+      ],
+      "patches": 24,
+      "squared_caps": {
+        "-1/2": "1/64",
+        "0": "1/64",
+        "1/3": "1/64"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          24,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 480,
+      "M": 15,
+      "coefficients_sha256": "9badaa8df019c0d6a0c8b7519392851da0ad0a3ec27c64e7de08ca3702bb6a17",
+      "d": 480,
+      "degree": 30,
+      "id": 34,
+      "lossless_internal": false,
+      "max_depth": 15,
+      "nodes": [
+        "0",
+        "1/3",
+        "13/2"
+      ],
+      "patches": 125,
+      "squared_caps": {
+        "-1/2": "3579561/13704484",
+        "0": "28449/162500",
+        "1/3": "64177/332593"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          120,
+          [
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          480,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 36,
+      "M": 9,
+      "coefficients_sha256": "5174db5cba7b7622fcb1ec5a3a6f8166627899d94a29429e913e846c48c1f973",
+      "d": 72,
+      "degree": 35,
+      "id": 35,
+      "lossless_internal": false,
+      "max_depth": 8,
+      "nodes": [
+        "1",
+        "5/2",
+        "13/3"
+      ],
+      "patches": 74,
+      "squared_caps": {
+        "-1/2": "1649/2756",
+        "0": "221/500",
+        "1/3": "577/1828"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "external",
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          72,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 352,
+      "M": 22,
+      "coefficients_sha256": "3a43c04a6ed6eebfa10780332a1df7bb8b4b0136e4a73157caccefd466c7ba1d",
+      "d": 704,
+      "degree": 20,
+      "id": 36,
+      "lossless_internal": true,
+      "max_depth": 16,
+      "nodes": [
+        "0",
+        "11"
+      ],
+      "patches": 102,
+      "squared_caps": {
+        "-1/2": "383693/3260237",
+        "0": "4369/28561",
+        "1/3": "682637/4222733"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "internal",
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          176,
+          [
+            "determinant"
+          ]
+        ],
+        [
+          704,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 112,
+      "M": 14,
+      "coefficients_sha256": "bc5202800ca783680f6c1a06e864b660587037e8e0e3760d7e3a3947db77a41d",
+      "d": 112,
+      "degree": 25,
+      "id": 37,
+      "lossless_internal": true,
+      "max_depth": 12,
+      "nodes": [
+        "7/3",
+        "13/2"
+      ],
+      "patches": 104,
+      "squared_caps": {
+        "-1/2": "405673/2140137",
+        "0": "92537/365625",
+        "1/3": "220277/683253"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          112,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 104,
+      "M": 26,
+      "coefficients_sha256": "b6f47dcf0cfe84cff68728f255c941fc33cc6a476bb18a6994e01ca58e6c78c7",
+      "d": 208,
+      "degree": 40,
+      "id": 38,
+      "lossless_internal": false,
+      "max_depth": 15,
+      "nodes": [
+        "0",
+        "5/3",
+        "7/3",
+        "13"
+      ],
+      "patches": 149,
+      "squared_caps": {
+        "-1/2": "25921/71824",
+        "0": "3481/10000",
+        "1/3": "50473/138097"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          208,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 12,
+      "M": 3,
+      "coefficients_sha256": "20911a05e848f2f4f911b550f40609db02d0c54c253dca46e4b833427752bebd",
+      "d": 24,
+      "degree": 15,
+      "id": 39,
+      "lossless_internal": false,
+      "max_depth": 2,
+      "nodes": [
+        "1"
+      ],
+      "patches": 13,
+      "squared_caps": {
+        "-1/2": "993341/9364304",
+        "0": "5261/50000",
+        "1/3": "403429/4002256"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          24,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 28,
+      "M": 14,
+      "coefficients_sha256": "041c86c91a287b7a0144c92c9618d1417da54281230e6b1c1de476afe6b37d2c",
+      "d": 112,
+      "degree": 30,
+      "id": 40,
+      "lossless_internal": true,
+      "max_depth": 12,
+      "nodes": [
+        "0",
+        "1/2",
+        "13/2"
+      ],
+      "patches": 97,
+      "squared_caps": {
+        "-1/2": "30637/112960",
+        "0": "8101/20800",
+        "1/3": "19093/37120"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          112,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 40,
+      "M": 10,
+      "coefficients_sha256": "be9ee718d0fb5afa6c2c007f34e9123902a21ebf615ecc46badb18660185c9e4",
+      "d": 80,
+      "degree": 35,
+      "id": 41,
+      "lossless_internal": true,
+      "max_depth": 10,
+      "nodes": [
+        "1/2",
+        "5/3",
+        "11/2"
+      ],
+      "patches": 107,
+      "squared_caps": {
+        "-1/2": "115433/249152",
+        "0": "241693/520000",
+        "1/3": "1043681/2341184"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          80,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 48,
+      "M": 6,
+      "coefficients_sha256": "8ef68ec54a1b6b79757669b4b7aaeec74cdd6c04b6b9ffb1a519862a62d6bb8c",
+      "d": 48,
+      "degree": 20,
+      "id": 42,
+      "lossless_internal": false,
+      "max_depth": 4,
+      "nodes": [
+        "0",
+        "1/2"
+      ],
+      "patches": 30,
+      "squared_caps": {
+        "-1/2": "52897/154593",
+        "0": "92537/365625",
+        "1/3": "193877/964053"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          48,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 60,
+      "M": 15,
+      "coefficients_sha256": "38fcaa8578a7aa46d69aa60af069d0f0a78e55d13d0ee57103ad6d54a2078a6e",
+      "d": 120,
+      "degree": 25,
+      "id": 43,
+      "lossless_internal": false,
+      "max_depth": 12,
+      "nodes": [
+        "11/3",
+        "13/2"
+      ],
+      "patches": 103,
+      "squared_caps": {
+        "-1/2": "2213/6317",
+        "0": "53/125",
+        "1/3": "1037/1973"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          120,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 208,
+      "M": 13,
+      "coefficients_sha256": "0e817e0db3b97916f947d474e1e2ad191e5c56452e893ccbc6b48eae6834a198",
+      "d": 416,
+      "degree": 40,
+      "id": 44,
+      "lossless_internal": true,
+      "max_depth": 12,
+      "nodes": [
+        "0",
+        "1",
+        "13/3",
+        "11/2"
+      ],
+      "patches": 108,
+      "squared_caps": {
+        "-1/2": "389953/1828513",
+        "0": "51757/371293",
+        "1/3": "221801/2208425"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "internal",
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          104,
+          [
+            "determinant"
+          ]
+        ],
+        [
+          416,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 16,
+      "M": 8,
+      "coefficients_sha256": "d063adc3145952419b0af4b529302d4c04021949d1303866595fb9c40301191f",
+      "d": 64,
+      "degree": 15,
+      "id": 45,
+      "lossless_internal": true,
+      "max_depth": 9,
+      "nodes": [
+        "11/3"
+      ],
+      "patches": 57,
+      "squared_caps": {
+        "-1/2": "1/64",
+        "0": "1/64",
+        "1/3": "1/64"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          64,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 32,
+      "M": 4,
+      "coefficients_sha256": "2cb4b2ad1860f30f6c59f3b3d31691393193414b6db4739850e4bf39ae7d2fad",
+      "d": 128,
+      "degree": 30,
+      "id": 46,
+      "lossless_internal": false,
+      "max_depth": 8,
+      "nodes": [
+        "0",
+        "1",
+        "7/3"
+      ],
+      "patches": 49,
+      "squared_caps": {
+        "-1/2": "1003453/4874832",
+        "0": "262957/1170000",
+        "1/3": "72833/312912"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "internal",
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          32,
+          [
+            "determinant"
+          ]
+        ],
+        [
+          128,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 104,
+      "M": 26,
+      "coefficients_sha256": "3bf92b05cb98ee4c81521fb93c835457c931bdb98f49928acf6d8f7a5da21567",
+      "d": 208,
+      "degree": 35,
+      "id": 47,
+      "lossless_internal": false,
+      "max_depth": 15,
+      "nodes": [
+        "1",
+        "7/3",
+        "13"
+      ],
+      "patches": 126,
+      "squared_caps": {
+        "-1/2": "689/1796",
+        "0": "3449/6500",
+        "1/3": "1453/2452"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "external",
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          208,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 10,
+      "M": 5,
+      "coefficients_sha256": "e696addf8a97e140b0ad37f17a7059ded0b071d02fbebe5946dab00b15f92f7d",
+      "d": 40,
+      "degree": 20,
+      "id": 48,
+      "lossless_internal": true,
+      "max_depth": 7,
+      "nodes": [
+        "0",
+        "5/2"
+      ],
+      "patches": 43,
+      "squared_caps": {
+        "-1/2": "11393/55817",
+        "0": "593/1625",
+        "1/3": "16757/34973"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "external",
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          40,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 104,
+      "M": 13,
+      "coefficients_sha256": "26550a3b78481c18a013d95d8190b0d9c84f838d56629f98d801da32bef0d9e8",
+      "d": 104,
+      "degree": 25,
+      "id": 49,
+      "lossless_internal": true,
+      "max_depth": 12,
+      "nodes": [
+        "1/3",
+        "13/2"
+      ],
+      "patches": 97,
+      "squared_caps": {
+        "-1/2": "11449/17956",
+        "0": "1681/2500",
+        "1/3": "2401/3364"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          104,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 176,
+      "M": 22,
+      "coefficients_sha256": "c64933bb9347e919cf5df72856ed60b99ba3c21c5f2036ad6ac1ebd5f3eff372",
+      "d": 176,
+      "degree": 40,
+      "id": 50,
+      "lossless_internal": false,
+      "max_depth": 14,
+      "nodes": [
+        "0",
+        "1/2",
+        "5/2",
+        "11"
+      ],
+      "patches": 149,
+      "squared_caps": {
+        "-1/2": "43733/201077",
+        "0": "547281/2600000",
+        "1/3": "74222289/328671296"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          176,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 18,
+      "M": 9,
+      "coefficients_sha256": "6744be24c45c90423321ee81d908644b3a4dc10674bcab57afae143e6b2cbf62",
+      "d": 72,
+      "degree": 15,
+      "id": 51,
+      "lossless_internal": false,
+      "max_depth": 10,
+      "nodes": [
+        "13/3"
+      ],
+      "patches": 63,
+      "squared_caps": {
+        "-1/2": "2097/12868",
+        "0": "657/2500",
+        "1/3": "143433/443812"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          72,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 64,
+      "M": 16,
+      "coefficients_sha256": "43e607df42f91d223d5611e3db5bce572b9540e4b747709e45e8444215c0ee9f",
+      "d": 128,
+      "degree": 30,
+      "id": 52,
+      "lossless_internal": true,
+      "max_depth": 12,
+      "nodes": [
+        "0",
+        "1/3",
+        "7"
+      ],
+      "patches": 97,
+      "squared_caps": {
+        "-1/2": "593/2097",
+        "0": "197/1125",
+        "1/3": "252381033/1406415632"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          128,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 68,
+      "M": 17,
+      "coefficients_sha256": "77f89dc30a4bab3c91b37cbc2f257bc5ca7493fce5d57f40f0c350542e431d15",
+      "d": 136,
+      "degree": 35,
+      "id": 53,
+      "lossless_internal": true,
+      "max_depth": 12,
+      "nodes": [
+        "11/3",
+        "5",
+        "13/2"
+      ],
+      "patches": 134,
+      "squared_caps": {
+        "-1/2": "1493/3092",
+        "0": "7253/12500",
+        "1/3": "24113/39332"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "external",
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          136,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 28,
+      "M": 14,
+      "coefficients_sha256": "d015048174a11a5cfa8386414dd347963a8f743a5ba63bbdb24261c935db98ea",
+      "d": 112,
+      "degree": 20,
+      "id": 54,
+      "lossless_internal": false,
+      "max_depth": 12,
+      "nodes": [
+        "0",
+        "7"
+      ],
+      "patches": 74,
+      "squared_caps": {
+        "-1/2": "557/5108",
+        "0": "3797/12500",
+        "1/3": "1789/3796"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "external",
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          112,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 104,
+      "M": 26,
+      "coefficients_sha256": "67b7bd02df3f263756b08592dc8e2d58b449f5014378a1c0684bf0ed3dcce8f4",
+      "d": 208,
+      "degree": 25,
+      "id": 55,
+      "lossless_internal": false,
+      "max_depth": 15,
+      "nodes": [
+        "13/2",
+        "11"
+      ],
+      "patches": 128,
+      "squared_caps": {
+        "-1/2": "1157/8933",
+        "0": "293/3125",
+        "1/3": "9773/76397"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "internal",
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          208,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 480,
+      "M": 15,
+      "coefficients_sha256": "eb9da5a398ce7fd506040d7388a6570f9cfe24bb01c986c7d407569d9538d739",
+      "d": 480,
+      "degree": 40,
+      "id": 56,
+      "lossless_internal": true,
+      "max_depth": 14,
+      "nodes": [
+        "0",
+        "1",
+        "13/3",
+        "7"
+      ],
+      "patches": 128,
+      "squared_caps": {
+        "-1/2": "1849/3481",
+        "0": "289/625",
+        "1/3": "16129/36481"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          120,
+          [
+            "determinant",
+            "load -1/2",
+            "load 0"
+          ]
+        ],
+        [
+          480,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 6,
+      "M": 3,
+      "coefficients_sha256": "9bf72155a18785e8796336f2d034f75a25fa855f80b05602cf69108aa00533af",
+      "d": 24,
+      "degree": 15,
+      "id": 57,
+      "lossless_internal": true,
+      "max_depth": 3,
+      "nodes": [
+        "1/2"
+      ],
+      "patches": 24,
+      "squared_caps": {
+        "-1/2": "1/64",
+        "0": "1/64",
+        "1/3": "1/64"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          24,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 176,
+      "M": 11,
+      "coefficients_sha256": "f3fcb1590b81ff486af95b3ee8f171d2235f71588f5302a1e404debabdf29b50",
+      "d": 352,
+      "degree": 30,
+      "id": 58,
+      "lossless_internal": false,
+      "max_depth": 12,
+      "nodes": [
+        "0",
+        "7/3",
+        "11/2"
+      ],
+      "patches": 114,
+      "squared_caps": {
+        "-1/2": "2601/7744",
+        "0": "2349/8125",
+        "1/3": "2582829/8248981"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          88,
+          [
+            "determinant"
+          ]
+        ],
+        [
+          352,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 352,
+      "M": 22,
+      "coefficients_sha256": "92883b5682e01064cd6e24b125e4c8e0ca234b57ebcb8d3dd7e486aa0b51fccc",
+      "d": 704,
+      "degree": 35,
+      "id": 59,
+      "lossless_internal": false,
+      "max_depth": 16,
+      "nodes": [
+        "1/3",
+        "5/2",
+        "11"
+      ],
+      "patches": 184,
+      "squared_caps": {
+        "-1/2": "55357/247248",
+        "0": "841/3600",
+        "1/3": "613/2592"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "internal",
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          176,
+          [
+            "determinant"
+          ]
+        ],
+        [
+          704,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 22,
+      "M": 11,
+      "coefficients_sha256": "ee34f8fbd568edaaaec3319285423a1c64433e239be824b539f8efe36617e905",
+      "d": 88,
+      "degree": 20,
+      "id": 60,
+      "lossless_internal": true,
+      "max_depth": 11,
+      "nodes": [
+        "0",
+        "11/2"
+      ],
+      "patches": 68,
+      "squared_caps": {
+        "-1/2": "402973/1160512",
+        "0": "89237/200000",
+        "1/3": "185477/336128"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          88,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 272,
+      "M": 17,
+      "coefficients_sha256": "db7be3f01570acbfccea0e01f60a9417fcf6d5e34c23f372a4507ed2225f4a7c",
+      "d": 544,
+      "degree": 25,
+      "id": 61,
+      "lossless_internal": true,
+      "max_depth": 14,
+      "nodes": [
+        "13/3",
+        "7"
+      ],
+      "patches": 132,
+      "squared_caps": {
+        "-1/2": "735893/21585077",
+        "0": "16837/371293",
+        "1/3": "7157197/108913933"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "internal",
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          136,
+          [
+            "determinant"
+          ]
+        ],
+        [
+          544,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 26,
+      "M": 13,
+      "coefficients_sha256": "c84cd5873a3088bdeaa1b5c607e4c3de101620d175d2ebb4a87f0904d593dff4",
+      "d": 104,
+      "degree": 40,
+      "id": 62,
+      "lossless_internal": false,
+      "max_depth": 10,
+      "nodes": [
+        "0",
+        "1/2",
+        "13/3",
+        "5"
+      ],
+      "patches": 101,
+      "squared_caps": {
+        "-1/2": "829/1396",
+        "0": "221/500",
+        "1/3": "149/356"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "external",
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          104,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 56,
+      "M": 14,
+      "coefficients_sha256": "9bf17ae52902568e8735b1b21e08ed3aade54a6be77ddce0d2da219a603e26b1",
+      "d": 112,
+      "degree": 15,
+      "id": 63,
+      "lossless_internal": false,
+      "max_depth": 12,
+      "nodes": [
+        "13/2"
+      ],
+      "patches": 76,
+      "squared_caps": {
+        "-1/2": "302945337/11265463568",
+        "0": "211797/5940688",
+        "1/3": "603978057/13616645648"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          112,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 176,
+      "M": 11,
+      "coefficients_sha256": "086b4ac6325dd13bb6009823d65b116280d2d44927d0a5fbe3e188bc517460bf",
+      "d": 352,
+      "degree": 30,
+      "id": 64,
+      "lossless_internal": true,
+      "max_depth": 11,
+      "nodes": [
+        "0",
+        "1/3",
+        "7/2"
+      ],
+      "patches": 103,
+      "squared_caps": {
+        "-1/2": "1/64",
+        "0": "1/64",
+        "1/3": "1/64"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "internal",
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          88,
+          [
+            "determinant"
+          ]
+        ],
+        [
+          352,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 1088,
+      "M": 34,
+      "coefficients_sha256": "afc80de4f5167fbaefc4282e65da826d2368f0d004a1de5483720efcbfabad6e",
+      "d": 1088,
+      "degree": 35,
+      "id": 65,
+      "lossless_internal": true,
+      "max_depth": 17,
+      "nodes": [
+        "5/3",
+        "11",
+        "13"
+      ],
+      "patches": 213,
+      "squared_caps": {
+        "-1/2": "180909/486196",
+        "0": "4581/12500",
+        "1/3": "898389/2410196"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          272,
+          [
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          1088,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 44,
+      "M": 11,
+      "coefficients_sha256": "bd2e86c85ab9136c749cd3d5ba281785e125cf03c4687b825b55db0b8a06fe40",
+      "d": 88,
+      "degree": 20,
+      "id": 66,
+      "lossless_internal": false,
+      "max_depth": 11,
+      "nodes": [
+        "0",
+        "11/2"
+      ],
+      "patches": 68,
+      "squared_caps": {
+        "-1/2": "222217/1029673",
+        "0": "6713/40625",
+        "1/3": "3546113/27965057"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          88,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 28,
+      "M": 7,
+      "coefficients_sha256": "cd9c7214d382a5e77451fad26d13487bdecf862eee8dae14f683ba454474caa2",
+      "d": 56,
+      "degree": 25,
+      "id": 67,
+      "lossless_internal": false,
+      "max_depth": 8,
+      "nodes": [
+        "1",
+        "7/2"
+      ],
+      "patches": 54,
+      "squared_caps": {
+        "-1/2": "25873/385137",
+        "0": "19449/456976",
+        "1/3": "52041789/1042204496"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "internal",
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          56,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 176,
+      "M": 11,
+      "coefficients_sha256": "e583f87366fa0c2c6fa1b331b8d74582519c807c1d99045ace349e5a0f1edfe5",
+      "d": 352,
+      "degree": 40,
+      "id": 68,
+      "lossless_internal": true,
+      "max_depth": 12,
+      "nodes": [
+        "0",
+        "5/3",
+        "7/2",
+        "11/2"
+      ],
+      "patches": 145,
+      "squared_caps": {
+        "-1/2": "74933/160277",
+        "0": "3613/8125",
+        "1/3": "124693/300277"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "internal",
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          88,
+          [
+            "determinant"
+          ]
+        ],
+        [
+          352,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 54,
+      "M": 27,
+      "coefficients_sha256": "ce1f203127277fb91f48afbab83966c560c1bad56fc6902ab04ff5161ecd3185",
+      "d": 216,
+      "degree": 15,
+      "id": 69,
+      "lossless_internal": true,
+      "max_depth": 16,
+      "nodes": [
+        "13"
+      ],
+      "patches": 100,
+      "squared_caps": {
+        "-1/2": "1/64",
+        "0": "1/64",
+        "1/3": "1/64"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          216,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 96,
+      "M": 12,
+      "coefficients_sha256": "f0c49121d970db8a33b1dd85565246ddeb36d28806da03916c890ae49fdce19f",
+      "d": 96,
+      "degree": 30,
+      "id": 70,
+      "lossless_internal": false,
+      "max_depth": 11,
+      "nodes": [
+        "0",
+        "1/2",
+        "11/2"
+      ],
+      "patches": 92,
+      "squared_caps": {
+        "-1/2": "3662297/8111168",
+        "0": "994193/2600000",
+        "1/3": "2380253/6881792"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          96,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 288,
+      "M": 9,
+      "coefficients_sha256": "50cf4c47a9b1f980aa8ec98aeb11b6830876030af319b9fce7c1d72f3ee4e100",
+      "d": 288,
+      "degree": 35,
+      "id": 71,
+      "lossless_internal": false,
+      "max_depth": 11,
+      "nodes": [
+        "1/3",
+        "7/3",
+        "13/3"
+      ],
+      "patches": 141,
+      "squared_caps": {
+        "-1/2": "2957/10733",
+        "0": "613/2197",
+        "1/3": "37837/133453"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          72,
+          [
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          288,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 104,
+      "M": 13,
+      "coefficients_sha256": "6a6507021a3b3ab4702bb080b969e6d81d76b1b16ed22e086e18e1135fe92517",
+      "d": 416,
+      "degree": 20,
+      "id": 72,
+      "lossless_internal": true,
+      "max_depth": 14,
+      "nodes": [
+        "0",
+        "13/2"
+      ],
+      "patches": 86,
+      "squared_caps": {
+        "-1/2": "23497/156073",
+        "0": "32317/371293",
+        "1/3": "256241/2805329"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "internal",
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          104,
+          [
+            "determinant"
+          ]
+        ],
+        [
+          416,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 192,
+      "M": 24,
+      "coefficients_sha256": "e14508ea7097ae156b007d84edf84a5b0614b6d69eca294bfcc67c34569d4ed1",
+      "d": 192,
+      "degree": 25,
+      "id": 73,
+      "lossless_internal": true,
+      "max_depth": 15,
+      "nodes": [
+        "13/3",
+        "11"
+      ],
+      "patches": 132,
+      "squared_caps": {
+        "-1/2": "109973/355637",
+        "0": "533/3125",
+        "1/3": "354533/2689637"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          192,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 44,
+      "M": 11,
+      "coefficients_sha256": "14b8d9240d4747d4c3c74c5a9879500ed6c5b2495cb6eb417504bd41d1573562",
+      "d": 88,
+      "degree": 40,
+      "id": 74,
+      "lossless_internal": false,
+      "max_depth": 10,
+      "nodes": [
+        "0",
+        "1/2",
+        "5/2",
+        "11/2"
+      ],
+      "patches": 108,
+      "squared_caps": {
+        "-1/2": "4157/14813",
+        "0": "7569/40000",
+        "1/3": "1252161/5053504"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          88,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 44,
+      "M": 11,
+      "coefficients_sha256": "ae1f8d8cde7177791b5d664bc02d94c0b1bc79c3c8c7c8489133c54464c9e445",
+      "d": 88,
+      "degree": 15,
+      "id": 75,
+      "lossless_internal": false,
+      "max_depth": 10,
+      "nodes": [
+        "5"
+      ],
+      "patches": 66,
+      "squared_caps": {
+        "-1/2": "8649/163216",
+        "0": "81/2704",
+        "1/3": "441/35344"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          88,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 480,
+      "M": 30,
+      "coefficients_sha256": "9cc9e119d36fde198a1139172bf4ba5b862247ca9f39939b9b0843a555661426",
+      "d": 960,
+      "degree": 30,
+      "id": 76,
+      "lossless_internal": true,
+      "max_depth": 18,
+      "nodes": [
+        "0",
+        "7",
+        "13"
+      ],
+      "patches": 160,
+      "squared_caps": {
+        "-1/2": "74797029/2081595856",
+        "0": "73/2197",
+        "1/3": "11969/276641"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "internal",
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          240,
+          [
+            "determinant"
+          ]
+        ],
+        [
+          960,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 128,
+      "M": 8,
+      "coefficients_sha256": "5416dcfdd7080c7a0c06669acce9d1c2264ad27a8534ec730fe7582b10c23f1c",
+      "d": 256,
+      "degree": 35,
+      "id": 77,
+      "lossless_internal": true,
+      "max_depth": 11,
+      "nodes": [
+        "1/2",
+        "7/3",
+        "13/3"
+      ],
+      "patches": 130,
+      "squared_caps": {
+        "-1/2": "361/8464",
+        "0": "1/64",
+        "1/3": "1/64"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "internal",
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          64,
+          [
+            "determinant"
+          ]
+        ],
+        [
+          256,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 48,
+      "M": 3,
+      "coefficients_sha256": "a682e319dc87b8fcb57750af2301398f488c5f7b648b396617de56b88d94da79",
+      "d": 96,
+      "degree": 20,
+      "id": 78,
+      "lossless_internal": false,
+      "max_depth": 6,
+      "nodes": [
+        "0",
+        "5/3"
+      ],
+      "patches": 42,
+      "squared_caps": {
+        "-1/2": "594441/2096704",
+        "0": "7569/40000",
+        "1/3": "615077/4016933"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "internal",
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          24,
+          [
+            "determinant"
+          ]
+        ],
+        [
+          96,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 44,
+      "M": 22,
+      "coefficients_sha256": "364f2ba4840b0ea5c109ce10ae71ce31c6e8fce251c2edff768d1a430fff9339",
+      "d": 176,
+      "degree": 25,
+      "id": 79,
+      "lossless_internal": false,
+      "max_depth": 15,
+      "nodes": [
+        "1/2",
+        "11"
+      ],
+      "patches": 116,
+      "squared_caps": {
+        "-1/2": "57269/163136",
+        "0": "14161/40000",
+        "1/3": "64037/181568"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          176,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 40,
+      "M": 5,
+      "coefficients_sha256": "035dfd5de70b5dce4f89a7db4e879f8b3d5eb51d6eafe4ecea005338bc5f8f1d",
+      "d": 40,
+      "degree": 40,
+      "id": 80,
+      "lossless_internal": true,
+      "max_depth": 5,
+      "nodes": [
+        "0",
+        "1",
+        "5/3",
+        "7/3"
+      ],
+      "patches": 53,
+      "squared_caps": {
+        "-1/2": "44749/135981",
+        "0": "52817/162500",
+        "1/3": "172157/452948"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          40,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 16,
+      "M": 8,
+      "coefficients_sha256": "8c05747c9b0cd46fc72fa76747b4dc61e507e33ae1751bfdf3787e46a6659b91",
+      "d": 64,
+      "degree": 15,
+      "id": 81,
+      "lossless_internal": true,
+      "max_depth": 9,
+      "nodes": [
+        "7/2"
+      ],
+      "patches": 55,
+      "squared_caps": {
+        "-1/2": "1/64",
+        "0": "1/64",
+        "1/3": "1/64"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          64,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 120,
+      "M": 15,
+      "coefficients_sha256": "c0de091fc5fc26f673fbb6b58fbb157356b4d1c3ad47baf7dbd964d54c5881b6",
+      "d": 120,
+      "degree": 30,
+      "id": 82,
+      "lossless_internal": false,
+      "max_depth": 12,
+      "nodes": [
+        "0",
+        "1/3",
+        "13/2"
+      ],
+      "patches": 101,
+      "squared_caps": {
+        "-1/2": "36873/123812",
+        "0": "131769/456976",
+        "1/3": "2792241/9560464"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          120,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 208,
+      "M": 13,
+      "coefficients_sha256": "b5e4cf67f3017430f27fd9bf653d42ae5ff9874e1dd0910d6fccb43b9f975e9c",
+      "d": 416,
+      "degree": 35,
+      "id": 83,
+      "lossless_internal": false,
+      "max_depth": 12,
+      "nodes": [
+        "1",
+        "13/3",
+        "11/2"
+      ],
+      "patches": 109,
+      "squared_caps": {
+        "-1/2": "85237/192853",
+        "0": "289/625",
+        "1/3": "117877/252853"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          104,
+          [
+            "determinant"
+          ]
+        ],
+        [
+          416,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 160,
+      "M": 5,
+      "coefficients_sha256": "d93d77f04b45662250c1afc141848ef7ab79bc72aa88887fe107ba68a108789c",
+      "d": 160,
+      "degree": 20,
+      "id": 84,
+      "lossless_internal": true,
+      "max_depth": 8,
+      "nodes": [
+        "0",
+        "7/3"
+      ],
+      "patches": 54,
+      "squared_caps": {
+        "-1/2": "55469/318701",
+        "0": "5329/28561",
+        "1/3": "937/4969"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          40,
+          [
+            "determinant",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          160,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 160,
+      "M": 5,
+      "coefficients_sha256": "ab084f64dd03586c0bfdb7ec4fd0ee131ae8fd9a06085fd29fbb8f2eaacf9b63",
+      "d": 160,
+      "degree": 25,
+      "id": 85,
+      "lossless_internal": true,
+      "max_depth": 7,
+      "nodes": [
+        "1",
+        "5/3"
+      ],
+      "patches": 48,
+      "squared_caps": {
+        "-1/2": "72361/310249",
+        "0": "5329/28561",
+        "1/3": "170569/978121"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          40,
+          [
+            "determinant",
+            "load -1/2",
+            "load 0"
+          ]
+        ],
+        [
+          160,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 120,
+      "M": 15,
+      "coefficients_sha256": "fa4c5914020dd4e71cb87a24740c3ad8059f13af67109d17fd396b0a3b184e43",
+      "d": 120,
+      "degree": 40,
+      "id": 86,
+      "lossless_internal": false,
+      "max_depth": 11,
+      "nodes": [
+        "0",
+        "11/3",
+        "13/3",
+        "5"
+      ],
+      "patches": 121,
+      "squared_caps": {
+        "-1/2": "5041/9604",
+        "0": "131769/456976",
+        "1/3": "2792241/9560464"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          120,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 6,
+      "M": 3,
+      "coefficients_sha256": "4ed3a1ca8dede17dddfb89a5d5c57bd4357706cb684272d0e73d2fd4c350ea81",
+      "d": 24,
+      "degree": 15,
+      "id": 87,
+      "lossless_internal": false,
+      "max_depth": 2,
+      "nodes": [
+        "1"
+      ],
+      "patches": 13,
+      "squared_caps": {
+        "-1/2": "3477933/15237952",
+        "0": "53397/200000",
+        "1/3": "7668693/26053952"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          24,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 36,
+      "M": 9,
+      "coefficients_sha256": "a651f5c28a1d551eb99752118221fa25a0882d9302fe8f844f711390a52768db",
+      "d": 72,
+      "degree": 30,
+      "id": 88,
+      "lossless_internal": true,
+      "max_depth": 9,
+      "nodes": [
+        "0",
+        "7/3",
+        "13/3"
+      ],
+      "patches": 79,
+      "squared_caps": {
+        "-1/2": "1649/2756",
+        "0": "221/500",
+        "1/3": "577/1828"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "external",
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          72,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 56,
+      "M": 7,
+      "coefficients_sha256": "f09e582d514622e00c2df3dd585cf663cfcc0df507caa0692bab1dfdf55630d9",
+      "d": 56,
+      "degree": 35,
+      "id": 89,
+      "lossless_internal": true,
+      "max_depth": 8,
+      "nodes": [
+        "1/2",
+        "5/2",
+        "11/3"
+      ],
+      "patches": 95,
+      "squared_caps": {
+        "-1/2": "2889873/18834832",
+        "0": "65529/456976",
+        "1/3": "9437/44573"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          56,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 18,
+      "M": 9,
+      "coefficients_sha256": "9017990c1e4c4df515b3677b4b6581077e335cfd42def2a204af3ac1f1d576e5",
+      "d": 72,
+      "degree": 20,
+      "id": 90,
+      "lossless_internal": false,
+      "max_depth": 7,
+      "nodes": [
+        "0",
+        "1/3"
+      ],
+      "patches": 35,
+      "squared_caps": {
+        "-1/2": "7569/22201",
+        "0": "45113/104000",
+        "1/3": "96233/177152"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "external",
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          72,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 112,
+      "M": 14,
+      "coefficients_sha256": "cfe70870cc2ad74fa05988b1c1f1b3184f237b9a7394f1e898a1aebee4f40302",
+      "d": 112,
+      "degree": 25,
+      "id": 91,
+      "lossless_internal": false,
+      "max_depth": 12,
+      "nodes": [
+        "7/3",
+        "13/2"
+      ],
+      "patches": 104,
+      "squared_caps": {
+        "-1/2": "4864329/12000676",
+        "0": "56961/162500",
+        "1/3": "7288209/22708676"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          112,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 256,
+      "M": 16,
+      "coefficients_sha256": "29fca73cdc6bfd3b9b7faa1102a041b0d2e83dac63ec169d05dc76c9cae46763",
+      "d": 512,
+      "degree": 40,
+      "id": 92,
+      "lossless_internal": true,
+      "max_depth": 13,
+      "nodes": [
+        "0",
+        "1/2",
+        "13/3",
+        "7"
+      ],
+      "patches": 157,
+      "squared_caps": {
+        "-1/2": "5441/15489",
+        "0": "1849/5625",
+        "1/3": "1321/4329"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "internal",
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          128,
+          [
+            "determinant"
+          ]
+        ],
+        [
+          512,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 28,
+      "M": 14,
+      "coefficients_sha256": "33c99218f2e11867c7dce7c47c720a49cb198e45aaad5a86a86e96a0d28af0d5",
+      "d": 112,
+      "degree": 15,
+      "id": 93,
+      "lossless_internal": true,
+      "max_depth": 12,
+      "nodes": [
+        "13/2"
+      ],
+      "patches": 75,
+      "squared_caps": {
+        "-1/2": "1/64",
+        "0": "1/64",
+        "1/3": "1/64"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          112,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 128,
+      "M": 8,
+      "coefficients_sha256": "dc2f429d76a42f3692ebfefdba1f2889f7195be0baeb16a2522b767fdb925f01",
+      "d": 256,
+      "degree": 30,
+      "id": 94,
+      "lossless_internal": false,
+      "max_depth": 10,
+      "nodes": [
+        "0",
+        "1/2",
+        "11/3"
+      ],
+      "patches": 96,
+      "squared_caps": {
+        "-1/2": "16661/232949",
+        "0": "2929/28561",
+        "1/3": "17093/128837"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "internal",
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          64,
+          [
+            "determinant"
+          ]
+        ],
+        [
+          256,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 112,
+      "M": 14,
+      "coefficients_sha256": "232d87f00753bf9686db10108d29e94a8f480eddca51d1504aed4dfda425d161",
+      "d": 112,
+      "degree": 35,
+      "id": 95,
+      "lossless_internal": false,
+      "max_depth": 11,
+      "nodes": [
+        "1",
+        "7/2",
+        "13/2"
+      ],
+      "patches": 102,
+      "squared_caps": {
+        "-1/2": "3893/10517",
+        "0": "1157/3125",
+        "1/3": "24677/63653"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          112,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 44,
+      "M": 11,
+      "coefficients_sha256": "b700fb288aae9aadbdb3a589f6202b16a431119b9f99e477dbd1e4b3fbf17b09",
+      "d": 88,
+      "degree": 20,
+      "id": 96,
+      "lossless_internal": true,
+      "max_depth": 11,
+      "nodes": [
+        "0",
+        "11/2"
+      ],
+      "patches": 68,
+      "squared_caps": {
+        "-1/2": "46237/82228",
+        "0": "7253/12500",
+        "1/3": "11813/18932"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "external",
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          88,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 192,
+      "M": 12,
+      "coefficients_sha256": "8868c99b502a1a0abb5ca74a19f2d87270c6dc13b4d26d47b66fc2750149033c",
+      "d": 384,
+      "degree": 25,
+      "id": 97,
+      "lossless_internal": true,
+      "max_depth": 12,
+      "nodes": [
+        "7/3",
+        "11/2"
+      ],
+      "patches": 114,
+      "squared_caps": {
+        "-1/2": "2322037/26828533",
+        "0": "26077/371293",
+        "1/3": "241393/3924337"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "internal",
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          96,
+          [
+            "determinant"
+          ]
+        ],
+        [
+          384,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 448,
+      "M": 28,
+      "coefficients_sha256": "3466526aa65e91c045356396959e36ffe95d15106b0fc0dacdc51df211ccfc69",
+      "d": 896,
+      "degree": 40,
+      "id": 98,
+      "lossless_internal": false,
+      "max_depth": 17,
+      "nodes": [
+        "0",
+        "5/2",
+        "11/2",
+        "13"
+      ],
+      "patches": 201,
+      "squared_caps": {
+        "-1/2": "2601/7744",
+        "0": "186397/520000",
+        "1/3": "890849/2409536"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "internal",
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          224,
+          [
+            "determinant"
+          ]
+        ],
+        [
+          896,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 46,
+      "M": 23,
+      "coefficients_sha256": "ff793fd6ff0fcda96296bdc30b5fef6e0b4acbf07ddf7672625a51216e4e6f71",
+      "d": 184,
+      "degree": 15,
+      "id": 99,
+      "lossless_internal": false,
+      "max_depth": 15,
+      "nodes": [
+        "11"
+      ],
+      "patches": 93,
+      "squared_caps": {
+        "-1/2": "65/37008",
+        "0": "113/9360",
+        "1/3": "5/144"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          184,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 120,
+      "M": 15,
+      "coefficients_sha256": "80a604c95bd98c1c77c5912c4d94685c3545c8b5ce7eaf1a80905528ac91a734",
+      "d": 120,
+      "degree": 30,
+      "id": 100,
+      "lossless_internal": true,
+      "max_depth": 11,
+      "nodes": [
+        "0",
+        "5",
+        "11/2"
+      ],
+      "patches": 85,
+      "squared_caps": {
+        "-1/2": "11449/17956",
+        "0": "1681/2500",
+        "1/3": "2401/3364"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          120,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 76,
+      "M": 19,
+      "coefficients_sha256": "5c27cfb89bd04f436b5a6711e0b61e36c5cf7312c612960f98a3d8fc84327b12",
+      "d": 152,
+      "degree": 35,
+      "id": 101,
+      "lossless_internal": true,
+      "max_depth": 12,
+      "nodes": [
+        "13/3",
+        "11/2",
+        "7"
+      ],
+      "patches": 135,
+      "squared_caps": {
+        "-1/2": "32301/79924",
+        "0": "91541/200000",
+        "1/3": "25717/49288"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          152,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 44,
+      "M": 11,
+      "coefficients_sha256": "2c8268a83fb6ef1d660fa0318b331b1ee0583bcee3d8eaaf56771d0b6e59f240",
+      "d": 88,
+      "degree": 20,
+      "id": 102,
+      "lossless_internal": false,
+      "max_depth": 11,
+      "nodes": [
+        "0",
+        "11/2"
+      ],
+      "patches": 68,
+      "squared_caps": {
+        "-1/2": "205573/381037",
+        "0": "361/625",
+        "1/3": "5081/8609"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          88,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 28,
+      "M": 7,
+      "coefficients_sha256": "a820b04349b5a40feef9791b45f3c02c2fc80d3023c17d1e0f38cdf0a7377b80",
+      "d": 56,
+      "degree": 25,
+      "id": 103,
+      "lossless_internal": false,
+      "max_depth": 8,
+      "nodes": [
+        "5/3",
+        "7/2"
+      ],
+      "patches": 72,
+      "squared_caps": {
+        "-1/2": "59517/163333",
+        "0": "9/25",
+        "1/3": "170757/484333"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          56,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 56,
+      "M": 14,
+      "coefficients_sha256": "36f458e04db16f1ad73bd6a289048e5b5c7ec96a3bee40967fcd36f0de55be1b",
+      "d": 112,
+      "degree": 40,
+      "id": 104,
+      "lossless_internal": true,
+      "max_depth": 11,
+      "nodes": [
+        "0",
+        "1/2",
+        "7/2",
+        "13/2"
+      ],
+      "patches": 116,
+      "squared_caps": {
+        "-1/2": "1649/2756",
+        "0": "221/500",
+        "1/3": "577/1828"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "external",
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          112,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 6,
+      "M": 3,
+      "coefficients_sha256": "d4dec468445c282f1b2cb9b2081491b00a2713c598dd66c450e731b59328cf48",
+      "d": 24,
+      "degree": 15,
+      "id": 105,
+      "lossless_internal": true,
+      "max_depth": 1,
+      "nodes": [
+        "1"
+      ],
+      "patches": 12,
+      "squared_caps": {
+        "-1/2": "1/64",
+        "0": "1/64",
+        "1/3": "1/64"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          24,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 72,
+      "M": 9,
+      "coefficients_sha256": "39478c64654f79dd3bd7b20a745785132463cb14532c3e575e1078f358b91d47",
+      "d": 72,
+      "degree": 30,
+      "id": 106,
+      "lossless_internal": false,
+      "max_depth": 9,
+      "nodes": [
+        "0",
+        "5/2",
+        "13/3"
+      ],
+      "patches": 84,
+      "squared_caps": {
+        "-1/2": "756377/1887713",
+        "0": "14057/40625",
+        "1/3": "216173/685397"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          72,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 272,
+      "M": 17,
+      "coefficients_sha256": "4094602e22d956bb9a594cedb1ff170435a4f5b2056588912cdaa48372b9e661",
+      "d": 544,
+      "degree": 35,
+      "id": 107,
+      "lossless_internal": false,
+      "max_depth": 14,
+      "nodes": [
+        "5/3",
+        "11/2",
+        "13/2"
+      ],
+      "patches": 163,
+      "squared_caps": {
+        "-1/2": "6581241/205412624",
+        "0": "22181/450000",
+        "1/3": "8989/102096"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "internal",
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          136,
+          [
+            "determinant"
+          ]
+        ],
+        [
+          544,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 48,
+      "M": 6,
+      "coefficients_sha256": "c04eeb49cbc2486d70e9af354096037070a9ce4d198a487c85986d1389534a1b",
+      "d": 48,
+      "degree": 20,
+      "id": 108,
+      "lossless_internal": true,
+      "max_depth": 4,
+      "nodes": [
+        "0",
+        "1/2"
+      ],
+      "patches": 30,
+      "squared_caps": {
+        "-1/2": "454813/2871997",
+        "0": "121/625",
+        "1/3": "848173/4101997"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          48,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 108,
+      "M": 27,
+      "coefficients_sha256": "8e3dbe6c2b3372d8c3c12598b69947e4ec95fe1ed548f4ea21c6e2a8d0181bda",
+      "d": 216,
+      "degree": 25,
+      "id": 109,
+      "lossless_internal": true,
+      "max_depth": 16,
+      "nodes": [
+        "11/3",
+        "13"
+      ],
+      "patches": 133,
+      "squared_caps": {
+        "-1/2": "178117/356173",
+        "0": "4597/8125",
+        "1/3": "93433/155137"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          216,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 92,
+      "M": 23,
+      "coefficients_sha256": "c4d56fd87199b29decee796173f52fb81d5626399378e8cc1d7e7d20b0ed818f",
+      "d": 184,
+      "degree": 40,
+      "id": 110,
+      "lossless_internal": false,
+      "max_depth": 14,
+      "nodes": [
+        "0",
+        "1/3",
+        "7/3",
+        "11"
+      ],
+      "patches": 138,
+      "squared_caps": {
+        "-1/2": "7921/11449",
+        "0": "361/625",
+        "1/3": "2401/4489"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          184,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 6,
+      "M": 3,
+      "coefficients_sha256": "65fd31c9b5f087e19cf521348f6862a295c7e9a5aee24807a5c721fb772460e4",
+      "d": 24,
+      "degree": 15,
+      "id": 111,
+      "lossless_internal": false,
+      "max_depth": 3,
+      "nodes": [
+        "1/2"
+      ],
+      "patches": 24,
+      "squared_caps": {
+        "-1/2": "72553/425232",
+        "0": "10657/90000",
+        "1/3": "113/1332"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          24,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 96,
+      "M": 24,
+      "coefficients_sha256": "657f15a3aff6a73fa828ffcbb3084a97459f8724930c83ceef44b95a6134ea38",
+      "d": 192,
+      "degree": 30,
+      "id": 112,
+      "lossless_internal": true,
+      "max_depth": 16,
+      "nodes": [
+        "0",
+        "1/3",
+        "11"
+      ],
+      "patches": 123,
+      "squared_caps": {
+        "-1/2": "461709/1225396",
+        "0": "4581/12500",
+        "1/3": "890849/2409536"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          192,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 112,
+      "M": 14,
+      "coefficients_sha256": "8634579caed91fe5e7f3dea99214876d3be9491f29dcb2f000c00a91396fd121",
+      "d": 112,
+      "degree": 35,
+      "id": 113,
+      "lossless_internal": true,
+      "max_depth": 12,
+      "nodes": [
+        "1",
+        "7/2",
+        "13/2"
+      ],
+      "patches": 103,
+      "squared_caps": {
+        "-1/2": "178117/356173",
+        "0": "4597/8125",
+        "1/3": "93433/155137"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          112,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 52,
+      "M": 13,
+      "coefficients_sha256": "045eed16e7944f42d88c5bde9e99265311855ae2c156d82e6da5a7614209f4b4",
+      "d": 104,
+      "degree": 20,
+      "id": 114,
+      "lossless_internal": false,
+      "max_depth": 12,
+      "nodes": [
+        "0",
+        "13/2"
+      ],
+      "patches": 74,
+      "squared_caps": {
+        "-1/2": "312577/2218113",
+        "0": "35513/365625",
+        "1/3": "10337/154593"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          104,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 272,
+      "M": 17,
+      "coefficients_sha256": "d40ef0363733079f573219399d3b9d784e4fd4e00f83b60f21458e7dc0b68007",
+      "d": 544,
+      "degree": 25,
+      "id": 115,
+      "lossless_internal": false,
+      "max_depth": 17,
+      "nodes": [
+        "11/2",
+        "13/2"
+      ],
+      "patches": 139,
+      "squared_caps": {
+        "-1/2": "558737/1897073",
+        "0": "93517/371293",
+        "1/3": "14355189/61474256"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "internal",
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          136,
+          [
+            "determinant"
+          ]
+        ],
+        [
+          544,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 176,
+      "M": 11,
+      "coefficients_sha256": "2b4eb28a15c7a8cf559098c277202e27586d91c898dcfea51ee3643f9ed51926",
+      "d": 352,
+      "degree": 40,
+      "id": 116,
+      "lossless_internal": true,
+      "max_depth": 12,
+      "nodes": [
+        "0",
+        "5/2",
+        "11/3",
+        "13/3"
+      ],
+      "patches": 145,
+      "squared_caps": {
+        "-1/2": "284857/945433",
+        "0": "14177/40625",
+        "1/3": "524897/1246433"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "internal",
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          88,
+          [
+            "determinant"
+          ]
+        ],
+        [
+          352,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 6,
+      "M": 3,
+      "coefficients_sha256": "9fd7d8aa572c89f26ab8aabdad29285a02bdb936efe4eeb80f0a3873e9ec1738",
+      "d": 24,
+      "degree": 15,
+      "id": 117,
+      "lossless_internal": true,
+      "max_depth": 2,
+      "nodes": [
+        "1"
+      ],
+      "patches": 13,
+      "squared_caps": {
+        "-1/2": "1/64",
+        "0": "1/64",
+        "1/3": "1/64"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          24,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 272,
+      "M": 17,
+      "coefficients_sha256": "4186543a576e62d5cee30878b83c751ee0e2c78fb4de612bfc71e0d673353238",
+      "d": 544,
+      "degree": 30,
+      "id": 118,
+      "lossless_internal": false,
+      "max_depth": 14,
+      "nodes": [
+        "0",
+        "5",
+        "7"
+      ],
+      "patches": 133,
+      "squared_caps": {
+        "-1/2": "1849/3481",
+        "0": "289/625",
+        "1/3": "16129/36481"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          136,
+          [
+            "determinant"
+          ]
+        ],
+        [
+          544,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 352,
+      "M": 11,
+      "coefficients_sha256": "67696df8ebc07056a3046f35cea1d12678aa4975bd9d7fb05f2f1cf79fa40efb",
+      "d": 352,
+      "degree": 35,
+      "id": 119,
+      "lossless_internal": false,
+      "max_depth": 14,
+      "nodes": [
+        "1",
+        "5/3",
+        "11/2"
+      ],
+      "patches": 117,
+      "squared_caps": {
+        "-1/2": "37573/114469",
+        "0": "8689/28561",
+        "1/3": "62189/218573"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          88,
+          [
+            "determinant",
+            "load -1/2",
+            "load 0"
+          ]
+        ],
+        [
+          352,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 320,
+      "M": 10,
+      "coefficients_sha256": "3bc07fd3c62c4c5ee51d2268f23576767e6bfa511ad0fd590529bd2f879ba017",
+      "d": 320,
+      "degree": 20,
+      "id": 120,
+      "lossless_internal": true,
+      "max_depth": 13,
+      "nodes": [
+        "0",
+        "5"
+      ],
+      "patches": 79,
+      "squared_caps": {
+        "-1/2": "310249/978121",
+        "0": "9409/28561",
+        "1/3": "170569/491401"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          80,
+          [
+            "determinant",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          320,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 52,
+      "M": 26,
+      "coefficients_sha256": "0b004af35c82691d74dc8bd3fb02bc68a703f2ed2e453bc8a8999ad444119013",
+      "d": 208,
+      "degree": 25,
+      "id": 121,
+      "lossless_internal": true,
+      "max_depth": 15,
+      "nodes": [
+        "7",
+        "11"
+      ],
+      "patches": 128,
+      "squared_caps": {
+        "-1/2": "19157/115133",
+        "0": "1037/3125",
+        "1/3": "3721/7969"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "external",
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          208,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 448,
+      "M": 28,
+      "coefficients_sha256": "c3b10e59e6db4793ae1a6e3e2888fa4bbd800b305ee96d66099500c78cedffaf",
+      "d": 896,
+      "degree": 40,
+      "id": 122,
+      "lossless_internal": false,
+      "max_depth": 17,
+      "nodes": [
+        "0",
+        "7/2",
+        "11/2",
+        "13"
+      ],
+      "patches": 200,
+      "squared_caps": {
+        "-1/2": "1189/2836",
+        "0": "221/500",
+        "1/3": "461/884"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "internal",
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          224,
+          [
+            "determinant"
+          ]
+        ],
+        [
+          896,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 10,
+      "M": 5,
+      "coefficients_sha256": "670aa89689ac75463436d0dd83c413162633bc4b73b662a4e44a04e6d1a36784",
+      "d": 40,
+      "degree": 15,
+      "id": 123,
+      "lossless_internal": false,
+      "max_depth": 6,
+      "nodes": [
+        "7/3"
+      ],
+      "patches": 42,
+      "squared_caps": {
+        "-1/2": "98041/2681104",
+        "0": "361/10000",
+        "1/3": "23729/653456"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          40,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 200,
+      "M": 25,
+      "coefficients_sha256": "5f17132430426ca333b63322704c440ccb67d0fc59cdcd3d331b313f404dbd17",
+      "d": 200,
+      "degree": 30,
+      "id": 124,
+      "lossless_internal": true,
+      "max_depth": 15,
+      "nodes": [
+        "0",
+        "13/2",
+        "11"
+      ],
+      "patches": 129,
+      "squared_caps": {
+        "-1/2": "15857/35648",
+        "0": "3293/8000",
+        "1/3": "12961/34624"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          200,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 168,
+      "M": 21,
+      "coefficients_sha256": "a33fd0972467364906af61590532131cf5c1ce91535d57d74ad6915e726e5bed",
+      "d": 168,
+      "degree": 35,
+      "id": 125,
+      "lossless_internal": true,
+      "max_depth": 11,
+      "nodes": [
+        "7/3",
+        "5/2",
+        "11/2"
+      ],
+      "patches": 114,
+      "squared_caps": {
+        "-1/2": "153589/1198741",
+        "0": "569/3125",
+        "1/3": "323669/1430741"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          168,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 56,
+      "M": 14,
+      "coefficients_sha256": "bf018815214f826f0c57c5e3293a14fc3161355956f79132302e036e38f790f1",
+      "d": 112,
+      "degree": 20,
+      "id": 126,
+      "lossless_internal": false,
+      "max_depth": 14,
+      "nodes": [
+        "0",
+        "7"
+      ],
+      "patches": 77,
+      "squared_caps": {
+        "-1/2": "143641/1567504",
+        "0": "17/125",
+        "1/3": "12077/77453"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          112,
+          []
+        ]
+      ]
+    },
+    {
+      "K": 112,
+      "M": 7,
+      "coefficients_sha256": "ea1a5c3e018d2652b1774c542799d1d7d1c17ae13df2cb136afde5829e409611",
+      "d": 224,
+      "degree": 25,
+      "id": 127,
+      "lossless_internal": false,
+      "max_depth": 10,
+      "nodes": [
+        "1/3",
+        "7/2"
+      ],
+      "patches": 96,
+      "squared_caps": {
+        "-1/2": "4203589/42993616",
+        "0": "12469/130000",
+        "1/3": "649741/7276624"
+      },
+      "trials": [
+        [
+          0,
+          [
+            "internal",
+            "determinant",
+            "load -1/2",
+            "load 0",
+            "load 1/3"
+          ]
+        ],
+        [
+          56,
+          [
+            "determinant"
+          ]
+        ],
+        [
+          224,
+          []
+        ]
+      ]
+    }
+  ],
+  "summary": {
+    "cases": 128,
+    "internal": 64,
+    "max_depth": 18,
+    "maximum_degree": 40,
+    "patches": 12395,
+    "zero_damping_rejections": 128
+  }
+}

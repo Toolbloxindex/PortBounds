@@ -1,0 +1,19 @@
+{
+  "run": "port-many",
+  "created_utc": "2026-12-21T04:42:15+00:00",
+  "stage": "pilot",
+  "parent_run": "",
+  "question": "Do simultaneous load masks on a passive reciprocal network with one terminated port reduce exactly to sample-by-sample feasibility, and can one attain a uniform rational degree bound?",
+  "user_and_decision": "Determine whether any order of network could meet several passband return-loss limits at once. Stop searching when the sample constraints rule it out, and quantify what a passing fit would not guarantee.",
+  "closest_work_and_urls": "FieldFit in the same project treats one real load via a fixed renormalization. Relevant classical Schur interpolation, passive macromodels and matrix-ball transformations include https://www.ms.uky.edu/~larry/paper.dir/frac.pdf, https://doi.org/10.1109/TCPMT.2024.3407526 and the prior art survey in FieldFit/ENGINEERING.md. Literature review and independent challenge will follow.",
+  "novel_difference": "Use one rational cardinal family with explicit poles and a derivative cancellation in all free entries. Control the lossless internal entry separately. Multiply both external sides by one scalar rational peak. All fixed scalar terminations then scale in magnitude together. Target at most 5N common denominator degree for N signed nodes including infinity and calibration failure examples. I developed the algebra before locking this check. This tests that design, not an unseen empirical confirmation.",
+  "data_version_access_and_rights": "Symbolic proof and generated rational cases. No outside records needed. Cross-check independently generated cases with exact arithmetic, avoiding reliance on proprietary tools.",
+  "ground_truth_and_limitations": "A completed proof and constructive examples under declared assumptions. The result concerns existence, not an estimate of actual hardware behavior or practical low order. Independent rational tests are falsifiers, not substitutes for a proof.",
+  "independent_unit_and_split": "Separate work by a reviewer on a fully specified lossless example at DC, plus and minus i, infinity with two tight caps. My checker will test different rational cases, including varied node spacings and complex data. These are demonstrations only.",
+  "baselines_and_budget": "Fixed-load proof, naive port interpolation, no attenuation and a moving-cap counterexample. Compare the rational family to the sample data at every node. Include a high-Q warning when damping is large.",
+  "primary_metric_and_minimum_effect": "Require complete proof, an independent rational check over the entire frequency axis and no failure on 128 additional generated rational profiles. Include an explicit case where a core violates passivity or a load and the constructed network meets both. Include an invalid generalization.",
+  "stop_condition": "Stop or restrict the theorem at any unrepairable interpolation, regularity, rationality, degree or simultaneous-load counterexample. Avoid any first-in-literature claim without a separate review.",
+  "negative_control": "Check the cusp obstruction for varying caps, complex conjugation and infinity, and the active |X22|=1 endpoint. Compare to a sample-only check on deliberately failing between-sample examples.",
+  "cost_ceiling_and_time_limit": "One CPU worker for our generated arithmetic and one independent reviewer. Zero CU. Target first results before 06:30 UTC.",
+  "command": "cd ../PortBounds && python -B -S ManyLoads/check.py --check"
+}

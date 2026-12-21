@@ -1,0 +1,873 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="color-scheme" content="light">
+<title>PortBounds · How robust is a 10 dB decision?</title>
+<style>:root{color-scheme:light;--ink:#112e37;--deep:#0f3239;--muted:#49636c;--paper:#f5f5ee;--bg:#fffefa;--line:#d6dfdb;--mint:#00705c;--amber:#9e4b21;--gold:#ffba81;--mono:"Cascadia Mono",Consolas,ui-monospace,monospace}
+*{box-sizing:border-box}html{scroll-padding-top:18px}body,h1,h2,h3,p,pre,fieldset,legend{margin:0;padding:0}
+[hidden]{display:none!important}
+body{background:var(--paper);color:var(--ink);font:16px/1.53 "Segoe UI Variable","Segoe UI",Inter,Arial,sans-serif;letter-spacing:-.006em;font-variant-numeric:tabular-nums}
+button,input,summary{font:inherit;color:inherit}button,summary,input[type=range]{cursor:pointer}
+a{color:var(--mint);text-underline-offset:.2em}
+button{border:none;background:none;border-radius:8px;line-height:1.26;padding:9px 14px;font-weight:600}
+:focus-visible{outline:3px solid #e48239;outline-offset:3px}
+button:disabled{opacity:.52;cursor:default}
+button:not(:disabled):hover{background:#e2eee8;color:var(--deep)}
+.wrap{margin:auto;max-width:1228px;width:calc(100% - 92px)}
+header{background:#0e343b;color:#f6faf8}
+.mast,.word,.row,.plotTitle,.sectionLine,.titleLine,.legend,.breaks,.choices,.readings,.presets,.axisLabels,footer,nav{display:flex;align-items:center;gap:14px}
+.mast{height:74px;gap:30px}
+.word{gap:10px;font-size:23px;font-weight:640;letter-spacing:-.055em}
+.edition,.verify,.eyebrow,.unit,.kicker,.plotTitle>span{font:600 12px/1.45 var(--mono);letter-spacing:.035em}
+.edition{color:#bacdcf}.edition span{padding:0 6px}
+.verify{margin-left:auto;color:#98efce;display:flex;align-items:center;gap:9px}
+.verify:before{content:"";height:8px;width:8px;border-radius:50%;background:currentColor}
+nav{padding:25px 0 0;border-bottom:1px solid #c9d6d2;gap:30px}
+nav button{padding:9px 2px 14px;font-size:15px;color:var(--muted);border-radius:0;border-bottom:3px solid transparent}
+nav button[aria-pressed=true]{border-bottom-color:var(--mint);color:var(--mint)}
+nav button:not(:disabled):hover{background:none;color:var(--mint)}
+.titleLine,.sectionLine,.plotTitle,.axisLabels,.row,footer{justify-content:space-between}
+.titleLine{margin:38px 0 28px;align-items:center}
+.kicker{text-transform:uppercase;letter-spacing:.085em;color:var(--mint)}
+h1,h2,h3{font-weight:620;letter-spacing:-.034em;line-height:1.15}
+h1{font-size:clamp(35px,3.8vw,50px);margin:9px 0 14px;letter-spacing:-.047em;text-wrap:balance}
+h2{font-size:24px}h3{font-size:18px}
+.lead{font-size:18px;line-height:1.44;max-width:830px;color:var(--muted)}
+.ghost,.choices button,.presets button{border:1px solid #c8d6d1;background:white}
+.ghost{padding:11px 16px;flex-shrink:0;font-size:14px}
+.lab{display:grid;grid-template-columns:minmax(320px, .81fr) minmax(0,1.48fr);background:var(--bg);border-radius:19px;border:1px solid #cbd9d5;overflow:hidden}
+.controls{padding:30px;min-width:0}
+fieldset{border:none;min-inline-size:0;margin-bottom:24px}
+legend,label{font-weight:640;font-size:15px}
+.choices{gap:6px;margin-top:8px;flex-wrap:wrap}
+.choices button{font-size:14px;flex:1;padding:11px 5px}
+.choices button[aria-pressed=true],.presets button[aria-pressed=true]{color:#fff;background:var(--deep);border-color:var(--deep)}
+input[type=text],output{font-family:var(--mono);font-size:15px}
+input[type=text]{min-width:0;width:54%;max-width:220px;border-radius:7px;line-height:1.3;text-align:right;padding:8px 9px;border:1px solid #bdccc6}
+input[aria-invalid=true]{border-color:#b23329}
+input[type=range]{width:100%;margin:12px 0 0;accent-color:var(--mint);display:block;height:24px}
+.axisLabels{font-size:13px;font-family:var(--mono);color:var(--muted)}
+.small,.sub,.hint,.text p,.breaks p,.source,footer{color:var(--muted)}
+.small{font-size:14px;margin-top:7px}.sub{font-size:13px;margin-top:9px;overflow-wrap:anywhere}
+.presets{gap:6px;margin-top:14px;flex-wrap:wrap}.presets button{font-size:13px;padding:7px 10px}
+.gap{margin-top:24px}
+.result{padding:18px;border-radius:12px;margin-top:25px;background:#eef0ee;border-left:4px solid #6f8584}
+.result[data-state=clear]{background:#e1f3eb;border-left-color:#008568}
+.result[data-state=short]{background:#f9e9dc;border-left-color:#c26431}
+.result[data-state=both]{background:#e9ecf7;border-left-color:#514c99}
+.result[data-state=open]{background:#fff4d8;border-left-color:#a57721}
+.result .eyebrow{text-transform:uppercase;letter-spacing:.08em;font-size:11.5px}
+.result h2{margin:8px 0;font-size:23px}
+.result p{font-size:14.5px;line-height:1.46}
+.bad,.error{color:#9e3523;font-size:14px;font-weight:600;margin-top:15px}
+.error{padding:25px;background:#f8eadd;border-radius:12px}
+.display{background:var(--deep);padding:29px 30px 26px;color:white;display:flex;flex-direction:column;justify-content:center;min-width:0}
+.plotTitle{gap:10px;flex-wrap:wrap}.plotTitle h2{font-size:21px}
+.plotTitle>span,.display .sub{color:#bed3d5}
+.display>svg{width:100%;height:auto;margin:15px 0 4px;display:block}
+.legend{gap:10px 24px;color:#d4e5e6;font-size:13px;flex-wrap:wrap;justify-content:center;margin:0 0 20px}
+.legend span{display:inline-flex;align-items:center;gap:7px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:50%}
+.legend .pass{background:#86f0cd}
+.legend .fail{background:#ffb380;border-radius:2px}
+.legend .diamond{border:1.8px solid white;transform:rotate(45deg);border-radius:0}
+.legend .ring{border:1.8px solid #a8cbd0}
+.readings{gap:12px;align-items:stretch}
+.readings>div{flex:1;border:1px solid #45656b;border-radius:10px;padding:14px 15px;min-width:0;background:#163b43}
+.readings b,.readings small{display:block}
+.readings small{font-size:13px;color:#c5dadd;line-height:1.42;overflow-wrap:anywhere}
+.readings b{font-size:clamp(21px,2.1vw,30px);letter-spacing:-.03em;line-height:1.3;margin:3px 0}
+.readings .ok b{color:#86f0cd}.readings .no b{color:#ffb380}
+.display .sub{font-size:13px;margin:12px 0 0;line-height:1.4}
+.sheet{border:1px solid #cedad4;border-radius:16px;background:var(--bg);margin-top:17px}
+.ruler{padding:26px 30px}.unit{color:var(--muted)}
+#strip svg{width:100%;display:block;height:auto;margin:16px 0}
+.breaks{gap:6%;align-items:flex-start}.breaks>div{flex:1;min-width:0}
+.breaks p{font-size:14px;max-width:480px}
+.range{font:600 clamp(13px,1.34vw,17px)/1.35 var(--mono);letter-spacing:-.02em;color:#136457;overflow-wrap:anywhere;margin:11px 0}
+.link{padding:8px 0;color:var(--mint);font-size:14px;margin-top:5px;text-align:left;text-decoration:underline;text-underline-offset:3px}
+.link:not(:disabled):hover{background:transparent}
+summary{font-size:17px;font-weight:610;padding:18px 29px}
+summary:hover{color:var(--mint)}
+.inside{padding:0 29px 24px}
+.text p{max-width:930px;margin-top:10px}
+.eq,code,.matrixText{font:14px/1.5 var(--mono)}
+.eq{overflow-wrap:anywhere}
+.matrixSheet{overflow-x:auto;border:1px solid #d5e0dc;border-radius:9px;margin:12px 0;padding:12px 14px}
+.matrixSheet h3{font-size:16px;margin-bottom:7px}
+.matrixText{font-size:13px;letter-spacing:-.02em;white-space:pre}
+.action{margin:18px 0 6px;background:#135d57;color:white;font-size:15px;padding:12px 18px}
+.source{margin:25px 0 40px;font-size:14px;max-width:980px;overflow-wrap:anywhere}
+.source a{font-weight:600}
+footer{padding:22px 0 40px;border-top:1px solid #c9d6d2;font-size:13px}
+@media(max-width:980px){
+.wrap{width:calc(100% - 46px)}.lab{grid-template-columns: minmax(299px,.87fr) minmax(0,1.34fr)}
+.display,.controls{padding:21px}.edition{display:none}.readings>div{padding:12px 11px}.titleLine{align-items:flex-start}.readings{flex-wrap:wrap}
+}
+@media(max-width:790px){.lab{grid-template-columns:1fr}.controls{padding:24px}.titleLine{flex-direction:column;align-items:flex-start;margin:28px 0 22px}.lead{font-size:16px}.sectionLine,footer{align-items:flex-start;flex-direction:column;gap:7px}.breaks{flex-direction:column;gap:20px}.range{font-size:15px}.display{padding:24px}.ruler{padding:22px 24px}.legend{gap:10px 15px}.readings b{font-size:24px}}
+@media(max-width:530px){
+.wrap{width:calc(100% - 28px)}
+.mast{height:64px;gap:9px}.word{font-size:20px;gap:6px}.verify{font-size:11px;gap:5px}.word svg{width:30px}
+nav{padding-top:12px;gap:14px;align-items:stretch}nav button{font-size:13px;flex:1}
+.kicker{font-size:11px}.display,.controls,.ruler,.inside{padding:17px}
+.inside{padding-top:0}summary{padding:17px}h1{font-size:33px}h2{font-size:21px}
+.display>svg{margin:7px 0}.plotTitle>span{font-size:11px}.legend{font-size:12px;gap:6px 13px}.readings{gap:7px}.readings b{font-size:20px}.readings small{font-size:12px}.wrap .readings>div{padding:10px}.result{padding:15px}.source{font-size:13px}.range{font-size:13px}
+}
+@media(prefers-reduced-motion:no-preference){button{transition:background .12s,border-color .12s,color .12s}}
+@media print{.sheet,.lab,.display,.result{break-inside:avoid;print-color-adjust:exact}footer,.ghost,.action{display:none}}</style>
+</head>
+<body>
+<header>
+  <div class="mast wrap">
+    <div class="word"><svg viewBox="0 0 42 38" width="38" height="36" aria-hidden="true"><circle cx="15" cy="19" r="13" fill="none" stroke="#90eed3" stroke-width="2.4"/><circle cx="27" cy="19" r="13" fill="none" stroke="#fff" stroke-width="2.4"/><path d="M3 19H39" stroke="#fff" stroke-dasharray="2 2"/><circle cx="21" cy="19" r="3" fill="#90eed3"/></svg>PortBounds</div>
+    <div class="edition">Research edition <span> / </span> 01</div>
+    <div class="verify" id="verification" role="status">Checking proofs…</div>
+  </div>
+</header>
+<div id="error" class="wrap error" hidden role="alert"></div>
+<noscript><div class="wrap error">Enable JavaScript to check the embedded evidence. The page makes no network requests.</div></noscript>
+<main class="wrap" id="app" hidden>
+  <nav aria-label="Investigation">
+    <button id="realTab" aria-pressed="true" aria-controls="real">01&nbsp; Measured decisions</button>
+    <button id="jumpTab" aria-pressed="false" aria-controls="jump">02&nbsp; Nearest-fit discontinuity</button>
+  </nav>
+
+  <section id="real" aria-labelledby="measuredTitle">
+    <div class="titleLine">
+      <div>
+        <p class="kicker">Input reflection &nbsp; / &nbsp; 50 Ω reference &nbsp; / &nbsp; Passive, reciprocal models</p>
+        <h1 id="measuredTitle">How robust is a 10 dB decision?</h1>
+        <p class="lead">Two measured through connections, three loads and one question. Can a nearby model put the reflected power on the other side of 10%?</p>
+      </div>
+      <button id="reset" class="ghost">Reset example</button>
+    </div>
+    <div class="lab">
+      <div class="controls">
+        <fieldset><legend>Measured frequency</legend>
+          <div class="choices" id="frequencies"></div>
+        </fieldset>
+        <fieldset><legend>Resistance on port 2</legend>
+          <div class="choices" id="loads">
+            <button data-load="25">25 Ω</button><button data-load="50">50 Ω</button><button data-load="100">100 Ω</button>
+          </div>
+        </fieldset>
+        <div class="row"><label for="delta">Error budget δ</label><input id="delta" type="text" inputmode="decimal" maxlength="24" autocomplete="off"></div>
+        <input aria-label="Spectral error budget" id="budget" type="range" min="0" max="0.5" step="0.000001">
+        <div class="axisLabels"><span>0</span><span id="maxLabel"></span></div>
+        <p class="small">Largest allowed change in the scattering matrix, measured in spectral norm. Dimensionless.</p>
+        <div id="presets" class="presets">
+          <button data-amount="0.01">0.01</button><button data-amount="0.05">0.05</button>
+          <button data-amount="repeat" id="repeatBtn">Repeat scale</button>
+        </div>
+        <p class="sub" id="repeatText"></p>
+        <p id="numberError" role="alert" class="bad" hidden></p>
+        <div class="result" id="result" aria-live="polite">
+          <div class="eyebrow"><span id="resultDot"></span><span id="resultTag"></span></div>
+          <h2 id="verdict"></h2>
+          <p id="explain"></p>
+        </div>
+      </div>
+      <div class="display">
+        <div class="plotTitle"><h2>Input reflection Γ</h2><span id="loadLabel"></span></div>
+        <svg id="plane" role="img" aria-label="Complex reflection plane with the passing circle and certified witnesses" viewBox="0 0 570 337"></svg>
+        <div class="legend">
+          <span><i class="ring"></i>10 dB boundary</span>
+          <span><i class="diamond"></i>Measured</span>
+          <span><i class="pass"></i>Clears</span>
+          <span><i class="fail"></i>Falls short</span>
+        </div>
+        <div id="witnessCards" class="readings"></div>
+        <p class="sub" id="plotNote"></p>
+      </div>
+    </div>
+    <div class="ruler sheet">
+      <div class="sectionLine">
+        <h2>Where the answer changes</h2>
+        <span class="unit">Absolute spectral distance</span>
+      </div>
+      <div id="strip" aria-hidden="true"></div>
+      <div class="breaks">
+        <div><h3>First admissible model</h3><div id="floorRange" class="range"></div><p>A separating matrix excludes smaller errors. An explicit passive reciprocal matrix certifies the upper endpoint.</p><button class="link" id="toFirst">Use the first supported budget ↗</button></div>
+        <div><h3>First disagreement</h3><div id="switchRange" class="range"></div><p>A finite family of disks rules out crossing the mask below this interval. A verified pair establishes disagreement at the upper end.</p><button class="link" id="toSwitch">Show the pair at the upper bound ↗</button></div>
+      </div>
+    </div>
+    <details class="sheet"><summary>Inspect the numerical evidence</summary>
+      <div class="inside">
+        <p id="equation" class="eq"></p>
+        <div id="matrixCards"></div>
+        <p class="sub" id="certNote"></p>
+        <button id="export" class="action">Save checked bounds as JSON</button>
+        <p class="sub">Check the saved file with <code>python -B -S disks/near.py saved.json</code> from the repository root. The JSON includes the measured point, load and endpoint proofs. It excludes the slider setting.</p>
+      </div>
+    </details>
+    <details class="sheet"><summary>What the display can establish</summary>
+      <div class="inside text">
+        <p>The measured matrix S is fixed. A candidate X must equal its ordinary transpose, have largest singular value at most 1, and satisfy ‖X − S‖₂ ≤ δ. At a real load Z on the second port, g = (Z − 50)/(Z + 50). A 10 dB return loss means |Γ|² ≤ 1/10. Equality passes. The strict proofs can leave an interval undecided.</p>
+        <p>Admissible models form a convex set in X. Their reflection varies continuously. If two decisions differ along a segment, the reflection must touch the threshold circle somewhere. The checker uses feedback coordinates, positive matrix weights, elimination and rational half-planes to rule out the entire circle for a stable label. A point on one side then fixes every admissible decision. Two explicit models prove disagreement directly.</p>
+        <p>These are selected examples from a repeatability study. The repeat scale is a rounded upper bound on the maximum pairwise distance among ten readings on the other specimen at the same frequency. It has no coverage probability. Treat it as an illustrative budget. Neither specimen is ground truth. These checks do not assign a physical pass or fail to a manufactured part.</p>
+        <p>Numbers in the plots are rounded. Browser decisions use exact integers and fractions. The local verification covers the mathematical certificates. Source authenticity and experimental calibration are separate questions.</p>
+      </div>
+    </details>
+    <div class="source" id="credit"></div>
+  </section>
+
+  <section id="jump" hidden aria-labelledby="jumpTitle">
+    <div class="titleLine">
+      <div>
+        <p class="kicker">Exact construction &nbsp; / &nbsp; Matched load &nbsp; / &nbsp; Synthetic</p>
+        <h1 id="jumpTitle">An arbitrarily small change can flip the answer.</h1>
+        <p class="lead">The closest reciprocal contraction in spectral norm is unique whenever the skew perturbation is nonzero. Its direction selects the answer even as its size shrinks.</p>
+      </div>
+    </div>
+    <div class="lab">
+      <div class="controls">
+        <div class="row"><label for="power">Perturbation size ε</label><output id="epsText"></output></div>
+        <input type="range" min="1" max="14" step="1" value="8" id="power">
+        <div class="axisLabels"><span>10⁻¹</span><span>10⁻¹⁴</span></div>
+        <div class="row gap"><label for="angle">Direction</label><output id="angleText"></output></div>
+        <input type="range" min="0" max="1000" step="1" value="0" id="angle">
+        <div class="axisLabels"><span>Real</span><span>−i</span></div>
+        <div class="choices gap"><button id="pathA">Real path</button><button id="pathB">−i path</button></div>
+        <p class="small">Move the size slider toward zero. It changes how close the inputs are, while the two extreme fits remain 0.2 apart.</p>
+        <div class="result" id="jumpResult" aria-live="polite">
+          <div class="eyebrow">Nearest fit at 50 Ω</div><h2 id="jumpVerdict"></h2><p id="jumpText"></p>
+        </div>
+      </div>
+      <div class="display">
+        <div class="plotTitle"><h2>Reflection of the nearest fit</h2><span>Magnified</span></div>
+        <svg id="jumpPlane" viewBox="0 0 570 310" role="img" aria-label="Nearest reflection moves along a semicircle between the passing and failing regions"></svg>
+        <div class="readings" id="separations"></div>
+        <p class="sub">The two input matrices differ only in the phase of a skew-symmetric term. The shaded region clears the mask.</p>
+      </div>
+    </div>
+    <details class="sheet" open><summary>Why a single nearest model can be misleading</summary>
+      <div class="inside text">
+        <p>Start in diagonal coordinates with the matrix diag(1.1, 0.45). Add εζ to its upper off-diagonal entry and −εζ to the lower one, with |ζ| = 1. The unique nearest symmetric contraction for ε &gt; 0 is diag(1, 0.45 − 0.1ζ²).</p>
+        <p>For a symmetric competitor, the larger squared length of the first residual row and column is at least 0.1² + ε². Equality forces the first fitted diagonal entry to be 1 and the off-diagonal entries to vanish. The two residual columns must then be orthogonal. Their inner product fixes the second fitted entry when ε &gt; 0. Substitution attains the bound.</p>
+        <p>Apply the same unitary congruence with U = [[1, i], [i, 1]]/√2 to the data and the fit. This preserves distances, reciprocity and passivity. The fitted input reflection at the matched load is then Γ = 0.275 + 0.05ζ². For ζ = 1 and −i the squared magnitudes are exactly 169/1600 and 81/1600. They lie on opposite sides of 1/10.</p>
+        <p>At ε = 0 a whole disk of minimizers appears. No choice from that disk can be continuous along both paths. This conclusion concerns the spectral-norm objective. Other ways of fitting can behave differently.</p>
+      </div>
+    </details>
+    <div class="source">Synthetic control · See <code>Reciprocal/LIMITS.md</code> in the source package for the general directional result.</div>
+  </section>
+</main>
+<footer class="wrap">PortBounds <span>Independent research · Offline edition · 21 December 2026</span></footer>
+<script id="data" type="application/json">{"cases":[{"defaultLoad":25,"ghz":"215.75","name":"data/Repeatability Assessment/Broadband Single-Sweep/Thru_0102_P2_RA_9__CORR.S2P","positiveIndex":853,"repeat":"0.06757432","repeatLo":"0.06757431","sha":"3855bf42aa687afb2580f1592640316bb191577e5c00125fd63cdb479d38ee0c","targets":{"100":{"entry":{"change":{"hi":"7631867327/500000000000","lo":"7631862793/500000000000","pair":{"bind":"b691ff6cbbe9bba067800763a32449864202827ef721f2d5a2d98426a99b87ef","cuts":[],"label":"both","points":[[3305268734680,-1227078713244,10434050802310,-97691360649169,3110283624971,4889501953570],[1759452580158,-1989361440628,9790761180574,-98406365403040,2218381789480,4176725652188]],"v":"portbounds.disk.v1"},"stable":{"bind":"ff209ba1466761fe2c73e2ede75288671c4eca1a0be8e3509e25faeb53f0621f","cuts":["reciprocal",[405003626953,-374527560476,75661328490,360691950186,38652101723112,-4051513727776,-48188132036109,60582202699758],[404824788359,-374407322444,75761619045,360454093372,38652997202409,-4023269256625,-48223183081385,60581723915868],[405013387139,-374581795692,75797048628,360621942120,38652859097604,-4023226501329,-48223044771622,60581505573145],[400516125449,-369800644842,75970882100,356067071426,39826389973521,-4611663365706,-48394154832126,59417026829612],[400332214822,-369676927499,76071150006,355824317533,39828263129862,-4583784621687,-48429383413627,59415580337791],[400686739741,-370004351059,76138652312,356139347863,39827996131444,-4583725756282,-48429091759904,59415177780960],[402568153078,-371955606928,75842201153,358173639415,39289635791690,-4357789998346,-48304223819338,59949622415825],[402386586776,-371833495647,75942487647,357933144296,39291061929357,-4329749000725,-48339373542527,59948618339579],[402482804962,-371922453794,75960781632,358018653757,39290991241639,-4329712970192,-48339320025691,59948507299650],[402517333233,-371902105129,75845648308,358121301510,39302933975651,-4364124003684,-48306537615115,59936427389613],[402335719540,-371779963772,75945936436,357880759878,39304371177526,-4336087123073,-48341689331295,59935412343064]],"label":"clear","points":[[3305268746332,-1227078717569,10434050839093,-97691360993554,3110283635935,4889501970807]],"v":"portbounds.disk.v1"}},"context":{"S":[["0.02670426164267858","-0.00965384794442963"],["0.10102058194732517","-0.9866218035805295"],["0.098218360164046","-0.9847493061176633"],["0.02626665669680508","0.05387159458421524"]],"g":["1/3",0],"tau2":"1/10"},"first":{"hi":"11305487539/1000000000000","lo":"2826371883/250000000000","normal":[-108801828475073,464074543852626,100245096387093,-534017337568411,-23686833789787,-451203683699529,38472862961860,510723780471845],"point":[3310247790860,-1228927184379,10449768654412,-97838522895870,3114968955619,4896867498363],"side":"clear"},"v":"portbounds.margin.v1"},"examples":[]},"25":{"entry":{"change":{"hi":"7449479583/250000000000","lo":"29797911293/1000000000000","pair":{"bind":"67910024bc00c93822de5e8d6488216f7a264c04fd7cc672b99c64c9692a84b5","cuts":[],"label":"both","points":[[175621857166,-1338418774967,9914272229834,-97210863646778,1464178289101,5507594592198],[3286986270083,-1220291361009,10376336837212,-97150999490714,3093079683378,4862456604603]],"v":"portbounds.disk.v1"},"stable":{"bind":"e4f0400d603803c98970f10d072acdb368647f8f93450a8ce673117a88c18ba9","cuts":[[15994694686,-14249452485,12859028615,23032731900,99129347522806,2005743221738,-8855249408668,831625050616]],"label":"short","points":[[3286986279003,-1220291364320,10376336865370,-97150999754348,3093079691772,4862456617798]],"v":"portbounds.disk.v1"}},"context":{"S":[["0.02670426164267858","-0.00965384794442963"],["0.10102058194732517","-0.9866218035805295"],["0.098218360164046","-0.9847493061176633"],["0.02626665669680508","0.05387159458421524"]],"g":["-1/3",0],"tau2":"1/10"},"first":{"hi":"11305487539/1000000000000","lo":"2826371883/250000000000","normal":[-108801828475073,464074543852626,100245096387093,-534017337568411,-23686833789787,-451203683699529,38472862961860,510723780471845],"point":[3310247790860,-1228927184379,10449768654412,-97838522895870,3114968955619,4896867498363],"side":"short"},"v":"portbounds.margin.v1"},"examples":[{"proof":{"bind":"f0607362f495474c8fbfe580a7ab82a873db2ebc287dc3700e8aac56df9f19ad","cuts":[],"label":"both","points":[[-2323914483598,-1498240988180,9218035461438,-95560282507375,-911598367258,3711483000575],[3310247784243,-1228927181922,10449768633525,-97838522700315,3114968949393,4896867488576]],"v":"portbounds.disk.v1"},"radius":"0.06757432"},{"proof":{"bind":"3689af5a7a002590fe9956b0e063e1797fe675d8a105add61dc527fe1de2ccdd","cuts":[],"label":"both","points":[[175544029317,-1337326716543,9910661696513,-97210714123891,1463491767292,5496631136791],[3286983651631,-1220290388910,10376328571298,-97150922099065,3093077219394,4862452731111]],"v":"portbounds.disk.v1"},"radius":"0.029800"},{"proof":{"bind":"602f736eb210fc33dd65fea9d177b609c3ae7bec27437852b975551fd7d5ef26","cuts":[],"label":"both","points":[[-914079037680,-1611612563008,9324858755407,-94735597024907,937513376688,4549746091491],[3239467567664,-1202650075867,10226330107077,-95746524675416,3048364214265,4792161930565]],"v":"portbounds.disk.v1"},"radius":"0.06757431"}]},"50":{"entry":{"change":{"hi":"145528183161/500000000000","lo":"145528178737/500000000000","pair":{"bind":"4776b02c2fff940f872a66d3549b74d2956bc637981aa61d6bb0b94bb1d9b5a7","cuts":[],"label":"both","points":[[2958350793275,-1098285669376,9338902505630,-87437766024962,2783831139870,4376304362575],[29782486356730,-10630311548374,9771702850512,-94363730613016,26972271289954,16507470123448]],"v":"portbounds.disk.v1"},"stable":{"bind":"13b1a3e5f0cfbb8c46573e82f6ef4a0de5a206307857a3a371485f012c1337e6","cuts":["reciprocal",[2457190219471,272760768545,-588654700378,2024980605218,93769273278628,-5046849384896,10550391524739,1748555896691],[2393117457902,248269988836,-517597836856,2010412054564,94127752134897,-5070302173543,10607127368627,1468718352644],[2393059589958,248245507776,-517526596223,2010402924937,94128109387971,-5070322544363,10607176205182,1468428097142],[2457004703210,268545413430,-593677445960,2022927320350,93751241643132,-4967794581561,10656622555427,1768826333316],[2392578298189,244461362380,-521420013421,2008659073233,94112767178364,-4992952244097,10718819470436,1485995450222],[2392523913225,244437694757,-521347454279,2008657224743,94113117223982,-4992973745396,10718872270523,1485701638058],[2457110115212,270933707981,-590825252870,2024098813652,93761530696299,-5012602608004,10596346030756,1757260374844],[2392885104915,246618090388,-519250076290,2009659868198,94121324688519,-5036793396319,10655412923075,1476130338376],[2392827442769,246593814620,-519177887237,2009651736804,94121682217672,-5036814436465,10655463832377,1475838602763],[2457132276595,271437819087,-590225406965,2024343357340,93763677987122,-5022054508753,10583653241812,1754846378950],[2392949430234,247073701032,-518793552803,2009868566305,94123108285498,-5046041527330,10642071546381,1474073717971],[2392896615523,247049824633,-518720932558,2009864964287,94123456177964,-5046061870092,10642120797936,1473782242234]],"label":"clear","points":[[2958350805163,-1098285673789,9338902543160,-87437766376337,2783831151057,4376304380162]],"v":"portbounds.disk.v1"}},"context":{"S":[["0.02670426164267858","-0.00965384794442963"],["0.10102058194732517","-0.9866218035805295"],["0.098218360164046","-0.9847493061176633"],["0.02626665669680508","0.05387159458421524"]],"g":["0",0],"tau2":"1/10"},"first":{"hi":"11305487539/1000000000000","lo":"2826371883/250000000000","normal":[-108801828475073,464074543852626,100245096387093,-534017337568411,-23686833789787,-451203683699529,38472862961860,510723780471845],"point":[3310247790860,-1228927184379,10449768654412,-97838522895870,3114968955619,4896867498363],"side":"clear"},"v":"portbounds.margin.v1"},"examples":[]}}},{"defaultLoad":100,"ghz":"186.75","name":"data/Repeatability Assessment/Broadband Single-Sweep/Thru_0102_P2_RA_9__CORR.S2P","positiveIndex":737,"repeat":"0.05737359","repeatLo":"0.05737358","sha":"3855bf42aa687afb2580f1592640316bb191577e5c00125fd63cdb479d38ee0c","targets":{"100":{"entry":{"change":{"hi":"11929238777/500000000000","lo":"5964617743/250000000000","pair":{"bind":"c56531e12d3368187585e1f87e290af156865c04a4e88d5c4e2b9c2677bc0724","cuts":[],"label":"both","points":[[962493272119,-276734993206,29112944494888,-94152139658342,-1195815799138,2969937668850],[-475263319698,-2338764718886,28921279975446,-94594179387797,-1839668354301,2589614899385]],"v":"portbounds.disk.v1"},"stable":{"bind":"0c254bd4fb72611e5cf2aff215b32950e29cd7885db8e94716bd05ce9e5a3b9d","cuts":[[1507521384,-1560238203,-1079828223,2388272836,99898789684641,-1655795027816,-2641958585934,97314521147]],"label":"short","points":[[-475263320972,-2338764725154,28921280052948,-94594179641286,-1839668359231,2589614906325]],"v":"portbounds.disk.v1"}},"context":{"S":[["-0.0067018616202798335","-0.01540163557658034"],["0.2927360586861754","-0.9509251872697292"],["0.2928044224852697","-0.9516810918047152"],["-0.018071284881208956","0.03438321416664139"]],"g":["1/3",0],"tau2":"1/10"},"first":{"hi":"8563161693/1000000000000","lo":"4281580843/500000000000","normal":[-215834824673640,437161114929331,150882352096171,-453319739236483,154874090287447,-497456739245799,-83341233947622,504642706263691],"point":[-478041803923,-2352437604228,29090359550587,-95147195840573,-1850423422680,2604754304949],"side":"short"},"v":"portbounds.margin.v1"},"examples":[{"proof":{"bind":"e094b540bf6f8c88331c62de7f6d7cc24253ec818039707a5ac1900624500cd5","cuts":[],"label":"both","points":[[2646621110135,1051352227842,28789402662936,-92500610465690,1308100514123,2323714584114],[-478041802968,-2352437599526,29090359492443,-95147195650397,-1850423418981,2604754299743]],"v":"portbounds.disk.v1"},"radius":"0.05737359"},{"proof":{"bind":"d2946b73fd7a489b9f09a9497f43a00c4d9a605fac4852dd4ad61c341a3404b4","cuts":[],"label":"both","points":[[958010308254,-277574748833,29114884471161,-94138215858903,-1157742369657,2951437572956],[-475263043215,-2338763358315,28921263150557,-94594124357850,-1839667284078,2589613392883]],"v":"portbounds.disk.v1"},"radius":"0.023860"},{"proof":{"bind":"b1f1a21c675e128839afc19f06724dcc05078c904868b2bd105b0e4d9ae67b09","cuts":[],"label":"both","points":[[1827538699895,174954446066,28458357802677,-91848787652244,-332852945458,2896394017429],[-469175104164,-2308804688094,28550792755586,-93382409557208,-1816101844982,2556441429007]],"v":"portbounds.disk.v1"},"radius":"0.05737358"}]},"25":{"entry":{"change":{"hi":"8565118209/1000000000000","lo":"8565109321/1000000000000","pair":{"bind":"a33958e15e6977fd00f455208e060e19c9bc0260fee210e08976b78ab2d8be49","cuts":[],"label":"both","points":[[-478041448411,-2352435854754,29090337916511,-95147125080989,-1850422046547,2604752367831],[-396663934647,-2277740576860,29178551047283,-95086996101406,-1757600394141,2650164047728]],"v":"portbounds.disk.v1"},"stable":{"bind":"4e289a9f90538c529f600c265446dd31ea53e17413c09e4856e9589f787222ae","cuts":["reciprocal",[422197936361,-383768792238,199857791263,443446106074,51307512246632,-45046208159596,20607466126310,47826843710941],[422246417026,-383813963341,199877076890,443494597426,51311516986405,-45050892868921,20597923247939,47822741999151],[446730272096,-406069323169,211466896348,469210520453,51285537841431,-45028084657003,20587483294422,47798521366028],[422396735003,-383955243901,199918108987,443633405639,51320087911576,-45078030836667,20536136813835,47813881947791],[422419498481,-383977096052,199924978740,443654728336,51324289029613,-45082991390620,20526067593843,47809636743578]],"label":"clear","points":[[-478041450125,-2352435863190,29090338020830,-95147125422193,-1850422053183,2604752377172]],"v":"portbounds.disk.v1"}},"context":{"S":[["-0.0067018616202798335","-0.01540163557658034"],["0.2927360586861754","-0.9509251872697292"],["0.2928044224852697","-0.9516810918047152"],["-0.018071284881208956","0.03438321416664139"]],"g":["-1/3",0],"tau2":"1/10"},"first":{"hi":"8563161693/1000000000000","lo":"4281580843/500000000000","normal":[-215834824673640,437161114929331,150882352096171,-453319739236483,154874090287447,-497456739245799,-83341233947622,504642706263691],"point":[-478041803923,-2352437604228,29090359550587,-95147195840573,-1850423422680,2604754304949],"side":"clear"},"v":"portbounds.margin.v1"},"examples":[]},"50":{"entry":{"change":{"hi":"303155028033/1000000000000","lo":"303155018203/1000000000000","pair":{"bind":"e0fb387e0c0ff2114518d96b7c73fee9fb023f7ceb3204e90e97d616aa70f021","cuts":[],"label":"both","points":[[-424527457470,-2089094189638,25833841884855,-84495951617865,-1643277940185,2313165320144],[-12817426745443,-28908711004836,27762872833824,-90715063485727,-26801320181946,16783599485513]],"v":"portbounds.disk.v1"},"stable":{"bind":"33ddfd80e303e7c50b27352246f936c496e964e55631bc1b201e625124b53da5","cuts":[[2594936411664,425485312518,370049656376,2219007709438,94881496056650,-4100177693149,-3476439387536,304559822256]],"label":"clear","points":[[-424527459370,-2089094198987,25833842000473,-84495951996019,-1643277947540,2313165330497]],"v":"portbounds.disk.v1"}},"context":{"S":[["-0.0067018616202798335","-0.01540163557658034"],["0.2927360586861754","-0.9509251872697292"],["0.2928044224852697","-0.9516810918047152"],["-0.018071284881208956","0.03438321416664139"]],"g":["0",0],"tau2":"1/10"},"first":{"hi":"8563161693/1000000000000","lo":"4281580843/500000000000","normal":[-215834824673640,437161114929331,150882352096171,-453319739236483,154874090287447,-497456739245799,-83341233947622,504642706263691],"point":[-478041803923,-2352437604228,29090359550587,-95147195840573,-1850423422680,2604754304949],"side":"clear"},"v":"portbounds.margin.v1"},"examples":[]}}}],"source":{"archive_sha256":"cc60416c8c9f69e49783a8c6d669ccbc6bbeacde9644163f0f6b743a48d7d4cf","authors":"Liam Ausden, Nick Ridler, Andrej Rumiantsev, Jon Martens and Xiaobang Shang","changes":"Twenty-two raw numeric rows from measured through devices and computed sensitivity certificates. Each row is Hz then real and imaginary pairs in S11,S21,S12,S22 order. Derived candidate matrices use S11,S12,S21,S22 order.","license":"https://creativecommons.org/licenses/by/4.0/","source":"https://doi.org/10.5281/zenodo.22658069"}}</script>
+<script>/* Independent browser replay for the fixed 10 dB examples. BigInt only.
+   Matrix entries are pairs of signed integers with shared denominators.
+   Nothing is sent outside the page. */
+"use strict";
+
+const PortProof = (() => {
+  const ZERO = [0n,0n];
+  const ONE = [1n,0n];
+  const U = 100000000000000n;
+  const need = (v,m="Evidence did not verify") => { if (!v) throw new Error(m); };
+  const gcd = (x,y) => {
+    x=x<0n?-x:x; y=y<0n?-y:y;
+    while(y!==0n) [x,y]=[y,x%y];
+    return x;
+  };
+  const lcm = (x,y) => x*y/gcd(x,y);
+  function rational(value) {
+    if(typeof value==="number") need(Number.isSafeInteger(value),"Unsafe numerical coefficient");
+    else need(typeof value==="string" && value.length>0 && value.length<=256,"Invalid number");
+    const s=String(value);
+    if(/^[+-]?\d+\/\d+$/.test(s)){
+      const [a,b]=s.split("/").map(BigInt);
+      need(b>0n);
+      const h=gcd(a,b);return [a/h,b/h];
+    }
+    const p=/^([+-]?)(\d*)(?:\.(\d*))?(?:[eE]([+-]?\d{1,3}))?$/.exec(s);
+    need(p && (p[2]||p[3]),"Use a decimal or a fraction");
+    const f=p[3]||"", exp=Number(p[4]||0)-f.length;
+    need(Math.abs(exp)<=512);
+    const y=BigInt((p[2]||"0")+f)*(p[1]==="-"?-1n:1n);
+    const a=exp<0?y:y*10n**BigInt(exp), b=exp<0?10n**BigInt(-exp):1n;
+    const h=gcd(a,b);return [a/h,b/h];
+  }
+  function common(xs) {
+    const v=xs.map(rational);
+    const d=v.reduce((l,t)=>lcm(l,t[1]),1n);
+    return [v.map(([a,b])=>a*(d/b)),d];
+  }
+  function compare(a,b) {
+    const [x,y]=rational(a),[v,w]=rational(b);
+    const diff=x*w-y*v;
+    return diff<0n?-1:diff>0n?1:0;
+  }
+  function num(a) {const [x,y]=rational(a);return Number(x)/Number(y);}
+  function signed(v,n) {
+    need(Array.isArray(v)&&v.length===n&&v.every(Number.isSafeInteger),"Bad witness vector");
+    return v.map(t=>BigInt(t));
+  }
+  function add(a,b){return [a[0]+b[0],a[1]+b[1]];}
+  function sub(a,b){return [a[0]-b[0],a[1]-b[1]];}
+  function mul(a,b){return [a[0]*b[0]-a[1]*b[1],a[0]*b[1]+a[1]*b[0]];}
+  function conj(a){return [a[0],-a[1]];}
+  function scale(s,a){return [s*a[0],s*a[1]];}
+  function sq(a){return a[0]*a[0]+a[1]*a[1];}
+  const matrix = v => [[v[0],v[1]],[v[2],v[3]],[v[4],v[5]],[v[6],v[7]]];
+  function read(record) {
+    need(Array.isArray(record.S)&&record.S.length===4&&record.S.every(c=>Array.isArray(c)&&c.length===2));
+    need(Array.isArray(record.g)&&record.g.length===2);
+    need(compare(record.tau2,"1/10")===0,"Only the 10 dB power mask is supported here");
+    const [v,z]=common(record.S.flat().concat(record.delta));
+    const [g,m]=common(record.g);
+    const n=2n*z,d=2n*v[8],s=matrix(v.map(a=>2n*a));
+    need(d>=0n&&sq(g)<m*m,"Invalid budget or load");
+    return {s,n,d,g,m};
+  }
+  function strict([a,b,c,d],radius) {
+    const x=radius*radius-sq(a)-sq(c);
+    const y=radius*radius-sq(b)-sq(d);
+    const z=add(mul(conj(a),b),mul(conj(c),d));
+    return x>0n&&y>0n&&x*y>sq(z);
+  }
+  function point(data,value) {
+    const {s,n,d,g,m}=data;
+    const q=signed(value,6);
+    const X=matrix(q.slice(0,4).concat(q.slice(2)));
+    need(strict(X,U),"The proposed model fails strict passivity");
+    need(strict(X.map((v,j)=>sub(scale(n,v),scale(U,s[j]))),d*U),"The model misses the error budget");
+    const [a,b,c,f]=X;
+    const D=sub([m*U,0n],mul(g,f));
+    const N=add(mul(a,D),mul(g,mul(b,c)));
+    const e=10n*sq(N)-U*U*sq(D);
+    need(e!==0n&&sq(D)>0n,"Equality is unresolved");
+    return e<0n?"clear":"short";
+  }
+  function ceilSqrt(x){
+    need(x>=0n);
+    if(x<=1n) return x;
+    let s=1n<<BigInt(Math.ceil(x.toString(2).length/2));
+    while(true){
+      const t=(s+x/s)/2n;
+      if(t>=s) return s*s===x?s:s+1n;
+      s=t;
+    }
+  }
+  const PREC=10n**36n;
+  function nuclear(m) {
+    const [a,b,c,d]=m;
+    const tr=m.reduce((s,z)=>s+sq(z),0n);
+    const det=sub(mul(a,d),mul(b,c));
+    const p=PREC*PREC;
+    return ceilSqrt(tr*p+2n*ceilSqrt(sq(det)*p*p));
+  }
+  function separates(context,lo,normal) {
+    if(compare(lo,"0")===0){need(normal.length===0);return;}
+    const {s,n,d}=read({...context,delta:lo});
+    const v=signed(normal,8);
+    const Y=matrix(v.map(t=>2n*t));
+    const b=[v[2]+v[4],v[3]+v[5]];
+    const P=[Y[0],b,b,Y[3]];
+    let h=0n;
+    for(let i=0;i<4;i++) h+=mul(conj(Y[i]),s[i])[0];
+    need(h*PREC>n*nuclear(P)+d*nuclear(Y),"The exclusion below the first model is unsupported");
+  }
+  function inner(x,y){
+    return add(mul(conj(x[0]),y[0]),mul(conj(x[1]),y[1]));
+  }
+  function disk(data,cut){
+    let {s,n,d,g,m}=data;
+    need(sq(sub([m*n,0n],mul(g,s[3])))>=d*d*sq(g),"Not in the supported convex regime");
+    let r=d*d;
+    let w;
+    if(cut==="reciprocal"){
+      const z=add(s[1],s[2]).map(t=>t/2n);
+      r-=sq(sub(s[1],z));
+      need(r>=0n);
+      s=[s[0],z,z,s[3]];
+      w=[0n,0n,0n,0n,1n,0n,0n,0n];
+    } else {
+      w=signed(cut,8);
+    }
+    need(w.some(x=>x!==0n),"Zero disk weights");
+    const basis=[
+      [[ONE,ZERO],[ZERO,ZERO]],[[ZERO,ONE],[ONE,ZERO]],
+      [[ZERO,ZERO],[ZERO,ONE]],[[ZERO,ZERO],[ZERO,ZERO]]
+    ];
+    // Each coefficient represents two columns of the three wave maps.
+    const C=basis.map((Y,k)=>Y.map(([a,b],col)=>{
+      const x=k===3&&col===0?[m,0n]:ZERO;
+      const t=add(k===3&&col===1?[m,0n]:ZERO,mul(g,b));
+      const out=[scale(n*m,a),scale(n*m,b)];
+      const residual=out.map((z,j)=>sub(z,add(mul(s[2*j],x),mul(s[2*j+1],t))));
+      return [out,[x,t],residual];
+    }));
+    let H=Array.from({length:4},()=>Array.from({length:4},()=>ZERO));
+    for(let q=0;q<2;q++){
+      const [a,b,c,d2]=w.slice(4*q,4*q+4);
+      need(a>=0n&&d2>=0n&&a*d2>=b*b+c*c,"Indefinite disk weight");
+      const W=[[[a,0n],[b,c]],[[b,-c],[d2,0n]]];
+      for(let j=0;j<4;j++)for(let k=0;k<4;k++){
+        let v=ZERO;
+        for(let i=0;i<2;i++)for(let l=0;l<2;l++){
+          const x=C[j][i],y=C[k][l];
+          const z=sub(inner(x[2*q],y[2*q]),scale(q===0?n*n:r,inner(x[1],y[1])));
+          v=add(v,mul(z,W[l][i]));
+        }
+        H[j][k]=add(H[j][k],v);
+      }
+    }
+    for(const j of [2,1]){
+      const [a,b]=H[j][j];
+      need(a>=0n&&b===0n);
+      if(a===0n){ need(H[j].every(v=>sq(v)===0n));continue; }
+      H=H.map((row,k)=>row.map((v,l)=>sub(scale(a,v),mul(H[k][j],H[j][l]))));
+    }
+    need(H[0][0][0]>=0n && H[3][3][1]===0n);
+    const [x,y]=H[0][3];
+    return [20n*x,20n*y,-H[0][0][0]-10n*H[3][3][0]];
+  }
+  function outside(planes) {
+    // At |w|²=1/10 only a planar half-plane intersection remains.
+    const P=[];
+    for(const [a,b,c] of planes){
+      if(a===0n&&b===0n){if(c<0n)return true;continue;}
+      P.push([a,b,c]);
+    }
+    if(!P.length) return false;
+    let near=false,far=false;
+    const test=(x,y,n)=>{
+      if(n===0n)return;
+      if(n<0n){x=-x;y=-y;n=-n;}
+      if(P.every(([a,b,c])=>a*x+b*y<=c*n)){
+        const sign=10n*(x*x+y*y)-n*n;
+        if(sign<=0n) near=true;
+        if(sign>=0n) far=true;
+      }
+    };
+    test(0n,0n,1n);
+    for(let i=0;i<P.length;i++){
+      const [a,b,c]=P[i];
+      if(P.every(([d,e])=>d*b-e*a<=0n)||P.every(([d,e])=>d*b-e*a>=0n))far=true;
+      test(a*c,b*c,a*a+b*b);
+      for(let j=0;j<i;j++){
+        const [u,v,w]=P[j];
+        test(c*v-b*w,a*w-c*u,a*v-b*u);
+      }
+    }
+    return !(near&&far);
+  }
+  function fixed(context,delta,proof) {
+    need(proof.v==="portbounds.disk.v1");
+    const data=read({...context,delta});
+    const pts=proof.points.map(z=>point(data,z));
+    if(proof.label==="both"){
+      need(pts.join(",")==="clear,short"&&proof.cuts.length===0,"Opposite evidence did not verify");
+    } else if(proof.label==="clear"||proof.label==="short"){
+      need(pts.length===1&&pts[0]===proof.label);
+      need(proof.cuts.length>=1&&proof.cuts.length<=64);
+      need(outside(proof.cuts.map(z=>disk(data,z))),"The threshold remains possible");
+    } else {
+      throw new Error("Unproven decision");
+    }
+    return proof.label;
+  }
+  function verify(entry) {
+    need(entry.v==="portbounds.margin.v1");
+    const {context:c,first:f,change:t}=entry;
+    need(compare(f.lo,"0")>=0&&compare(f.lo,f.hi)<0);
+    need(compare(f.hi,t.lo)<=0&&compare(t.lo,t.hi)<0);
+    separates(c,f.lo,f.normal);
+    need(point(read({...c,delta:f.hi}),f.point)===f.side);
+    need(fixed(c,t.lo,t.stable)===f.side);
+    need(fixed(c,t.hi,t.pair)==="both");
+    return true;
+  }
+  function at(entry,delta){
+    const {first:f,change:t}=entry;
+    need(compare(delta,"0")>=0,"Negative radius");
+    if(compare(f.lo,"0")>0&&compare(delta,f.lo)<=0)return "empty";
+    if(compare(delta,t.hi)>=0)return "both";
+    if(compare(delta,f.hi)>=0&&compare(delta,t.lo)<=0)return f.side;
+    return "open";
+  }
+  function projection(u) {
+    need(Number.isInteger(u)&&u>=0&&u<=1000);
+    // Rational half-angle t=u/1000. The squared reflection numerator is
+    // 125 + 44 cos(2 theta), and the denominator is 1600.
+    const n=BigInt(u)**2n,m=1000000n;
+    const b=(m+n)**2n;
+    const a=m*m-6n*m*n+n*n;
+    const side=44n*a<=35n*b?"clear":"short";
+    const re=Number(a)/Number(b);
+    const im=-4*(u/1000)*(1-(u/1000)**2)/(1+(u/1000)**2)**2;
+    return {side,re,im,angle:360*Math.atan(u/1000)/Math.PI,
+      w:[.275+.05*re,.05*im],power:(125+44*re)/1600};
+  }
+  return Object.freeze({at,compare,num,verify,fixed,read,point,outside,projection});
+})();
+if(typeof module!=="undefined"&&module.exports) module.exports=PortProof;</script>
+<script>/* Circuit view and plotting helpers. Only formatted readouts use binary floating point. */
+"use strict";
+const PortUI=(()=>{
+ const P=typeof PortProof!=="undefined"?PortProof:require("./proof.js");
+ const maximum="0.5";
+ const U=100000000000000;
+ const plus=([a,b],[c,d])=>[a+c,b+d],times=([a,b],[c,d])=>[a*c-b*d,a*d+b*c];
+ const quotient=([a,b],[c,d])=>[(a*c+b*d)/(c*c+d*d),(b*c-a*d)/(c*c+d*d)];
+ const power=a=>a[0]*a[0]+a[1]*a[1];
+ function reflection(m,g){
+   return plus(m[0],quotient(times(g,times(m[1],m[2])),plus([1,0],times([-1,0],times(g,m[3])))));
+ }
+ const compact=(a,k=3)=>(Math.abs(a)<.5*10**(-k)?0:a).toFixed(k).replace("-","−");
+ const logPower=p=>p===0?"∞":compact(-10*Math.log10(p),3);
+ const signed=(x,k=4)=>compact(x[0],k)+(x[1]<0&&Math.abs(x[1])>=.5*10**(-k)?" − ":" + ")+compact(Math.abs(x[1]),k)+"i";
+ function vec(z){
+   const q=z.map(x=>x/U);
+   return [[q[0],q[1]],[q[2],q[3]],[q[2],q[3]],[q[4],q[5]]];
+ }
+ const real=p=>p.map(x=>x.map(P.num));
+ function matrixText(m){return "["+signed(m[0],7)+"    "+signed(m[1],7)+"]\n["+signed(m[2],7)+"    "+signed(m[3],7)+"]";}
+ const decimal=x=>{
+   const y=P.num(x).toFixed(12);
+   if(P.compare(y,x)!==0) throw new RangeError("The exact decimal endpoint was lost");
+   return y;
+ };
+ function checked(dataset){
+   if(dataset.cases.length!==2)throw new Error("Missing observation");
+   let checks=0,examples=0;
+   for(const c of dataset.cases) {
+     if(!["215.75","186.75"].includes(c.ghz)||!Object.hasOwn(c.targets,c.defaultLoad))throw new Error("Example labels do not match");
+     if(P.compare(c.repeat,c.repeatLo)<0||P.compare(c.repeat,maximum)>0)throw new Error("Invalid repeat scale");
+     for(const z of [25,50,100]){
+       const {entry,examples:more}=c.targets[z];
+       if(!P.verify(entry))throw new Error("Unverified bracket");
+       const g=entry.context.g;
+       if(P.compare(g[0],({25:"-1/3",50:"0",100:"1/3"})[z])!==0||P.compare(g[1],"0")!==0)throw new Error("Incorrect load");
+       for(const t of [entry.change,entry.first])for(const x of [t.lo,t.hi])decimal(x);
+       if(P.compare(entry.change.hi,maximum)>=0)throw new Error("Missing display range");
+       for(const e of more){
+         if(P.compare(e.radius,entry.change.hi)<0||P.fixed(entry.context,e.radius,e.proof)!=="both")throw new Error("Invalid expanded witness pair");
+         examples++;
+       }
+       checks++;
+     }
+   }
+   return {checks,examples};
+ }
+ function valid(text){
+   if(typeof text!=="string"||text.length>24||!/^(?:\d+(?:\.\d*)?|\.\d+)$/.test(text))return false;
+   return P.compare(text,"0")>=0&&P.compare(text,maximum)<=0;
+ }
+ function choose(rec,load,delta){
+   if(!valid(delta)||![25,50,100].includes(load))throw new RangeError("Choose a load and a budget between 0 and 0.5");
+   const {entry:e,examples}=rec.targets[String(load)];
+   const state=P.at(e,delta),first=e.first,change=e.change;
+   const source=real(e.context.S),g=e.context.g.map(P.num);
+   const measured=reflection(source,g);
+   const evidence=[];
+   const add=z=>{
+     const side=P.point(P.read({...e.context,delta}),z);
+     const mat=vec(z),w=reflection(mat,g);
+     evidence.push({side,mat,w,power:power(w)});
+   };
+   if(state==="both"){
+     // Prefer the most widely separated certified pair at or below this budget.
+     let best=-1,pair;
+     for(const candidate of [change.pair,...examples.filter(s=>P.compare(s.radius,delta)<=0).map(e=>e.proof)]){
+       const w=candidate.points.map(z=>reflection(vec(z),g));
+       const d=Math.hypot(w[0][0]-w[1][0],w[0][1]-w[1][1]);
+       if(d>best){best=d;pair=candidate.points;}
+     }
+     pair.forEach(add);
+   } else if(state==="clear"||state==="short")add(first.point);
+   else if(state==="open"&&P.compare(delta,first.hi)>=0)add(first.point);
+   return {record:rec,load,delta,state,e,source,measured,evidence};
+ }
+
+ const addText=(x,y,label,size=13,color="#c1d9d8",anchor="middle",extra="")=>'<text x="'+x+'" y="'+y+'" font-size="'+size+'" fill="'+color+'" text-anchor="'+anchor+'" '+extra+'>'+label+'</text>';
+ function line(x1,y1,x2,y2,stroke,w=1,dash=""){
+   return '<path d="M'+x1+' '+y1+'L'+x2+' '+y2+'" stroke="'+stroke+'" stroke-width="'+w+'" fill="none"'+(dash?' stroke-dasharray="'+dash+'"':'')+'/>';
+ }
+ function dot(x,y,kind,size=5){
+   const outline=' stroke="#103039" stroke-width="1.6"';
+   if(kind==="clear")return '<circle cx="'+x+'" cy="'+y+'" r="'+size+'" fill="#86f0cd"'+outline+'/>';
+   if(kind==="short")return '<rect x="'+(x-size)+'" y="'+(y-size)+'" width="'+(2*size)+'" height="'+(2*size)+'" rx="1" fill="#ffb380"'+outline+'/>';
+   return '<path d="M'+x+' '+(y-size-2)+'l'+(size+2)+' '+(size+2)+' '+(-size-2)+' '+(size+2)+' '+(-size-2)+' '+(-size-2)+'Z" fill="#103039" stroke="#fff" stroke-width="1.7"/>';
+ }
+ function coordinateTransform(x,y,scale,focus=[0,0]){
+   return w=>[x+scale*(w[0]-focus[0]),y-scale*(w[1]-focus[1])];
+ }
+ function boundary(map,scale,id){
+   const [x,y]=map([0,0]),r=scale/Math.sqrt(10);
+   return '<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="url(#'+id+')" stroke="#e0f6f0" stroke-width="1.45"/>';
+ }
+ function shades(id){
+   return '<linearGradient id="'+id+'" x1="0" x2="0" y1="0" y2="1"><stop offset="0%" stop-color="#57d2be" stop-opacity=".18"/><stop offset="100%" stop-color="#43ceb4" stop-opacity=".08"/></linearGradient>';
+ }
+ function plane(model,compact=false){
+   const width=compact?340:570,height=compact?590:337;
+   const cx=compact?170:160, cy=161, scale=352;
+   const origin=coordinateTransform(cx,cy,scale);
+   const marks=[...model.evidence.map(q=>({v:q.w,kind:q.side})),{v:model.measured,kind:"measured"}];
+   const points=marks.map(z=>z.v);
+   const center=[0,1].map(d=>{
+     const x=points.map(v=>v[d]);return (Math.max(...x)+Math.min(...x))/2;
+   });
+   const extent=Math.max(...points.flatMap(p=>p.map((x,j)=>Math.abs(x-center[j]))));
+   const span=Math.max(.001,2.7*extent);
+   const size=compact?208:202,zx=compact?170:453,zy=compact?442:155;
+   const scale2=size/span,loc=coordinateTransform(zx,zy,scale2,center);
+   const [a,b]=origin(center);
+   const clip='<clipPath id="localBox"><rect x="'+(zx-size/2)+'" y="'+(zy-size/2)+'" width="'+size+'" height="'+size+'" rx="10"/></clipPath>';
+   let s='<defs>'+shades("water")+clip+'</defs>';
+   s+=boundary(origin,scale,"water");
+   for(const k of [-.3,-.2,-.1,0,.1,.2,.3]){
+     const [x,y]=origin([k,k]),stroke=k===0?"#709398":"#355960";
+     s+=line(x,cy-129,x,cy+129,stroke,1);
+     s+=line(cx-138,y,cx+138,y,stroke,1);
+     if(k===-.3||k===0||k===.3)s+=addText(x,cy+147,k<0?"−0.3":k===0?"0":"0.3",13);
+   }
+   s+=addText(cx,19,"Imaginary",13)+addText(cx,cy+166,"Real",13);
+   s+=addText(cx-116,cy-101,"+0.3",12,"#c1d9d8","end")+addText(cx-116,cy+110,"−0.3",12,"#c1d9d8","end");
+   const side=Math.max(22,span*scale);
+   s+='<rect x="'+(a-side/2)+'" y="'+(b-side/2)+'" width="'+side+'" height="'+side+'" fill="none" stroke="#b3d4d7" stroke-width="1.1" stroke-dasharray="3 4" rx="3"/>';
+   for(const map of [origin,loc]){
+     if(map===loc){
+       s+=addText(zx,zy-size/2-19,"Local detail",15,"#f0fcf8","middle",'font-weight="600"');
+       s+='<g clip-path="url(#localBox)"><rect x="'+(zx-size/2)+'" y="'+(zy-size/2)+'" width="'+size+'" height="'+size+'" fill="#092832"/>'+boundary(map,scale2,"water");
+       for(const off of [-1,0,1]){
+          s+=line(zx+off*size/4,zy-size/2,zx+off*size/4,zy+size/2,"#30515b",.7);
+          s+=line(zx-size/2,zy+off*size/4,zx+size/2,zy+off*size/4,"#30515b",.7);
+       }
+     }
+     if(model.evidence.length===2)s+=line(...map(points[0]),...map(points[1]),"#f2eee3",1.3,"3 3");
+     // Raw measurement is a reference. Draw it first so it never hides the fitted models.
+     s+=dot(...map(model.measured),"measured",map===loc?7:5);
+     for(const m of model.evidence)s+=dot(...map(m.w),m.side,map===loc?6.6:4.7);
+     if(map===loc){
+       s+='</g><rect x="'+(zx-size/2)+'" y="'+(zy-size/2)+'" width="'+size+'" height="'+size+'" rx="10" stroke="#72959b" fill="none"/>';
+       s+=addText(zx,zy+size/2+21,"Width "+compactNumber(span)+" Γ units",13);
+       s+=addText(zx,zy+size/2+40,"Center "+signed(center,4),12);
+     }
+   }
+   return {viewBox:"0 0 "+width+" "+height,content:s};
+ }
+ function compactNumber(x){return x.toPrecision(3);}
+ function strip(m,compact=false){
+   const w=compact?380:1000,edge=18,span=w-2*edge,h=compact?112:87;
+   const fx=v=>edge+span*P.num(v)/P.num(maximum);
+   const f=m.e.first,t=m.e.change;
+   const one=fx(f.hi),two=fx(t.hi),v=fx(m.delta);
+   const y=25;
+   let ink='<defs><clipPath id="axis"><rect x="'+edge+'" y="'+y+'" width="'+span+'" height="15" rx="5"/></clipPath></defs>';
+   ink+='<g clip-path="url(#axis)">';
+   function band(lo,hi,color){if(hi>lo)ink+='<rect x="'+lo+'" y="'+y+'" width="'+(hi-lo)+'" height="15" fill="'+color+'"/>';}
+   band(edge,one,"#9caaaa"); band(one,two,f.side==="clear"?"#07866f":"#b45b2a");band(two,w-edge,"#7164aa");ink+='</g>';
+   for(let i=0;i<6;i++)ink+=addText(edge+i*span/5,y+35,(i/10).toFixed(1),compact?13:12,"#526b6e");
+   for(const p of [one,two])ink+=line(p,19,p,45,"#253d40",1.1);
+   const xpos=Math.min(w-50,Math.max(50,v));
+   ink+=line(v,y-5,v,y+19,"#142c32",2);
+   ink+=addText(xpos,14,"δ "+P.num(m.delta).toFixed(5),13,"#12353c","middle",'font-weight="650"')+'<circle cx="'+v+'" cy="'+(y+7.5)+'" r="5.4" fill="white" stroke="#0f3036" stroke-width="2.4"/>';
+   for(const [x,color,label] of [[edge,"#9caaaa","No model"],[compact?132:166,f.side==="clear"?"#07866f":"#b45b2a",f.side==="clear"?"All clear":"All short"],[compact?242:322,"#7164aa","Both possible"]]){
+     ink+='<circle cx="'+(x+4)+'" cy="79" r="4.3" fill="'+color+'"/>'+addText(x+15,83,label,13,"#456168","start");
+   }
+   if(compact)ink+=addText(18,106,"The two boundaries may coincide at this scale.",12,"#5a7476","start");
+   return {viewBox:"0 0 "+w+" "+h,content:ink};
+ }
+
+ function jump(t,compact=false){
+    const w=compact?380:570,h=compact?267:310,cx=w/2,cy=h*.40;
+    const scale=(w-77)/.135;
+    const map=coordinateTransform(cx,cy,scale,[.275,-.011]);
+    const [xa,y]=map([.225,0]),xb=map([.325,0])[0];
+    const state=P.projection(t);
+    const [x0,y0]=map([0,0]);
+    let s='<defs>'+shades("passshade")+'<clipPath id="arcRect"><rect x="14" y="12" width="'+(w-28)+'" height="'+(h-34)+'" rx="8"/></clipPath></defs>';
+    s+='<g clip-path="url(#arcRect)">'+boundary(map,scale,"passshade")+'</g>';
+    for(const re of [.225,.25,.275,.30,.325]){
+      const x=map([re,0])[0];
+      s+=line(x,47,x,h-38,"#41636c",.8);
+      s+=addText(x,h-12,re.toFixed(3),compact?13:14);
+    }
+    s+=line(24,y,w-24,y,"#93b7b7");
+    s+='<path d="M'+xa+' '+y+'A'+(.05*scale)+' '+(.05*scale)+' 0 0 0 '+xb+' '+y+'" fill="none" stroke="#90cdc0" stroke-width="2.8" stroke-dasharray="4 3"/>';
+    const [ux,uy]=map(state.w);
+    s+=dot(xa,y,"clear",5.5)+dot(xb,y,"short",5.5);
+    s+=addText(xb,y-17,"Real",14,"#ffd0ab")+addText(xa,y-17,"−i",14,"#acf7d8");
+    s+=addText(28,30,"Clears 10 dB",14,"#b8e4d6","start");
+    s+=addText(w-23,30,"Short",14,"#ffcfad","end");
+    s+=line(cx,y,ux,uy,"#edfcf7",1.3);
+    s+='<circle cx="'+cx+'" cy="'+y+'" r="3" fill="#e1faee"/><circle cx="'+ux+'" cy="'+uy+'" r="10.5" stroke="#fff" stroke-width="1.8" fill="#102f39"/>'+dot(ux,uy,state.side,6.4);
+    s+=addText(cx,y-14,"Re Γ",13);
+    return {viewBox:"0 0 "+w+" "+h,content:s};
+ }
+ function percent(p){
+   if(p===.1)return "10%";
+   for(let k=3;k<=12;k++){
+     const x=compact(100*p,k);
+     if(Number(x)!==10)return x+"%";
+   }
+   return "≈10%";
+ }
+ function reading(label,value,sub,cls=""){
+   return '<div class="'+cls+'"><small>'+label+'</small><b>'+value+'</b><small>'+sub+'</small></div>';
+ }
+ function witnessCards(m){
+   if(!m.evidence.length)return reading("Measured matrix",percent(power(m.measured)),"Reference only. This matrix need not meet the constraints.");
+   return m.evidence.map(q=>{
+     const tag=q.side==="clear"?"Clears":"Falls short";
+     const label=logPower(q.power)==="10.000"?"≈10 dB":logPower(q.power)+" dB";
+     return reading(tag+" · "+label,percent(q.power),"Γ = "+signed(q.w,5),q.side==="clear"?"ok":"no");
+   }).join("");
+ }
+ function matrices(m){
+   const recs=[["Measured S",m.source],...m.evidence.map((v,i)=>["Model "+(i+1)+(v.side==="clear"?" · clears":" · falls short"),v.mat])];
+   return recs.map(([tag,x])=>'<div class="matrixSheet"><h3>'+tag+'</h3><pre class="matrixText">'+matrixText(x)+'</pre></div>').join("");
+ }
+ function decision(m){
+   return ({
+    empty:["No feasible fit","The budget is too small","No reciprocal passive matrix fits the measurement within this error budget. Increase δ to the first supported value."],
+    clear:["Stable decision","Every model clears 10 dB","All admissible models reflect at most 10% of incident power. One verified example is shown."],
+    short:["Stable decision","Every model falls short","All admissible models reflect more than 10% of incident power. One verified example is shown."],
+    both:["Decision changes","Both answers are possible","Two matrices fit this same measurement within δ. One clears the 10 dB threshold and the other falls short."],
+    open:["Precision limit","Not resolved here","This value falls inside a narrow certified bracket. Inspect the endpoints below. The rounded plot cannot decide the result."]
+   })[m.state];
+ }
+ function describe(m){
+   const f=m.e.first,t=m.e.change;
+   const lower=P.compare(m.delta,f.hi)>=0;
+   let explanation="The diamond marks the original measurement. ";
+   if(m.evidence.length>0){
+     const close=m.evidence.length===2&&Math.hypot(m.evidence[0].w[0]-m.evidence[1].w[0],m.evidence[0].w[1]-m.evidence[1].w[1])<.003;
+     explanation+=close?"These two examples nearly coincide at full scale. The verdict uses exact arithmetic.":"The points are verified examples. More extreme values may exist. The pale disk clears 10 dB.";
+   }else explanation+="The shaded disk clears 10 dB. No admissible witness is shown for this budget.";
+   const counts=t.stable.cuts.length;
+   const reason=lower?"A model fits at the first upper endpoint. The lower crossing certificate uses "+counts+" weighted "+(counts===1?"disk":"disks")+".":"The separation proof rules out every candidate up to the lower endpoint of the first bracket.";
+   return {explanation,note:"Matrices above are rounded to seven places. "+reason+" The labels and exact input numbers travel with the saved brackets."};
+ }
+ return Object.freeze({checked,choose,valid,decimal,plane,strip,jump,matrices,witnessCards,describe,decision,reflection,power,signed,reading,percent,logPower,maximum});
+})();
+if(typeof module!=="undefined"&&module.exports)module.exports=PortUI;
+
+if(typeof document!=="undefined"){
+ const A=PortUI;
+ const $=id=>document.getElementById(id);
+ const write=(id,value)=>{$(id).textContent=value;};
+ const fail=e=>{
+   $("error").hidden=false;
+   write("error","Verification stopped. Please open a fresh, complete copy. "+String(e.message).slice(0,140));
+   write("verification","Check failed");
+   $("app").hidden=true;
+ };
+ try{
+   const source=JSON.parse($("data").textContent);
+   const audit=A.checked(source);
+   const labels=new Set(source.cases.map(c=>c.ghz));if(labels.size!==2)throw new Error("Repeated example");
+   const fit=window.matchMedia("(max-width:530px)");
+   const buttons=(id,fn)=>$(id).querySelectorAll("button").forEach(fn);
+   const press=(button,test)=>button.setAttribute("aria-pressed",test?"true":"false");
+   const svg=(id,part)=>{$(id).setAttribute("viewBox",part.viewBox);$(id).innerHTML=part.content;};
+   const range=v=>A.decimal(v.lo)+" – "+A.decimal(v.hi);
+   let item=source.cases[0],load=item.defaultLoad,delta=item.repeat,view;
+   function fire(fn){return (...args)=>{try{return fn(...args);}catch(e){fail(e);}};}
+   function update(d){
+     const key=String(d).trim();
+     if(!A.valid(key)){
+       $("numberError").hidden=false;
+       write("numberError","Enter a decimal from 0 to 0.5. The chart keeps the previous valid value.");
+       $("delta").setAttribute("aria-invalid","true");
+       $("export").disabled=true;
+       return;
+     }
+     $("delta").removeAttribute("aria-invalid");$("numberError").hidden=true;$("export").disabled=false;
+     delta=key;
+     const m=A.choose(item,load,key);view=m;
+     const [a,b,c]=A.decision(m);
+     $("result").dataset.state=m.state;
+     write("resultTag",a);write("verdict",b);write("explain",c);
+     $("budget").value=key;
+     if($("delta").value!==key)$("delta").value=key;
+     $("budget").setAttribute("aria-valuetext",key+" spectral norm");
+     write("loadLabel",item.ghz+" GHz  ·  "+load+" Ω");
+     buttons("frequencies",b=>press(b,b.dataset.ghz===item.ghz));
+     buttons("loads",b=>press(b,Number(b.dataset.load)===load));
+     buttons("presets",b=>press(b,PortProof.compare(key,b.dataset.amount==="repeat"?item.repeat:b.dataset.amount)===0));
+     const compact=fit.matches;
+     svg("plane",A.plane(m,compact));svg("strip",A.strip(m,compact));
+     write("maxLabel",A.maximum);
+     write("repeatText","Repeat scale "+item.repeat+" from another specimen. This example carries no coverage probability.");
+     $("witnessCards").innerHTML=A.witnessCards(m);
+     const desc=A.describe(m);
+     write("plotNote",desc.explanation);
+     write("floorRange",range(m.e.first));write("switchRange",range(m.e.change));
+     write("equation","Γ = X₁₁ + g X₁₂X₂₁ / (1 − g X₂₂)   ·   g = "+m.e.context.g[0]+"   ·   δ = "+key);
+     $("matrixCards").innerHTML=A.matrices(m);
+     write("certNote",desc.note+" Frequency "+item.ghz+" GHz. Positive-frequency index "+item.positiveIndex+". File "+item.name+". Source file SHA-256 "+item.sha+".");
+   }
+   function pick(index){
+     item=source.cases[index];load=item.defaultLoad;
+     update(item.repeat);
+   }
+   for(const [index,c] of source.cases.entries()){
+     const b=document.createElement("button");
+     b.dataset.ghz=c.ghz;b.textContent=c.ghz+" GHz";
+     b.onclick=fire(()=>pick(index));
+     $("frequencies").append(b);
+   }
+   buttons("loads",b=>b.onclick=fire(()=>{load=Number(b.dataset.load);update(delta);}));
+   buttons("presets",b=>b.onclick=fire(()=>update(b.dataset.amount==="repeat"?item.repeat:b.dataset.amount)));
+   $("delta").oninput=fire(()=>update($("delta").value));
+   $("delta").onkeydown=fire(ev=>{if(ev.key==="Escape")update(delta);});
+   $("budget").oninput=fire(()=>update(Number($("budget").value).toFixed(6)));
+   $("reset").onclick=fire(()=>pick(0));
+   function endpoint(which){
+     update(A.decimal(view.e[which].hi));
+     $("verdict").scrollIntoView({block:"nearest"});
+   }
+   $("toFirst").onclick=fire(()=>endpoint("first"));
+   $("toSwitch").onclick=fire(()=>endpoint("change"));
+   $("export").onclick=fire(()=>{
+     const blob=new Blob([JSON.stringify(view.e,null,2)+"\n"],{type:"application/json"});
+     const target=URL.createObjectURL(blob);
+     const link=document.createElement("a");link.href=target;
+     link.download="PortBounds-"+item.ghz.replace(".","_")+"GHz-"+load+"ohm.json";
+     document.body.append(link);link.click();link.remove();
+     setTimeout(()=>URL.revokeObjectURL(target),1200);
+   });
+   const credit=$("credit");
+   const src=source.source;
+   if(src.source!=="https://doi.org/10.5281/zenodo.22658069"||src.license!=="https://creativecommons.org/licenses/by/4.0/")throw new Error("Source record differs");
+   function ref(name,url){
+     const a=document.createElement("a");a.textContent=name;a.href=url;
+     a.target="_blank";a.rel="noopener noreferrer";return a;
+   }
+   credit.append("Measurements by "+src.authors+". ",ref("Source archive",src.source)," · ",ref("CC BY 4.0",src.license),". "+src.changes);
+   function jump(){
+     const p=Number($("power").value),i=Number($("angle").value);
+     const z=PortProof.projection(i);
+     const epsilon=10**(-p);
+     write("epsText","10"+String(-p).split("").map(k=>k==="-"?"⁻":"⁰¹²³⁴⁵⁶⁷⁸⁹"[+k]).join(""));
+     write("angleText",(i?"−":"")+z.angle.toFixed(2)+"°");
+     $("power").setAttribute("aria-valuetext","10 to the power minus "+p);
+     $("angle").setAttribute("aria-valuetext",(-z.angle).toFixed(2)+" degrees");
+     press($("pathA"),i===0);press($("pathB"),i===1000);
+     $("jumpResult").dataset.state=z.side;
+     write("jumpVerdict",z.side==="clear"?"Clears 10 dB":"Falls short of 10 dB");
+     write("jumpText","The fitted model reflects "+A.percent(z.power)+" of incident power. Return loss is "+A.logPower(z.power)+" dB at Γ = "+A.signed(z.w,5)+".");
+     svg("jumpPlane",A.jump(i,fit.matches));
+     $("separations").innerHTML=A.reading("Input distance",(Math.SQRT2*epsilon).toExponential(3),"Between the two extreme paths")+A.reading("Fit distance","0.200","For every positive ε","ok");
+   }
+   $("power").oninput=$("angle").oninput=fire(jump);
+   $("pathA").onclick=fire(()=>{$("angle").value=0;jump();});
+   $("pathB").onclick=fire(()=>{$("angle").value=1000;jump();});
+   function tab(real){
+    $("real").hidden=!real;$("jump").hidden=real;
+    press($("realTab"),real);press($("jumpTab"),!real);
+   }
+   $("realTab").onclick=()=>tab(true);$("jumpTab").onclick=()=>tab(false);
+   fit.addEventListener("change",fire(()=>{svg("plane",A.plane(view,fit.matches));svg("strip",A.strip(view,fit.matches));jump();}));
+   pick(0);jump();
+   write("verification",audit.checks+" cases verified");
+   $("app").hidden=false;
+ }catch(e){fail(e);}
+}</script>
+</body>
+</html>
