@@ -2,7 +2,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Interactive Explorer](https://img.shields.io/badge/Explorer-Live_App-2f4f7f.svg)](https://toolbloxindex.github.io/PortBounds/)
-[![Research Note](https://img.shields.io/badge/Research_Note-PDF_(6_pp.)-black.svg)](note/PortBounds.pdf)
+[![Research Note](https://img.shields.io/badge/Research_Note-6_page_PDF-black.svg)](note/PortBounds.pdf)
 [![Offline Proofs](https://img.shields.io/badge/Offline_Proofs-Python_3_stdlib-2f4f7f.svg)](#reproduce-and-verify-offline)
 
 **Verifiable bounds on loaded reflection under passive reciprocal model error.** At 215.75 GHz on a calibrated on-wafer through measurement with a 25 ohm termination, two passive reciprocal models fitting the same S-parameter reading within the same spectral-norm budget reflect **8.00%** (10.971 dB) and **12.24%** (9.121 dB) of incident power, straddling a 10 dB (10%) return-loss requirement. PortBounds brackets the exact spectral budget at which disagreement first becomes possible (`[0.029797911293, 0.029797918332]` at 25 ohm, versus `> 0.29` at 50 ohm) and outputs exact rational and integer certificates that can be checked offline without the numerical optimizer that found them.
